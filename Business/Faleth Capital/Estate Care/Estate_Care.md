@@ -102,6 +102,15 @@ Estate Care works inside people's homes, around their families, often when nobod
 
 **The customer never chases us.** The schedule, the follow-up, and the fix come from our side. If a customer has to call to ask whether we came, we didn't deliver the product.
 
+
+## Related source (2026-11-30)
+
+Lyle filed an Alex Hormozi video here and against [[One Billion Homes]] (relayed via Chief of Staff, not a verbatim quote). ^[raw/transcripts/youtube-o64cI6tebnU-2026-11-30.md]
+
+The episode is about Keys Roofing in St. Louis. After a finished job, Hormozi wants a maintenance membership attached so the work becomes recurring. His example was $15–20 a month, paid annually, with $2 credited toward future repairs for every $1 paid, plus a yearly check. He said the fee matters less than getting a scheduled return visit.
+
+That is close to the free Full care period already in §6. Estate Care's product is still time given back, not a cheap membership used mainly as a hook to sell more jobs.
+
 ---
 
 *This is a living framework. The service lines, the tiers and their prices, the cost of fulfillment rate, the free care period for new homes, and the cell boundaries are parameters the people doing the work set and revisit each quarter. The commitments are the parts meant to last: the product is time given back, every customer can turn their care into a stake, and a family should never have to think about a house we look after.*

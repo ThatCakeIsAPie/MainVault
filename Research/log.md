@@ -5,6 +5,16 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2026-11-30] ingest | Hormozi: How I Would Build a $10M Service Business (o64cI6tebnU)
+- Raw: [[raw/transcripts/youtube-o64cI6tebnU-2026-11-30]] (sha256 `59bdf2869edf4fda9b1dd68f2a347655cdfc4ae2a6d213bf904c7a0f87be86d3`)
+- Alex Hormozi, "How I Would Build a $10M Service Business (If I Had to Start Over)," uploaded 2026-08-29 (26:45). Scale or Fail episode with Caleb of Keys Roofing (St. Louis). Captions spell "Caleb"; the description spells "Kaleb."
+- Relayed Lyle context (via Chief of Staff, not a verbatim quote): file it in reference to One Billion Homes and the unnamed Estate Care company.
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md` (wikilink to Estate Care in §9; short related-source note on the membership-after-install pattern).
+- Updated: `Business/Faleth Capital/Estate Care/Estate_Care.md` (short related-source note; membership after a finished job vs the free Full care period in §6).
+- Updated: [[alex-hormozi]] (this source).
+- Transcript from YouTube auto-captions (en-orig) via yt-dlp. TubeAlfred had no credits.
+- No new page, so index unchanged.
+
 ## [2026-11-27] ingest | Harry Gestetner Orion vs Eight Sleep offer (2126087729758847276)
 - Raw: [[raw/transcripts/lyle-x-share-2126087729758847276]] (sha256 `74d6139c2a679b31a1d53f44d9c95ca5d42b6820616b881e387efd2c00b47810`)
 - Harry Gestetner (@harrygestetner1), founder of Orion, quoted Drew Fallon (@drewfallon12) asking "Orion or 8 sleep?" on Black Friday. Harry offered to buy Drew an Eight Sleep and send a free Orion; if Drew prefers Eight Sleep, Harry would pay for a 2-year subscription and donate $1,000 to a charity of Drew's choice.

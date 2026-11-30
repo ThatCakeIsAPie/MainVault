@@ -1,10 +1,10 @@
 ---
 title: Alex Hormozi
 created: 2026-06-06
-updated: 2026-10-28
+updated: 2026-11-30
 type: entity
 tags: [person, business, marketing]
-sources: [raw/transcripts/claude-memory-2026-05-16.md, raw/transcripts/youtube-YuQ8ve1Amto-2026-10-28.md]
+sources: [raw/transcripts/claude-memory-2026-05-16.md, raw/transcripts/youtube-YuQ8ve1Amto-2026-10-28.md, raw/transcripts/youtube-o64cI6tebnU-2026-11-30.md]
 confidence: medium
 ---
 
@@ -17,6 +17,7 @@ Alex Hormozi is one of Lyle Cole's named business influences. In the current wik
 Hormozi represents practical business thinking around offers, customer value, sales, and execution. Lyle does not merely copy this influence; he integrates it into his own faith-centered and systems-oriented framework.
 
 - Networking: give first by doing the work, not offering it; one-sided IOUs compound (Acquisitioncom, 2023-07-22). ^[raw/transcripts/youtube-YuQ8ve1Amto-2026-10-28.md] See [[offshoots/move-first-and-over-deliver]].
+- Home-services scale: after a one-time job, attach a maintenance membership so the work becomes recurring; also a menu close and letting customers pay more for speed (Keys Roofing / Scale or Fail, 2026-08-29). Lyle filed this against [[One Billion Homes]] and [[Estate Care]]. ^[raw/transcripts/youtube-o64cI6tebnU-2026-11-30.md]
 
 ## Related
 

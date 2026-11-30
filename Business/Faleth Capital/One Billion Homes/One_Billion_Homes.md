@@ -151,11 +151,18 @@ Employment counsel sets the exact classification and payroll mechanics before th
 
 ## 9. The Hand-Off to Estate Care
 
-Every home One Billion Homes builds comes with a period of free care from Faleth's estate care subsidiary. One Billion Homes buys that care at estate care's normal price and books it as a cost of acquisition, the same line as any incentive to buy a home. Each subsidiary keeps honest books, and the homeowner gets a household that runs itself from the day they move in.
+Every home One Billion Homes builds comes with a period of free care from Faleth's [[Estate Care]] subsidiary. One Billion Homes buys that care at estate care's normal price and books it as a cost of acquisition, the same line as any incentive to buy a home. Each subsidiary keeps honest books, and the homeowner gets a household that runs itself from the day they move in.
 
 The hand-off also protects the guarantee. Estate care crews visit every home on a schedule, and anything they notice — a slow leak, a sticking door, a crack — goes straight to Homeowner Care before it becomes a callback.
 
 Because One Billion Homes builds whole blocks at a time, its homes give estate care its densest routes. A crew that serves a whole street spends its day working instead of driving.
+
+
+## Related source (2026-11-30)
+
+Lyle filed an Alex Hormozi video here and against [[Estate Care]] (relayed via Chief of Staff, not a verbatim quote). ^[raw/transcripts/youtube-o64cI6tebnU-2026-11-30.md]
+
+The part that fits is this hand-off. In the video, a roofing company is told to attach a maintenance membership at the end of a big install so the relationship becomes recurring. That is the same seam as the free period of estate care that comes with every home.
 
 ---
 
