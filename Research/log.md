@@ -5,6 +5,10 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2026-12-01] update | Track B vesting-period framing
+- Lyle's added take: the first five years are a standard vesting period, common in investment relationships and similar arrangements. There is no equity to gain until the down payment is complete; if you never made the down payment, you never would have gotten the house, so no earned equity is lost.
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md` §10 Track B. Texas counsel line unchanged. Raw file not edited.
+
 ## [2026-12-01] update | Settled three open questions from the Faleth master-vision ingest
 - Lyle: default to the original canon docs; the 2026-12-01 synthesis lacked full context on the performance fee and the family office, so those lines are not used.
 - Performance fee and family office follow the Financial and Equity frameworks and the Constitution: the 20% performance fee lands in office equity and lifts Class B book value; cash dividends come from 30% of the office's share of subsidiary fees; Faleth Capital itself is the multi-family office; Estate Care Premium is household coordination, with licensed legal and tax work at partner firms.
