@@ -5,6 +5,17 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2026-12-01] ingest | Faleth master vision, incubator & urban architecture (v2.0)
+- Raw: [[raw/conversations/faleth-master-vision-2026-12-01]] (sha256 `cfb8a750fce6a67f4cc580fcd2eb26d00420046c44f2da78921a539af0b890d6`)
+- Lyle's own 2026-12-01 strategy synthesis (from a conversation). Claims are his positions, not external fact.
+- Created: [[offshoots/radial-tower-complex]]
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md` (deed-restriction / supply-flooding note in §1; new §10 on ground lease, Track A/B, interest on development margin, organs of cells, Texas Property Code ch.5)
+- Updated: `Business/Faleth Capital/Estate Care/Estate_Care.md` (new §9 on ground-lease governance, service parity, closed-loop work, and the Family Office open question)
+- Updated: [[faleth-capital]] (family-office wording to match the Constitution; ownership-revival and incubator note)
+- Updated: [[foundational/faleth-capital-economic-philosophy]] (ownership revival; fractal barbell table; family-office wording in the architecture line)
+- Class B / 14% office fee and the 50/50 pool rule were already in the Financial and Equity frameworks; not rewritten. The synthesis's looser "Class B receives the performance fee" wording is noted as an open question, not used to overwrite canon.
+- Index updated.
+
 ## [2026-11-30] ingest | Hormozi: How I Would Build a $10M Service Business (o64cI6tebnU)
 - Raw: [[raw/transcripts/youtube-o64cI6tebnU-2026-11-30]] (sha256 `59bdf2869edf4fda9b1dd68f2a347655cdfc4ae2a6d213bf904c7a0f87be86d3`)
 - Alex Hormozi, "How I Would Build a $10M Service Business (If I Had to Start Over)," uploaded 2026-08-29 (26:45). Scale or Fail episode with Caleb of Keys Roofing (St. Louis). Captions spell "Caleb"; the description spells "Kaleb."

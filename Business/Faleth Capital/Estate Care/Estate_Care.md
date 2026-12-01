@@ -103,6 +103,19 @@ Estate Care works inside people's homes, around their families, often when nobod
 **The customer never chases us.** The schedule, the follow-up, and the fix come from our side. If a customer has to call to ask whether we came, we didn't deliver the product.
 
 
+## 9. Ground-Lease Communities
+
+Lyle's 2026-12-01 synthesis gives Estate Care a role in the multi-family ground-lease model described in [[One Billion Homes#10. Multi-Family, Ground Lease, and Dual Tracks|One Billion Homes §10]]. Faleth / Estate Care retains the land; residents own (or vest into) the unit. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+
+**Permanent governance.** Paid professionals handle open-book reserves, fee collection, delinquency, and maintenance from day one, using [[The Governance Framework]]. Residents keep high-level strategic voting without neighbor-on-neighbor policing. That is the alternative to a volunteer HOA acting as a micro-government.
+
+**The same care on both sides of the barbell.** Residents in single-family and multi-family properties get baseline exterior care, and can opt into higher tiers (on-site cleaning, pool, handyman) to buy back their time — the same product as §1–§2, extended across the ground-lease communities.
+
+**Closed loop.** Residents who want extra income, or who are in hardship, can work on-site for Estate Care for contribution-based pay, housing-fee discounts, and a path onto the Faleth wealth ladder.
+
+**Open question:** Existing canon treats [[Faleth Capital Constitution|Faleth Capital]] itself as the multi-family office, and Estate Care's Premium tier as household coordination, with licensed legal and tax work staying at partner firms (§7). The 2026-12-01 synthesis describes Estate Care expanding to fulfill full family-office obligations for ultra-high-net-worth and billionaire MCA investors. That is noted here, not written over §7.
+
+
 ## Related source (2026-11-30)
 
 Lyle filed an Alex Hormozi video here and against [[One Billion Homes]] (relayed via Chief of Staff, not a verbatim quote). ^[raw/transcripts/youtube-o64cI6tebnU-2026-11-30.md]

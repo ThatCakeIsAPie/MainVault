@@ -14,6 +14,8 @@ Housing is the largest line in most household budgets, and construction producti
 
 We don't win by keeping prices high. A builder that profits from scarcity has every reason to keep supply short. We profit by lowering what it costs to build, and we sell at market. Selling below market only hands the difference to whoever flips the house, so the way prices fall is supply, and the way supply grows is a builder whose costs keep dropping. Builders who can't keep up either raise their standards or leave the market, and their customers become ours. Every home a competitor builds to our standard still counts toward the mission.
 
+Deed restrictions that police resale (the Habitat for Humanity model) are not the path either — they put a legal leash on the customer. Lyle's 2026-12-01 synthesis keeps the sell-at-market rule and adds the mechanism: compress build cost and cycle time, capture full market margin, and flood supply. Even if investors buy units, they have to rent them, which tends to bring local rents down first and then broader prices. The "$300k build on a $600k market home" figure in that note is an example, not a change to the reference model above. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+
 **Every home is numbered.** Each one carries a plaque — *Home #412 of 1,000,000,000* — and the running count is public, on the website and on the trucks. The first public milestone is one million. The count is the score, and the crews who built each number can point to it.
 
 ---
@@ -156,6 +158,27 @@ Every home One Billion Homes builds comes with a period of free care from Faleth
 The hand-off also protects the guarantee. Estate care crews visit every home on a schedule, and anything they notice — a slow leak, a sticking door, a crack — goes straight to Homeowner Care before it becomes a callback.
 
 Because One Billion Homes builds whole blocks at a time, its homes give estate care its densest routes. A crew that serves a whole street spends its day working instead of driving.
+
+
+## 10. Multi-Family, Ground Lease, and Dual Tracks
+
+Lyle's 2026-12-01 synthesis adds a multi-family path alongside the single-family build-and-sell model in the sections above. These are his positions, not a rewrite of the numbered-home sale mechanics. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+
+**Structure and land come apart.** The resident can own the unit; Faleth / [[Estate Care]] keeps the land on a ground lease. The aim is to avoid ordinary condo failure modes: developer defect liability, lender warrantability when too many units sit with absentee investors, and a volunteer HOA acting as a micro-government. Paid professional governance for those communities lives with [[Estate Care]].
+
+**Track A** is a standard down payment and a mortgage or cash purchase. Because homes are built below market value, selling a portion of a multi-family building this way is how the build recoups construction outlay on day one.
+
+**Track B** is a 5-year rent-to-own vesting cliff. In years 1–5, payments work like rent; leaving early forfeits vesting. A resident can move to another unit in the complex or the Faleth ecosystem without resetting that clock. At year 5, the designated equity portion vests retroactively as an earned down payment, then becomes a 30-year mortgage-style equity position. Vested owners can sell back to One Billion Homes or Estate Care, sell on the open market to an owner-occupant, or roll the equity into a single-family One Billion Homes house.
+
+**Interest on development margin.** Units held free-and-clear and placed on those 30-year notes are financed at market value after being built at a discount, so the office would earn interest on its own development equity.
+
+**Organs of cells.** In a high-velocity model the bottlenecks are often permitting, land prep, and closing speed, not just crews. The synthesis calls for specialized cells — "organs" — that exist to crush one bottleneck: a permitting organ that works with city councils, a land-prep organ that pre-stages lots. Fighting one zoning battle for 100 multi-family units amortizes that friction compared to 100 separate lots. That sits on top of the stage cells already in §3, rather than replacing them.
+
+**Texas Property Code Chapter 5.** Track B has to be structured with Texas real estate counsel — for example a standard lease plus an option-to-purchase or equity-credit vesting agreement — so it stays inside executory-contract rules. Governing documents should also cap absentee investors, to protect conventional mortgage warrantability.
+
+The office pool's existing half-liquid rule in [[The Financial Framework]] is the dry powder for buying land in a downturn, with the 30-year housing notes as the stable cash-flow side of that barbell. The long-horizon flagship that uses this model is the [[offshoots/radial-tower-complex]].
+
+**Open question:** Years 1–5 of Track B forfeit vesting if the resident leaves. That needs to stay consistent with Faleth's rule that people do not forfeit what they have already earned: pre-vesting payments should be clearly rent, not clawed-back equity. Counsel should settle the wording.
 
 
 ## Related source (2026-11-30)

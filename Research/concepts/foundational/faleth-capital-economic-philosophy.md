@@ -1,10 +1,12 @@
 ---
 title: Faleth Capital Economic Philosophy
 created: 2026-05-16
-updated: 2026-07-27
+updated: 2026-12-01
 type: principle
 tags: [business, philosophy, theology, framework, faleth]
 confidence: high
+sources:
+  - raw/conversations/faleth-master-vision-2026-12-01.md
 ---
 
 # Faleth Capital Economic Philosophy
@@ -52,7 +54,29 @@ That reward has corresponding external and internal fruit. Externally, the custo
 
 ## Economic Architecture
 
-The office functions as a thin evergreen holding company over operating subsidiaries and a shared pool. Labor flexes with gross margin. Subsidiary and office profit shares align local and portfolio performance. Class B equity mints only from earned profit share or reinvested dividends. Managed Capital Accounts give outside capital exposure to pool performance without buying governance or contributor dividends. Liquidity roughly matches deployed subsidiary book value, and all entry, exit, minting, burning, and separation use book value.
+The office functions as a thin family office over operating subsidiaries and a shared pool. Labor flexes with gross margin. Subsidiary and office profit shares align local and portfolio performance. Class B equity mints only from earned profit share or reinvested dividends. Managed Capital Accounts give outside capital exposure to pool performance without buying governance or contributor dividends. Liquidity roughly matches deployed subsidiary book value, and all entry, exit, minting, burning, and separation use book value.
+
+
+## Ownership Revival (2026-12-01)
+
+Lyle's position, from a 2026-12-01 strategy synthesis. This does not amend the Constitution. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+
+Modern life has drifted into a permanent subscription economy: people work at businesses they do not own, rent homes they do not own, spend at corporations they do not own, and increasingly ride rather than own vehicles. Stewardship needs a stake. Cheap, disposable building follows from short-term extraction. Renting can still be a rational choice when ownership is overpriced and high-friction. Faleth's answer is to redesign the math so ownership, beauty, and stewardship become the default.
+
+## Fractal Barbell (2026-12-01)
+
+Rather than aiming for a vulnerable middle, the synthesis stacks nested barbells so each layer's weakness is covered by the other side. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+
+| Layer | High-velocity / upside | Stability / downside |
+| --- | --- | --- |
+| Operating subsidiaries | [[One Billion Homes]] (project-based construction and high-margin development) | [[Estate Care]] (recurring management, lifestyle, and family-office fees) |
+| Real estate cash flows | Single-family homes (spiky lump-sum paydays) | Multi-family complexes (steady 30-year rent-to-own and land-lease cash flows) |
+| Capital and reserves | Deployed working capital (land and vertical builds) | The office pool's existing half-liquid / half-deployed rule in [[Business/Faleth Capital/The Financial Framework|The Financial Framework]], also used as dry powder for distressed land |
+| Flagship architecture | Central tower and luxury penthouses | Outer-ring 1-bed starter units (see [[offshoots/radial-tower-complex]]) |
+
+The 50/50 side is not a new reserve rule. It is the pool discipline already in the Financial Framework, with a housing-specific use: weather downturns and buy land cheap, backed by 30-year housing cash flows.
+
+**Open question on fee wording.** The synthesis says Class B operators "receive the performance fee from MCA investors." The Financial and Equity frameworks are more precise: the 20% performance fee lands in office equity and lifts Class B book value; Class B cash dividends come from 30% of the office's share of subsidiary fees, not from the performance fee itself. The frameworks were left as they are.
 
 ## Diagnostic Test
 
@@ -78,6 +102,8 @@ If not, the mechanism may carry Faleth vocabulary without carrying Faleth's phil
 - [[offshoots/security-enables-agency-without-creating-dependence]]
 - [[offshoots/value-creators-share-in-value-customers-included]]
 - [[faleth/governance/peaceful-fork-voluntary-alignment-2026]]
+- [[offshoots/radial-tower-complex]]
+- [[faleth-capital]]
 
 ## References
 
@@ -94,3 +120,6 @@ If not, the mechanism may carry Faleth vocabulary without carrying Faleth's phil
 - [[raw/transcripts/lyle-business-as-organized-service-reciprocal-gift-and-joy-2026-07-27]]
 - [[raw/transcripts/lyle-fulfillment-as-internal-fruit-of-genuine-service-2026-07-27]]
 - [[raw/transcripts/lyle-faleth-unobstructive-scaffolding-anti-cult-boundary-2026-07-27]]
+- [[raw/conversations/faleth-master-vision-2026-12-01]]
+- [[One Billion Homes]]
+- [[Estate Care]]
