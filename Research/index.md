@@ -33,6 +33,7 @@
 - [[foundational/faleth-capital-economic-philosophy]] — The philosophical foundation underlying [[faleth-capital]]'s structure.
 - [[foundational/five-step-sequencing-model]] — Lyle's framework for sequencing major life/business commitments rather than pursuing them simultaneously.
 - [[foundational/network-marketing-as-leadership-development-system]] — Network marketing, when approached seriously, functions primarily as a leadership development system rather than just a product distribution model.
+- [[foundational/scarcity-unlimited-wants-limited-means]] — Economics as meeting unlimited wants with limited means. Lyle loves the framing because it applies so well to business.
 
 **Offshoots (recurring situational patterns)**
 - [[offshoots/book-value-symmetry-and-anti-speculation]] — One observable valuation rule in every direction prevents punitive exits and speculative ownership games.
