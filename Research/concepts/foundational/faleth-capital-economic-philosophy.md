@@ -69,14 +69,14 @@ Rather than aiming for a vulnerable middle, the synthesis stacks nested barbells
 
 | Layer | High-velocity / upside | Stability / downside |
 | --- | --- | --- |
-| Operating subsidiaries | [[One Billion Homes]] (project-based construction and high-margin development) | [[Estate Care]] (recurring management, lifestyle, and family-office fees) |
+| Operating subsidiaries | [[One Billion Homes]] (project-based construction and high-margin development) | [[Estate Care]] (recurring management and lifestyle fees; Premium is household coordination, not the family office) |
 | Real estate cash flows | Single-family homes (spiky lump-sum paydays) | Multi-family complexes (steady 30-year rent-to-own and land-lease cash flows) |
 | Capital and reserves | Deployed working capital (land and vertical builds) | The office pool's existing half-liquid / half-deployed rule in [[Business/Faleth Capital/The Financial Framework|The Financial Framework]], also used as dry powder for distressed land |
 | Flagship architecture | Central tower and luxury penthouses | Outer-ring 1-bed starter units (see [[offshoots/radial-tower-complex]]) |
 
 The 50/50 side is not a new reserve rule. It is the pool discipline already in the Financial Framework, with a housing-specific use: weather downturns and buy land cheap, backed by 30-year housing cash flows.
 
-**Open question on fee wording.** The synthesis says Class B operators "receive the performance fee from MCA investors." The Financial and Equity frameworks are more precise: the 20% performance fee lands in office equity and lifts Class B book value; Class B cash dividends come from 30% of the office's share of subsidiary fees, not from the performance fee itself. The frameworks were left as they are.
+The 20% performance fee lands in office equity and lifts Class B book value. Cash dividends come from 30% of the office's share of subsidiary fees. That is the Financial and Equity framework wording; the synthesis's looser "Class B receives the performance fee" line is not used.
 
 ## Diagnostic Test
 

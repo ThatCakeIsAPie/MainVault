@@ -168,7 +168,7 @@ Lyle's 2026-12-01 synthesis adds a multi-family path alongside the single-family
 
 **Track A** is a standard down payment and a mortgage or cash purchase. Because homes are built below market value, selling a portion of a multi-family building this way is how the build recoups construction outlay on day one.
 
-**Track B** is a 5-year rent-to-own vesting cliff. In years 1–5, payments work like rent; leaving early forfeits vesting. A resident can move to another unit in the complex or the Faleth ecosystem without resetting that clock. At year 5, the designated equity portion vests retroactively as an earned down payment, then becomes a 30-year mortgage-style equity position. Vested owners can sell back to One Billion Homes or Estate Care, sell on the open market to an owner-occupant, or roll the equity into a single-family One Billion Homes house.
+**Track B** is a 5-year rent-to-own vesting cliff. Lyle's position: payments in years 1–5 are plain rent. Those five years are the down payment. Like a mortgage, you don't get the house if you don't finish the down payment, so leaving before year 5 means the equity was never earned — not a forfeiture of earned equity, and so it fits Faleth's no-forfeit rule. A resident can move to another unit in the complex or the Faleth ecosystem without resetting that clock. At year 5, the designated equity portion vests retroactively as an earned down payment, then becomes a 30-year mortgage-style equity position. Vested owners can sell back to One Billion Homes or Estate Care, sell on the open market to an owner-occupant, or roll the equity into a single-family One Billion Homes house.
 
 **Interest on development margin.** Units held free-and-clear and placed on those 30-year notes are financed at market value after being built at a discount, so the office would earn interest on its own development equity.
 
@@ -178,7 +178,6 @@ Lyle's 2026-12-01 synthesis adds a multi-family path alongside the single-family
 
 The office pool's existing half-liquid rule in [[The Financial Framework]] is the dry powder for buying land in a downturn, with the 30-year housing notes as the stable cash-flow side of that barbell. The long-horizon flagship that uses this model is the [[offshoots/radial-tower-complex]].
 
-**Open question:** Years 1–5 of Track B forfeit vesting if the resident leaves. That needs to stay consistent with Faleth's rule that people do not forfeit what they have already earned: pre-vesting payments should be clearly rent, not clawed-back equity. Counsel should settle the wording.
 
 
 ## Related source (2026-11-30)

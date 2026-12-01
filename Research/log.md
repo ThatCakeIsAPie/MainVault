@@ -5,6 +5,12 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2026-12-01] update | Settled three open questions from the Faleth master-vision ingest
+- Lyle: default to the original canon docs; the 2026-12-01 synthesis lacked full context on the performance fee and the family office, so those lines are not used.
+- Performance fee and family office follow the Financial and Equity frameworks and the Constitution: the 20% performance fee lands in office equity and lifts Class B book value; cash dividends come from 30% of the office's share of subsidiary fees; Faleth Capital itself is the multi-family office; Estate Care Premium is household coordination, with licensed legal and tax work at partner firms.
+- Track B (Lyle's position): years 1–5 are plain rent and are the down payment. Like a mortgage, you don't get the house if you don't finish the down payment, so leaving before year 5 means the equity was never earned — not a forfeiture of earned equity. Texas counsel to structure left as is.
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md`, `Business/Faleth Capital/Estate Care/Estate_Care.md`, [[foundational/faleth-capital-economic-philosophy]]. Raw file not edited. Open-question lines removed.
+
 ## [2026-12-01] ingest | Faleth master vision, incubator & urban architecture (v2.0)
 - Raw: [[raw/conversations/faleth-master-vision-2026-12-01]] (sha256 `cfb8a750fce6a67f4cc580fcd2eb26d00420046c44f2da78921a539af0b890d6`)
 - Lyle's own 2026-12-01 strategy synthesis (from a conversation). Claims are his positions, not external fact.

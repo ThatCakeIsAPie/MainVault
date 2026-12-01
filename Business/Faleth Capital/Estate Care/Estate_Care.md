@@ -113,7 +113,7 @@ Lyle's 2026-12-01 synthesis gives Estate Care a role in the multi-family ground-
 
 **Closed loop.** Residents who want extra income, or who are in hardship, can work on-site for Estate Care for contribution-based pay, housing-fee discounts, and a path onto the Faleth wealth ladder.
 
-**Open question:** Existing canon treats [[Faleth Capital Constitution|Faleth Capital]] itself as the multi-family office, and Estate Care's Premium tier as household coordination, with licensed legal and tax work staying at partner firms (§7). The 2026-12-01 synthesis describes Estate Care expanding to fulfill full family-office obligations for ultra-high-net-worth and billionaire MCA investors. That is noted here, not written over §7.
+[[Faleth Capital Constitution|Faleth Capital]] itself is the multi-family office. Estate Care's Premium tier stays what §7 already says: household coordination, with licensed legal and tax work at partner firms. The 2026-12-01 synthesis's line about Estate Care taking on full family-office obligations for ultra-high-net-worth MCA investors is not used.
 
 
 ## Related source (2026-11-30)
