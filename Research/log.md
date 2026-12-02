@@ -5,6 +5,13 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2026-12-02] ingest | Hormozi 2026 harsh business lessons thread
+- Raw: [[raw/transcripts/lyle-x-share-2128161468113993866]] (sha256 `9753e6d6fd6ddf8bd0a7b8e8661bb0e22664b7e53ed74537e6da785788d0d942`)
+- 25-post thread by Alex Hormozi (@AlexHormozi), 2026-12-02: "Harsh business lessons I learned in 2026." Talent density over headcount (smart and hungry over track record, above-market pay, fewer better people), flat orgs over managers, hold the standard, orient around speed. Lyle's note: "Freaking goldmine here."
+- Created: [[offshoots/harsh-business-lessons-2026]]
+- Updated: [[alex-hormozi]]
+- Index and X shares log updated.
+
 ## [2026-12-02] ingest | Grok Bot event-driven triggers (DotComParker quote of @bot)
 - Raw: [[raw/transcripts/lyle-x-share-2127934801739198951]] (sha256 `37baa65623d8252a06004ab244fae5ce842c88600dbe9dce43d9148a232a5074`)
 - Shared post by Parker 🐐 (@DotComParker) quotes the official Grok Bot (@bot) announcement that bots now act when an event happens instead of checking apps on a schedule. Parker says you can save usage by sending that post to a bot and telling it to apply the update to existing routines. Lyle sent the link via Chief of Staff with no note.

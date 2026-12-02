@@ -15,7 +15,7 @@
 
 ## Entities
 
-- [[alex-hormozi]] — Business influence marker for practical offer, sales, customer value, and execution thinking.
+- [[alex-hormozi]] — Business influence on offers, sales, talent, and execution; 2026 leadership thread is in [[offshoots/harsh-business-lessons-2026]].
 - [[amway]] — Product-distribution company underlying the LTD Amway notes; currently treated as the platform beneath the leadership/training environment.
 - [[dale-jones]] — LTD Amway speaker emphasizing desired outcomes, generational wealth, Amway/LTD distinction, awareness, and systems through training.
 - [[faleth-capital]] — Lyle's family-office / private-index-fund architecture for contribution-based compensation, earned equity, and contributor governance.
@@ -51,6 +51,7 @@
 - [[offshoots/family-formation-demographic-flywheel]] — Required loop for fertility at scale: good jobs → early marriage → inexpensive housing → children → community growth → schools/demand → more jobs.
 - [[offshoots/family-legacy-as-mission-multiplier]] — Business is repeatedly framed as a vehicle for family, marriage, legacy, and generational impact.
 - [[offshoots/holy-grail-of-investing]] — Dalio/Robbins frame: 8–12 non-correlated investments + security/growth/dream buckets; contested retail-access claim (SEC/DOL).
+- [[offshoots/harsh-business-lessons-2026]] — Hormozi's 2026 talent and leadership thread: hire smart and hungry, raise IQ density, flatten management, hold the standard, move fast. Lyle called it a goldmine.
 - [[offshoots/honor-edification-and-communication-rhythm]] — Healthy duplication depends on honoring the mentorship chain, edifying the right people, and maintaining clear communication rhythms.
 - [[offshoots/identity-and-belief-drive-behavior]] — Lasting behavioral change comes from identity and belief change, not temporary motivation or surface discipline.
 - [[offshoots/if-it-scales-its-free]] — Hormozi split: what scales is free; what doesn't gets a price. Lyle also ties this to the business model behind flat-rate AI plans.

@@ -18,6 +18,7 @@ Index of X posts Lyle forwarded via Telegram. Each row links to raw ingest under
 
 | Telegram date | Status ID | Lyle note | Raw ingest | Distilled / related |
 |---------------|-----------|-----------|------------|---------------------|
+| 2026-12-02 | [2128161468113993866](https://x.com/AlexHormozi/status/2128161468113993866) | Freaking goldmine here | [[research/raw/transcripts/lyle-x-share-2128161468113993866]] | [[research/concepts/offshoots/harsh-business-lessons-2026]] |
 | 2026-12-02 | [2127934801739198951](https://x.com/DotComParker/status/2127934801739198951) | via Chief of Staff; no note from Lyle | [[research/raw/transcripts/lyle-x-share-2127934801739198951]] | [[research/faleth/process/messaging-ui-as-agent-operating-surface-2026]] |
 | 2026-11-27 | [2126087729758847276](https://x.com/harrygestetner1/status/2126087729758847276) | via Chief of Staff; been curious about Eight Sleep for a while; likes that Orion may offer something similar without a subscription | [[research/raw/transcripts/lyle-x-share-2126087729758847276]] | — |
 | 2026-11-24 | [2125175732758520056](https://x.com/elonmusk/status/2125175732758520056) | Pretty genius way to describe intelligence | [[research/raw/transcripts/lyle-x-share-2125175732758520056]] | [[research/concepts/offshoots/intelligence-as-compression-and-correlation]] |
