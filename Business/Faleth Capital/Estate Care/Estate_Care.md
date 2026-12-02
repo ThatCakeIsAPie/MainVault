@@ -105,7 +105,7 @@ Estate Care works inside people's homes, around their families, often when nobod
 
 ## 9. Ground-Lease Communities
 
-Lyle's 2026-12-01 synthesis gives Estate Care a role in the multi-family ground-lease model described in [[One Billion Homes#10. Multi-Family, Ground Lease, and Dual Tracks|One Billion Homes §10]]. Faleth / Estate Care retains the land; residents own (or vest into) the unit. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+Lyle's 2026-12-01 synthesis gives Estate Care a role in the multi-family ground-lease model described in [[One Billion Homes#10. Multi-Family, Ground Lease, and Financing Tracks|One Billion Homes §10]]. Faleth / Estate Care retains the land; residents own (or vest into) the unit. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
 
 **Permanent governance.** Paid professionals handle open-book reserves, fee collection, delinquency, and maintenance from day one, using [[The Governance Framework]]. Residents keep high-level strategic voting without neighbor-on-neighbor policing. That is the alternative to a volunteer HOA acting as a micro-government.
 

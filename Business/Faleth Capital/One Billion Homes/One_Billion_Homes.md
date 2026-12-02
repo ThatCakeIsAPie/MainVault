@@ -133,6 +133,8 @@ The **Component Plant** is how framing and the trades get faster. Wall panels, t
 
 The plant sells to other builders too. Whatever our own homes can't use yet goes to other builders, Habitat for Humanity affiliates among them, which keeps the line running at full speed and lowers the cost of every unit. A home built by a competitor with our panels and our trained crews still counts toward the mission. Plant sales are business-to-business, so the referral program doesn't apply to them ([[The Marketing and Brand Framework#2. The Referral Program|the Marketing and Brand Framework]]).
 
+Lyle's 2026-12-01 synthesis (v2.3) adds a procurement arm, [[Faleth Supply Chain]], that buys direct from mills and factories and prefabricates core assemblies, aiming for a 20–30% cut in hard material costs. Once it can feed One Billion Homes, it can operate as its own subsidiary and sell to outside builders — the same idea as the plant sales above. ^[raw/conversations/faleth-master-vision-v2.3-2026-12-01.md]
+
 ---
 
 ## 8. Where It Meets the Old Rules
@@ -160,25 +162,25 @@ The hand-off also protects the guarantee. Estate care crews visit every home on 
 Because One Billion Homes builds whole blocks at a time, its homes give estate care its densest routes. A crew that serves a whole street spends its day working instead of driving.
 
 
-## 10. Multi-Family, Ground Lease, and Dual Tracks
+## 10. Multi-Family, Ground Lease, and Financing Tracks
 
-Lyle's 2026-12-01 synthesis adds a multi-family path alongside the single-family build-and-sell model in the sections above. These are his positions, not a rewrite of the numbered-home sale mechanics. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+Lyle's 2026-12-01 synthesis adds a multi-family path alongside the single-family build-and-sell model in the sections above. These are his positions, not a rewrite of the numbered-home sale mechanics. The v2.3 draft replaces the earlier Track A / Track B pair with three tracks, meant to keep capital moving, earn interest on Faleth's own development margin, and give residents a clean exit, while staying outside Texas Property Code Chapter 5 executory-contract rules. ^[raw/conversations/faleth-master-vision-v2.3-2026-12-01.md]
 
 **Structure and land come apart.** The resident can own the unit; Faleth / [[Estate Care]] keeps the land on a ground lease. The aim is to avoid ordinary condo failure modes: developer defect liability, lender warrantability when too many units sit with absentee investors, and a volunteer HOA acting as a micro-government. Paid professional governance for those communities lives with [[Estate Care]].
 
-**Track A** is a standard down payment and a mortgage or cash purchase. Because homes are built below market value, selling a portion of a multi-family building this way is how the build recoups construction outlay on day one.
+**Track 1** is a traditional bank mortgage. The buyer uses an outside lender, and the bank pays Faleth in full at closing. That recoups construction outlay on day one, with no default risk on Faleth's books. This is the role Track A had in the earlier draft.
 
-**Track B** is a 5-year rent-to-own vesting cliff. Lyle's position: the first five years are a standard vesting period, the kind common in investment relationships and similar arrangements. Payments in those years are plain rent, and those five years are the down payment. There is no equity to gain until the down payment is complete. If you never made the down payment, you never would have gotten the house, so leaving before year 5 means no earned equity is lost — not a forfeiture, and so it fits Faleth's no-forfeit rule. A resident can move to another unit in the complex or the Faleth ecosystem without resetting that clock. At year 5, the designated equity portion vests retroactively as an earned down payment, then becomes a 30-year mortgage-style equity position. Vested owners can sell back to One Billion Homes or Estate Care, sell on the open market to an owner-occupant, or roll the equity into a single-family One Billion Homes house.
+**Track 2** is an in-house flexible mortgage: a warranty deed, a promissory note, and a deed of trust, so the resident has legal title on day one, plus a guaranteed buyback or right of first refusal. The resident can sell back to Faleth for an immediate equity payout, or sell on the open market. This is how the office earns 30-year interest on its own development equity — units built at a discount and financed at market value. When a unit comes back, [[Estate Care]] refreshes it and it re-enters the pipeline, so the complex doesn't stall at full.
 
-**Interest on development margin.** Units held free-and-clear and placed on those 30-year notes are financed at market value after being built at a discount, so the office would earn interest on its own development equity.
+**Track 3** is a standard market-rate lease paired with a separate resident loyalty program that accrues equity credits. No money down. The first six years are a standard vesting period, the kind common in investment relationships and similar arrangements, and they are the down payment. Payments in those years are plain rent. Leaving before year 6 is a normal lease end. There is no equity to gain until the credits vest, so leaving early loses no earned equity — not a forfeiture, and so it fits Faleth's no-forfeit rule. A resident can move to another unit in the complex or the Faleth ecosystem without resetting that clock. At month 72, the credits vest as a 20% down payment into Track 2. (Lyle's earlier Track B framing was the same idea on a five-year cliff; v2.3 moves it to six years and a separate loyalty program, so a departure is just a lease ending rather than a forfeited contract.)
+
+**Rate as a throttle.** While construction capital still needs to come back, Track 2 rates stay at or slightly above market, which steers buyers toward Track 1. Once the build is recouped, Track 2 rates can drop about 1.5–2.0% below market, so remaining buyers take the in-house note and the office starts stacking interest on house-money units.
 
 **Organs of cells.** In a high-velocity model the bottlenecks are often permitting, land prep, and closing speed, not just crews. The synthesis calls for specialized cells — "organs" — that exist to crush one bottleneck: a permitting organ that works with city councils, a land-prep organ that pre-stages lots. Fighting one zoning battle for 100 multi-family units amortizes that friction compared to 100 separate lots. That sits on top of the stage cells already in §3, rather than replacing them.
 
-**Texas Property Code Chapter 5.** Track B has to be structured with Texas real estate counsel — for example a standard lease plus an option-to-purchase or equity-credit vesting agreement — so it stays inside executory-contract rules. Governing documents should also cap absentee investors, to protect conventional mortgage warrantability.
+**Texas Property Code Chapter 5.** Track 2 is structured as a real mortgage (title on day one) and Track 3 as a standard lease plus a separate loyalty program, so neither is an executory contract. Texas real estate counsel still has to set the documents. Originating more than five seller-financed residential loans in a 12-month period in Texas requires a licensed Residential Mortgage Loan Originator; the plan is to start with third-party flat-fee RMLOs, then stand up [[Faleth Lending]] in-house. Governing documents should also cap absentee investors, to protect conventional mortgage warrantability.
 
-The office pool's existing half-liquid rule in [[The Financial Framework]] is the dry powder for buying land in a downturn, with the 30-year housing notes as the stable cash-flow side of that barbell. The long-horizon flagship that uses this model is the [[offshoots/radial-tower-complex]].
-
-
+The office pool's existing half-liquid rule in [[The Financial Framework]] is the dry powder for buying land in a downturn, with the 30-year housing notes as the stable cash-flow side of that barbell. The long-horizon flagship that uses this model is the [[offshoots/radial-tower-complex]]. The v2.3 draft locks that flagship as Option B: 619 residential units.
 
 ## Related source (2026-11-30)
 

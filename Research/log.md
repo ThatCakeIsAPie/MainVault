@@ -5,6 +5,15 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2026-12-01] ingest | Faleth master vision v2.3 (financing tracks and supply chain)
+- Raw: [[raw/conversations/faleth-master-vision-v2.3-2026-12-01]] (sha256 `19e5b694761aed35741859190979baf2e254055dd1a5752cc5cb71ff9944f570`)
+- Newer, more fleshed-out version of this morning's v2.0 synthesis (same day). Claims are Lyle's positions, not external fact. The file was labeled as a One Billion Homes update; the document itself is the Faleth-wide master vision, so the subsidiary framework in `One_Billion_Homes.md` §§1–9 was not replaced.
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md` (§7 short note on [[Faleth Supply Chain]] and a 20–30% hard-material cost target; §10 rewritten for the 3-track financing architecture, rate throttle, evergreen buyback, RMLO / [[Faleth Lending]], and Texas ch.5 structure). The Nov 30 Hormozi related-source note, the §9 Estate Care hand-off, and the §1 supply-flooding / anti-deed-restriction lines were kept.
+- Track A/B (5-year rent-to-own cliff) is superseded in this draft by Track 1 (bank mortgage), Track 2 (in-house flexible mortgage, title on day one), and Track 3 (standard lease + 6-year loyalty credits vesting as a 20% down payment into Track 2). Lyle's no-forfeit / vesting-as-down-payment framing is kept and applied to Track 3. Internal unit portability, not restated in v2.3, is carried forward.
+- The v2.3 lines that give Estate Care full family-office duties and that pay the performance fee directly to Class B operators were not used; this morning's ruling stands (original canon docs).
+- Fixed the Estate Care wikilink to the renamed §10 heading. No other pages edited. Radial tower Option B (619 units, locked schedule, target economics, two-tier parks) is in the raw file and not yet folded into [[offshoots/radial-tower-complex]].
+- Index unchanged.
+
 ## [2026-12-01] ingest | YouTube comment on scarcity as the first principle of economics
 - Raw: [[raw/transcripts/youtube-comment-marcusmoonst-2026-12-01]] (sha256 `50c834e6dbcf3a8d40a65a1b39af747461017132109778c9b05745d8ea24cece`)
 - YouTube comment by @MarcusMoonst... (handle truncated in the screenshot). Posted "about 6 days ago" as of 2026-12-01, so about 2026-11-25. Source video unidentified (thumbnail of a person, runtime 27:26, partial title ending in "Oil").
