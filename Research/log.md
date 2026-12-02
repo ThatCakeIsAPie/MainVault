@@ -5,6 +5,11 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2026-12-02] ingest | Grok Bot event-driven triggers (DotComParker quote of @bot)
+- Raw: [[raw/transcripts/lyle-x-share-2127934801739198951]] (sha256 `37baa65623d8252a06004ab244fae5ce842c88600dbe9dce43d9148a232a5074`)
+- Shared post by Parker 🐐 (@DotComParker) quotes the official Grok Bot (@bot) announcement that bots now act when an event happens instead of checking apps on a schedule. Parker says you can save usage by sending that post to a bot and telling it to apply the update to existing routines. Lyle sent the link via Chief of Staff with no note.
+- Updated: [[faleth/process/messaging-ui-as-agent-operating-surface-2026]] with a short 2026-12-01 product note. No new page. Index unchanged.
+
 ## [2026-12-01] ingest | Faleth master vision v2.3 (financing tracks and supply chain)
 - Raw: [[raw/conversations/faleth-master-vision-v2.3-2026-12-01]] (sha256 `19e5b694761aed35741859190979baf2e254055dd1a5752cc5cb71ff9944f570`)
 - Newer, more fleshed-out version of this morning's v2.0 synthesis (same day). Claims are Lyle's positions, not external fact. The file was labeled as a One Billion Homes update; the document itself is the Faleth-wide master vision, so the subsidiary framework in `One_Billion_Homes.md` §§1–9 was not replaced.
