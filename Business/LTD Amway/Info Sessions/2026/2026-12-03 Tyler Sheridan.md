@@ -48,4 +48,22 @@ Most people see bad results, go to the healthcare provider, they say they need d
 A lot of doctors dont know what they are doing, just prescribe what they are compensated for and go "what can I sell them?"
 Most people are running helpless when it comes to your own body, they are complete sheep and obey, and it has destroyed their quality of life.
 If you love your family, the people in your circle, they need to be on this so they know their own bodies and get empowered.
-Where do you rank Val
+Where do you rank Valdura in terms of long term income? It should be the #1 by far. If someone is done losing weight, they stop taking GLPs. But they don't leave the app, because their health lives there. And to save money on it, they pay for the membership.
+One person isn't using Valdura, but still kicking butt in terms of the Amway membership.
+The Amway Membership pays for itself, between $40 off their order and $50+ in free product
+Listen for needs, fill needs, connect with people honestly and genuinely, it is the same business model as before, we just have new products and services to sell.
+Every form of healthcare is going to telehealth. You are not going to go to have in person visits when you can get your bloodwork at home, you send it out and get your results back in a week. Most primary care people set you up with an MP rather than the actual doctors.
+Who can we monetize with this? Fitness coaches can have the whole monopoly with their clients and monetize it all rather than have their clients go spend their supplements money somewhere else.
+When he realized that some people he talked to werent interested in business, he just asked that since they work out, if they take protein, peptides, etc. They said protein, he asked what they take. If they aren't taking it serious and arent spending much, probably not the customer. If they spend real money on it, they are a good potential customer.
+Amway is not complicated, dont confuse the complexity of building yourself with the simplicity of building Amway.
+We aren't talking about a 5k personal circle, but 10k personal circles in the future.
+This is a training ground. You should be hungry to share, to contribute to the room, to want to be up there and giving back to the room.
+2027, this room is going to relaunch their businesses.
+Customer launches and subscriptions are the new sexy. This is what we do.
+He is expecting there to be a line of 5-10 people adding customers on subscription to their personal circle
+He expects you to make money here, not to just sit here but to win here
+You are going to have customers on subscription, and it will be a warm lead pool for potential IBOs.
+*Put simply, we are getting customers and finding potential IBOs through that.*
+Networking is very alive, we will meet people in the marketplace, it is not the time of telekinetic contacting. LinkedIn is beautiful, instagram is beautiful. Next year, we have trainings on integrating AI workflows to your business.
+You are still going to have conversations with people and meeting people out in the marketplace.
+I am either going to find someone who wants an opportunity or not, offer them products, and they will want an opportunity later.
