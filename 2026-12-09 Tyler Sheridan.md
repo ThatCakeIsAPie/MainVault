@@ -40,4 +40,10 @@ There were times that she felt like there was fake positivity in the room, but i
 For 3 months, he was taking action, and she wasn't and she was just judging everything he was doing. Their upline got so mad they had to recall a message.
 Tyler Sheridan told them once "if you aren't making money, then leave. We have plenty of people here."
 Tyler had to tell her, because she was so negative, that he wont work with her or her husband unless she changes her attitude.
-When she had a friend quit, she was salty and mad, she told her upline about it and that is what they are there for. You can be frustrated a
+When she had a friend quit, she was salty and mad, she told her upline about it and that is what they are there for. You can be frustrated and have a PMA at the same time. If you don't outlet it, you will blow up, you have to field your frustration.
+Books- The Happiness Advantage, The Gap and the Gain, The Obstacle is the Way
+Build your PMA Daily: every night, write down 3 wins
+"What stands in the way can become the way" Marcus Auraleus
+When Thomas Edison's factory burned down, he woke his family up and said "look, you may never see a fire like this again". He wasn't affected.
+Post-Traumatic Growth- Coming out of hardship stronger than you were before
+This business is exactly what you think it is. If you think it is the best, it is. If you think it is the worst thing ever, it is.
