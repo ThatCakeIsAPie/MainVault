@@ -12,6 +12,8 @@ confidence: medium
 
 **Lyle's idea (2026-12-14):** "Next project idea: getting this and working on the omarchy port." This is Lyle's own project note, not an outside claim. ^[raw/documents/deepcomputing-dc-roma-riscv-mainboard-iii-2026-12-14.md]
 
+**Lyle's pick (2026-12-14):** the **Basic / 16GB RAM / No SSD board at $699**. He already owns a **Framework Laptop 13**, so the plan is to put the board in his own laptop rather than buy a laptop bundle.
+
 ## The board
 
 DeepComputing **DC-ROMA RISC-V Mainboard III**, a RISC-V mainboard for the **Framework Laptop 13**. ^[raw/documents/deepcomputing-dc-roma-riscv-mainboard-iii-2026-12-14.md]
@@ -33,7 +35,6 @@ DeepComputing **DC-ROMA RISC-V Mainboard III**, a RISC-V mainboard for the **Fra
 
 ## Open questions
 
-- Does Lyle want the Basic board in the case, or a laptop bundle?
 - Will the community port run on the DC-ROMA mainboard, and drive the Framework screen, keyboard and battery?
 - Is there a newer official Omarchy RISC-V effort since September?
 - Why does this project catch his eye, and how does it fit his current season?

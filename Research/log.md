@@ -1433,3 +1433,4 @@
 - Raw: [[raw/documents/deepcomputing-dc-roma-riscv-mainboard-iii-2026-12-14]] (sha256 `ad9cdf6fcf201152d4855e8ebce513b5f639440015be598437fc8a311bd63a97`)
 - DeepComputing store page. Linked variant Basic / 16GB / no SSD is $699, pre-order. SpacemiT K3. Lyle's note: "Next project idea: getting this and working on the omarchy port."
 - Created: [[personal/dc-roma-omarchy-riscv-port]] — hardware facts, community Omarchy RISC-V port status, open questions.
+- 2026-12-14 | update | personal/dc-roma-omarchy-riscv-port.md | Lyle picked the $699 Basic 16GB board; he already owns a Framework 13
