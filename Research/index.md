@@ -152,6 +152,7 @@
 ## Personal vision
 
 - [[personal/eyeglass-prescription]] — Current eyeglass Rx (exam 2026-10-12, expires 2028-10-12).
+- [[personal/dc-roma-omarchy-riscv-port]] — Lyle's project idea (2026-12-14): buy the DC-ROMA RISC-V Mainboard III for Framework Laptop 13 and work on the Omarchy RISC-V port.
 - [[Personal/Dream Compound Vision]] — Long-term sovereign compound: remote businesses, family presence, advanced manufacturing and AI “brain” (dream-building, not church sermon).
 
 ## Comparisons

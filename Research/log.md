@@ -1428,3 +1428,8 @@
 
 ## [2026-11-11] Heroes-side read of Faleth first subsidiary notes
 - Added ltd-amway/playbooks/heroes-side-read-faleth-first-subsidiary-2026-11-11.md, linked to faleth/heroes-faleth-first-subsidiary-and-model-case-2026-11-11.md (not edited).
+
+## [2026-12-14] ingest | DC-ROMA RISC-V Mainboard III + Omarchy port idea
+- Raw: [[raw/documents/deepcomputing-dc-roma-riscv-mainboard-iii-2026-12-14]] (sha256 `ad9cdf6fcf201152d4855e8ebce513b5f639440015be598437fc8a311bd63a97`)
+- DeepComputing store page. Linked variant Basic / 16GB / no SSD is $699, pre-order. SpacemiT K3. Lyle's note: "Next project idea: getting this and working on the omarchy port."
+- Created: [[personal/dc-roma-omarchy-riscv-port]] — hardware facts, community Omarchy RISC-V port status, open questions.
