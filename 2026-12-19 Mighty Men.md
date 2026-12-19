@@ -17,3 +17,12 @@ As wonderful as the few was, it became a subculture inside of a culture. It was 
 From 2000 to 2004, they were having the largest men's gatherings in America. They had 500-2000 headcount men's conferences while trying to develop an infrastructure of men.
 In the process, a group was formed for one purpose, to ensure that Christ's vision becomes "it is done"
 Men get their feelings hurt, they get offended, he doesn't understand because he has never lived under a spirit of offense.
+Back in 2013, Garrett was still a Navy SEAL. And they were meeting at Rudy's every saturday morning, and to dial those in with the men. Get the language and the DNA of the house into your spirit. The challenge has always been leadership and commitment, the structure piece.
+What will be the challenge of your marriage? Business? Finances? Structure. How well you lead is structure.
+Around 2012-2013, they were having mens conferences of thousands. On the other hand, the gatherings became 300.
+They want to make the net really big, but Mighty Men is not their men's ministry, but the discipleship arm of their men's ministry. It is a gathering for strategic training and discipleship. It isn't enough to come to a church, but to be discipled.
+The idea was to have kings that would reproduce and produce kings. Over the years, they have many kings leave, get divorced, etc.
+In 2018, they were invited to speak at a church in San Diego, at a men's conference they have out in the middle of the desert. There, Keith got a lot of revelation of what they need to do for men.
+In 2019, they called a meeting and laid out the document that became the Mighty Men Path
+A subculture is when people are more loyal to a lower leader than the larger team.
+The idea is that they create a fallible enough model, and that they come to churches across the world. His first 15 years of the church, he traveled the world.
