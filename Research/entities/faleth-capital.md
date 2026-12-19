@@ -1,16 +1,16 @@
 ---
 title: Faleth Capital
 created: 2026-06-06
-updated: 2026-11-11
+updated: 2026-12-01
 type: entity
 tags: [company, business, philosophy, governance]
-sources: [raw/transcripts/claude-memory-2026-05-16.md, Business/Faleth Capital/The Contribution Framework.md, Business/Faleth Capital/The Equity Framework.md, Business/Faleth Capital/The Governance Framework.md]
+sources: [raw/transcripts/claude-memory-2026-05-16.md, Business/Faleth Capital/The Contribution Framework.md, Business/Faleth Capital/The Equity Framework.md, Business/Faleth Capital/The Governance Framework.md, raw/conversations/faleth-master-vision-2026-12-01.md]
 confidence: high
 ---
 
 # Faleth Capital
 
-Faleth Capital is Lyle Cole's evergreen holding company / private-index-fund architecture for building businesses that eliminate the wage/salary model and align operators, contributors, customers, and capital around value creation rather than fixed labor cost.
+Faleth Capital is Lyle Cole's family office / private-index-fund architecture for building businesses that eliminate the wage/salary model and align operators, contributors, customers, and capital around value creation rather than fixed labor cost.
 
 ## Core Thesis
 
@@ -22,6 +22,15 @@ Faleth treats business as a discipleship and economic-governance vehicle, not me
 - Equity should be earned through real contribution and reinvestment, as in [[offshoots/earned-equity-through-contribution]].
 - Governance should be handled by contributors bearing the consequences of the system, as in [[offshoots/self-governance-by-contributors]].
 - The business should become a repeatable operating system / factory, tying to [[offshoots/factory-over-product-thinking]].
+
+
+## Ownership revival and incubator framing (2026-12-01)
+
+Lyle's 2026-12-01 synthesis treats Faleth as an incubator and operating system for high-agency builders, not locked to one industry. [[One Billion Homes]] and [[Estate Care]] are the flagship reference architecture. The cultural thesis is an **ownership revival**: a society of permanent renters — of jobs, homes, spending, even vehicles — has little reason to steward what it does not own. The fix is structural, not moral: change the incentives so ownership is the easy default. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+
+Multiple paths to wealth already sit in the frameworks. Executives are paid 14% of the office fee ([[Business/Faleth Capital/The Financial Framework|The Financial Framework]]). Class B holders gain when the MCA performance fee lands in office equity and lifts book value per share ([[Business/Faleth Capital/The Equity Framework|The Equity Framework]]). The synthesis's point is that operators can compound on Class B without having to become Class A.
+
+The nested risk stack is on [[foundational/faleth-capital-economic-philosophy]]. The long-horizon flagship is the [[offshoots/radial-tower-complex]].
 
 ## Relationship to Lyle's Sequencing
 

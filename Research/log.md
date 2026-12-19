@@ -5,6 +5,65 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2026-12-02] ingest | Hormozi 2026 harsh business lessons thread
+- Raw: [[raw/transcripts/lyle-x-share-2128161468113993866]] (sha256 `9753e6d6fd6ddf8bd0a7b8e8661bb0e22664b7e53ed74537e6da785788d0d942`)
+- 25-post thread by Alex Hormozi (@AlexHormozi), 2026-12-02: "Harsh business lessons I learned in 2026." Talent density over headcount (smart and hungry over track record, above-market pay, fewer better people), flat orgs over managers, hold the standard, orient around speed. Lyle's note: "Freaking goldmine here."
+- Created: [[offshoots/harsh-business-lessons-2026]]
+- Updated: [[alex-hormozi]]
+- Index and X shares log updated.
+
+## [2026-12-02] ingest | Grok Bot event-driven triggers (DotComParker quote of @bot)
+- Raw: [[raw/transcripts/lyle-x-share-2127934801739198951]] (sha256 `37baa65623d8252a06004ab244fae5ce842c88600dbe9dce43d9148a232a5074`)
+- Shared post by Parker 🐐 (@DotComParker) quotes the official Grok Bot (@bot) announcement that bots now act when an event happens instead of checking apps on a schedule. Parker says you can save usage by sending that post to a bot and telling it to apply the update to existing routines. Lyle sent the link via Chief of Staff with no note.
+- Updated: [[faleth/process/messaging-ui-as-agent-operating-surface-2026]] with a short 2026-12-01 product note. No new page. Index unchanged.
+
+## [2026-12-01] ingest | Faleth master vision v2.3 (financing tracks and supply chain)
+- Raw: [[raw/conversations/faleth-master-vision-v2.3-2026-12-01]] (sha256 `19e5b694761aed35741859190979baf2e254055dd1a5752cc5cb71ff9944f570`)
+- Newer, more fleshed-out version of this morning's v2.0 synthesis (same day). Claims are Lyle's positions, not external fact. The file was labeled as a One Billion Homes update; the document itself is the Faleth-wide master vision, so the subsidiary framework in `One_Billion_Homes.md` §§1–9 was not replaced.
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md` (§7 short note on [[Faleth Supply Chain]] and a 20–30% hard-material cost target; §10 rewritten for the 3-track financing architecture, rate throttle, evergreen buyback, RMLO / [[Faleth Lending]], and Texas ch.5 structure). The Nov 30 Hormozi related-source note, the §9 Estate Care hand-off, and the §1 supply-flooding / anti-deed-restriction lines were kept.
+- Track A/B (5-year rent-to-own cliff) is superseded in this draft by Track 1 (bank mortgage), Track 2 (in-house flexible mortgage, title on day one), and Track 3 (standard lease + 6-year loyalty credits vesting as a 20% down payment into Track 2). Lyle's no-forfeit / vesting-as-down-payment framing is kept and applied to Track 3. Internal unit portability, not restated in v2.3, is carried forward.
+- The v2.3 lines that give Estate Care full family-office duties and that pay the performance fee directly to Class B operators were not used; this morning's ruling stands (original canon docs).
+- Fixed the Estate Care wikilink to the renamed §10 heading. No other pages edited. Radial tower Option B (619 units, locked schedule, target economics, two-tier parks) is in the raw file and not yet folded into [[offshoots/radial-tower-complex]].
+- Index unchanged.
+
+## [2026-12-01] ingest | YouTube comment on scarcity as the first principle of economics
+- Raw: [[raw/transcripts/youtube-comment-marcusmoonst-2026-12-01]] (sha256 `50c834e6dbcf3a8d40a65a1b39af747461017132109778c9b05745d8ea24cece`)
+- YouTube comment by @MarcusMoonst... (handle truncated in the screenshot). Posted "about 6 days ago" as of 2026-12-01, so about 2026-11-25. Source video unidentified (thumbnail of a person, runtime 27:26, partial title ending in "Oil").
+- Relayed Lyle context (via Chief of Staff): he loves it because it applies so well to business. Theme: scarcity and allocation as a core business principle.
+- Created: [[foundational/scarcity-unlimited-wants-limited-means]]
+- Index updated.
+
+## [2026-12-01] update | Track B vesting-period framing
+- Lyle's added take: the first five years are a standard vesting period, common in investment relationships and similar arrangements. There is no equity to gain until the down payment is complete; if you never made the down payment, you never would have gotten the house, so no earned equity is lost.
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md` §10 Track B. Texas counsel line unchanged. Raw file not edited.
+
+## [2026-12-01] update | Settled three open questions from the Faleth master-vision ingest
+- Lyle: default to the original canon docs; the 2026-12-01 synthesis lacked full context on the performance fee and the family office, so those lines are not used.
+- Performance fee and family office follow the Financial and Equity frameworks and the Constitution: the 20% performance fee lands in office equity and lifts Class B book value; cash dividends come from 30% of the office's share of subsidiary fees; Faleth Capital itself is the multi-family office; Estate Care Premium is household coordination, with licensed legal and tax work at partner firms.
+- Track B (Lyle's position): years 1–5 are plain rent and are the down payment. Like a mortgage, you don't get the house if you don't finish the down payment, so leaving before year 5 means the equity was never earned — not a forfeiture of earned equity. Texas counsel to structure left as is.
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md`, `Business/Faleth Capital/Estate Care/Estate_Care.md`, [[foundational/faleth-capital-economic-philosophy]]. Raw file not edited. Open-question lines removed.
+
+## [2026-12-01] ingest | Faleth master vision, incubator & urban architecture (v2.0)
+- Raw: [[raw/conversations/faleth-master-vision-2026-12-01]] (sha256 `cfb8a750fce6a67f4cc580fcd2eb26d00420046c44f2da78921a539af0b890d6`)
+- Lyle's own 2026-12-01 strategy synthesis (from a conversation). Claims are his positions, not external fact.
+- Created: [[offshoots/radial-tower-complex]]
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md` (deed-restriction / supply-flooding note in §1; new §10 on ground lease, Track A/B, interest on development margin, organs of cells, Texas Property Code ch.5)
+- Updated: `Business/Faleth Capital/Estate Care/Estate_Care.md` (new §9 on ground-lease governance, service parity, closed-loop work, and the Family Office open question)
+- Updated: [[faleth-capital]] (family-office wording to match the Constitution; ownership-revival and incubator note)
+- Updated: [[foundational/faleth-capital-economic-philosophy]] (ownership revival; fractal barbell table; family-office wording in the architecture line)
+- Class B / 14% office fee and the 50/50 pool rule were already in the Financial and Equity frameworks; not rewritten. The synthesis's looser "Class B receives the performance fee" wording is noted as an open question, not used to overwrite canon.
+- Index updated.
+
+## [2026-11-30] ingest | Hormozi: How I Would Build a $10M Service Business (o64cI6tebnU)
+- Raw: [[raw/transcripts/youtube-o64cI6tebnU-2026-11-30]] (sha256 `59bdf2869edf4fda9b1dd68f2a347655cdfc4ae2a6d213bf904c7a0f87be86d3`)
+- Alex Hormozi, "How I Would Build a $10M Service Business (If I Had to Start Over)," uploaded 2026-08-29 (26:45). Scale or Fail episode with Caleb of Keys Roofing (St. Louis). Captions spell "Caleb"; the description spells "Kaleb."
+- Relayed Lyle context (via Chief of Staff, not a verbatim quote): file it in reference to One Billion Homes and the unnamed Estate Care company.
+- Updated: `Business/Faleth Capital/One Billion Homes/One_Billion_Homes.md` (wikilink to Estate Care in §9; short related-source note on the membership-after-install pattern).
+- Updated: `Business/Faleth Capital/Estate Care/Estate_Care.md` (short related-source note; membership after a finished job vs the free Full care period in §6).
+- Updated: [[alex-hormozi]] (this source).
+- Transcript from YouTube auto-captions (en-orig) via yt-dlp. TubeAlfred had no credits.
+- No new page, so index unchanged.
+
 ## [2026-11-27] ingest | Harry Gestetner Orion vs Eight Sleep offer (2126087729758847276)
 - Raw: [[raw/transcripts/lyle-x-share-2126087729758847276]] (sha256 `74d6139c2a679b31a1d53f44d9c95ca5d42b6820616b881e387efd2c00b47810`)
 - Harry Gestetner (@harrygestetner1), founder of Orion, quoted Drew Fallon (@drewfallon12) asking "Orion or 8 sleep?" on Black Friday. Harry offered to buy Drew an Eight Sleep and send a free Orion; if Drew prefers Eight Sleep, Harry would pay for a 2-year subscription and donate $1,000 to a charity of Drew's choice.
@@ -1369,3 +1428,9 @@
 
 ## [2026-11-11] Heroes-side read of Faleth first subsidiary notes
 - Added ltd-amway/playbooks/heroes-side-read-faleth-first-subsidiary-2026-11-11.md, linked to faleth/heroes-faleth-first-subsidiary-and-model-case-2026-11-11.md (not edited).
+
+## [2026-12-14] ingest | DC-ROMA RISC-V Mainboard III + Omarchy port idea
+- Raw: [[raw/documents/deepcomputing-dc-roma-riscv-mainboard-iii-2026-12-14]] (sha256 `ad9cdf6fcf201152d4855e8ebce513b5f639440015be598437fc8a311bd63a97`)
+- DeepComputing store page. Linked variant Basic / 16GB / no SSD is $699, pre-order. SpacemiT K3. Lyle's note: "Next project idea: getting this and working on the omarchy port."
+- Created: [[personal/dc-roma-omarchy-riscv-port]] — hardware facts, community Omarchy RISC-V port status, open questions.
+- 2026-12-14 | update | personal/dc-roma-omarchy-riscv-port.md | Lyle picked the $699 Basic 16GB board; he already owns a Framework 13
