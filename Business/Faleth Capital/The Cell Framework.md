@@ -1,7 +1,7 @@
 # The Cell Framework
 
 *How a subsidiary scales past a single team without adding hierarchy.*
-*Faleth Capital · Internal Framework · Version 2.1*
+*Faleth Capital · Internal Framework · Version 2.2*
 *Companion to [[The Contribution Framework]], [[The Governance Framework]], and the [[Faleth Capital Constitution]]. Financial and equity mechanics live in [[The Financial Framework]] and [[The Equity Framework]].*
 
 ---
@@ -33,6 +33,10 @@ A cell runs like an independent business — it just isn't a technically separat
 Those seams between cells are **interfaces**, and they are defined, not vague. Each one names what a cell is expected to output and what it can expect as input — specific and measurable, so a handoff either met the standard or it didn't. When two cells disagree about whether it did, the interface definition settles it, not a manager sitting above them both.
 
 A simple workflow shows the shape. The work runs from **Lead Generation** (sourcing opportunities and sending proposals) to **Closing** (turning a prospect's response into a signed agreement) to **Fulfillment** (producing the work and delivering it to the customer) to **Account Management** (staying with the customer after payment and feeding new work back to the top). Four cells, four chunks of one flow, each handing clean work to the next — and the last looping back to the first, the way a body feeds itself.
+
+### Organs of Cells (Crushing Bottlenecks)
+
+Every growing business eventually hits a single, stubborn constraint — permitting, land prep, closing speed, or a specialized supply bottleneck — that caps the throughput of the entire body. In a traditional firm, the answer is to create a new department head and a layer of bureaucracy. Here, we stay biological: cells can cluster into dedicated **organs** built exclusively to crush a single systemic bottleneck. An organ is simply a group of specialized cells operating side by side against one constraint, sharing interfaces and focus without adding a management layer above them.
 
 ---
 
@@ -86,7 +90,7 @@ A cell structure is never finished; it grows, splits, and re-forms as the work c
 
 **Disputes multiply and get harder to settle.** When Leads keep adjudicating things they didn't witness, or recalibration feels like factions negotiating rather than peers tuning shared dials, the cell may have outgrown its own self-governance — and that can happen at any size once a team has split into camps.
 
-**Work piles up at a seam.** A chronic backlog where one cell outruns the next is best read by the Leads on both sides — sometimes it's capacity, sometimes it wants a buffer step, sometimes the boundary is simply in the wrong place.
+**Work piles up at a seam.** A chronic backlog where one cell outruns the next is best read by the Leads on both sides — sometimes it's capacity, sometimes it wants a buffer step, sometimes it calls for spinning up a dedicated organ of cells, and sometimes the boundary is simply in the wrong place.
 
 **Two cells converge on the same work.** When a handoff goes trivial and the processes have merged, running two pools may cost more than it returns, and a merge makes the structure simpler and more honest.
 

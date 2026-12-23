@@ -4,7 +4,7 @@ Everyone gathers around, and a man you don't recognize is standing next to the o
 
 So... you were half right. But what does this mean for me?
 
-## Modern Work is Broken
+#### Modern Work is Broken
 We are taught to work hard. We always hear "work smarter, not harder" growing up. But rarely is either advice followed. Why?
 
 Let me ask you a simple question: If you get all your work done by noon, do you get paid for the full day and get to go home early? Of course not. You either get your hours cut for that day, or you are given the work of the guy taking his time who is "doing his best". You are actively "rewarded" for doing your work well, with more work.
@@ -51,7 +51,7 @@ Many will build a round table of A-player executives who they do pay based on th
 
 Many business owners live in fear of the very people they lead and pay a livelihood, because they fear that if they stop watching over their every move, they stop working, and the business dies.
 
-## Alternatives have been Tried
+#### Alternatives have been Tried
 I dont want to make this document sound like we are the only ones to have ever noticed this dynamic either. FAR from it. Companies such as Semco in Brazil. Amway and WinCo (somewhat) in America, Mondragon in Spain. Many organizations have attempted to change this dynamic, many have created phenomenal success for themselves, but they all have flaws that keep them from becoming the titans of industry to replace the standard of work across the world.
 
 Cooperatives, usually have little margin to continue expansion and get capped around Dunbar's number of 150-250 people before administrative drag grinds everything to a halt.
@@ -68,7 +68,7 @@ And im not saying our model wont have flaws either, it absolutely will. We are h
 
 But we believe that the system contained within the documents is the best alternative that can be applied to any industry, regardless of scale. A small 5 person shop can implement it just as much as a 1 million+ headcount titan. Because ultimately, we need to dissolve what we know about business, tear it all down to its root, first principle components, if we are going to build it back up from scratch, better.
 
-## What is a Business?
+#### What is a Business?
 A business, truly, is nothing more than an organization that uses money as its primary incentive to achieving its desired outcome. That is it.
 
 An organization is merely an organized group of individuals, working together to accomplish a shared, united outcome. Businesses, charities, churches, grandma's bingo club, every form of organization boils down to the same exact thing.
@@ -81,7 +81,7 @@ When individuals going a similar direction band together, they make an organizat
 
 If that is the foundation, where did we go wrong?
 
-## Where it went Wrong
+#### Where it went Wrong
 Before the industrial revolution, most people were a farmer or small business owner. They owned their own shop, they had a farm, and if there was no one to buy their products or services or they couldn't produce them, they couldn't get their other essentials. Effort and reward was tangible.
 
 Then, came the assembly line. You were compensated for the amount of time you were turning a wrench. You needed to be interchangeable. It made sense, it was simple enough to track, and their work was simple enough that it didnt really matter who did it or how hard they worked. If they werent performing, it was obvious and they were cut from the line if they didnt improve. However, even back then, they had a glaring turnover problem. People simply didn't like the work, it felt inhuman. Ford paid his workers more so that they would actually show up and stay, but that higher pay came with its own stipulations.
@@ -102,7 +102,7 @@ So now, with all of that said, what is our alternative?
 
 Simple.
 
-## Our Way
+#### Our Way
 We threw out the roles. The status, the identities, the way of life. We reject the entire notion that your value is what someone else says it is. We embrace the notion that your freedom is dependent on the value you create for others. It is a philosophy built on *solving the problems of others*. The size, scope and volume of the problems you solve is what you get paid. Put simply:
 
 ***Make enough other people's dreams come true, and yours come true by default.***
@@ -123,9 +123,8 @@ It is a philosophy built on equivalent exchange and value creation, not value ex
 
 You are made in the image of God. Handcrafted by the Almighty. So are your family, your friends, your neighbors, those in your community, nation, and on this planet. It is time we start treating each other with the love and respect we were commanded in Matthew 7:12.
 
-## How We Did This
-A more detailed high-level overview is available in the [[Faleth Capital Constitution]].
-To summarize the documents in as digestible a framework as possible, along with the various frameworks going into the details.
+#### How We Did This
+A more detailed high-level overview is available in the [[Faleth Capital Constitution]]. To summarize the documents in as digestible a framework as possible, along with the various frameworks going into the details.
 
 What I want to communicate here is the underlying philosophies that determined *why* they were structured this way.
 
@@ -145,7 +144,7 @@ This is why primarily, our people are paid on two primary layers: gross profit p
 
 That being said, the idea of not having a trust worthy floor is still scary to many, which is why we actually have two separate layers in place for exactly that. The first is an optional minimum pay guarantee called the floor. It is a credited soft advance on their future earnings so they don't worry if they had a bad week and can make it up later. The second is referenced in section 1.4 in the [[Faleth Capital Constitution]] under the "Two Buckets Philosophy". But to paraphrase, we dont require, but strongly encourage those in our system to build a network marketing business on the side and to pour all the earnings from it into investments. Even if they don't make a killing in their side business, if they build it right, they can have a modest passive income feeding their investments, which eventually compounds into a full-time income, purely as a personal safety net. Because this is their "untouchable" income, this lets them be as aggressive as they want with their main income. The philosophy behind this is covered in section 1.3 in [[Faleth Capital Constitution]].
 
-Additionally, we want them to not just be paid like business owners, but to actually own a part of the business if they so desire. They can mint shares using their quarterly earnings to obtain equity in the family office and earn dividend income. They can burn their shares for quick cash in case of emergencies as well. They can eventually start a subsidiary with us funding it, given appropriate proof they will steward our investment well. If their subsidiary continues to perform well, they gain a board seat as a member of the family office itself and can invest their newly found wealth into a Managed Capital Account.
+Additionally, we want them to not just be paid like business owners, but to actually own a part of the business if they so desire. They can mint shares using their quarterly earnings to obtain equity in the family office and earn dividend income. They can burn their shares for quick cash in case of emergencies as well. They can eventually start a subsidiary with us funding it, given appropriate proof they will steward our investment well. If their subsidiary continues to perform well, they gain a board seat as a member of the family office itself and can invest their newly found wealth into Class C shares.
 
 The last major philosophy is that we refuse to entrap or ensnare our people in any form of coercion to keep them in the fold. They are here purely because they choose to be here, and see more benefit in remaining than in leaving. If someone cannot leave, they grow resentful and poison the culture. It is for this reason that we don't just tell them there is an exit door, we put a flashing neon sign above it. Again, we trust our people to be adults with autonomy, capable of making decisions for themselves. If they ever don't like something, they are free to leave. And if they find out that was a bad decision, they are welcome to come back, no repercussions.
 
