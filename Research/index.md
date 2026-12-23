@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-23 | Total pages: 153+
+> Last updated: 2026-12-01 | Total pages: 154+
 
 ## Meta / schema
 
@@ -15,7 +15,7 @@
 
 ## Entities
 
-- [[alex-hormozi]] — Business influence marker for practical offer, sales, customer value, and execution thinking.
+- [[alex-hormozi]] — Business influence on offers, sales, talent, and execution; 2026 leadership thread is in [[offshoots/harsh-business-lessons-2026]].
 - [[amway]] — Product-distribution company underlying the LTD Amway notes; currently treated as the platform beneath the leadership/training environment.
 - [[dale-jones]] — LTD Amway speaker emphasizing desired outcomes, generational wealth, Amway/LTD distinction, awareness, and systems through training.
 - [[faleth-capital]] — Lyle's family-office / private-index-fund architecture for contribution-based compensation, earned equity, and contributor governance.
@@ -33,6 +33,7 @@
 - [[foundational/faleth-capital-economic-philosophy]] — The philosophical foundation underlying [[faleth-capital]]'s structure.
 - [[foundational/five-step-sequencing-model]] — Lyle's framework for sequencing major life/business commitments rather than pursuing them simultaneously.
 - [[foundational/network-marketing-as-leadership-development-system]] — Network marketing, when approached seriously, functions primarily as a leadership development system rather than just a product distribution model.
+- [[foundational/scarcity-unlimited-wants-limited-means]] — Economics as meeting unlimited wants with limited means. Lyle loves the framing because it applies so well to business.
 
 **Offshoots (recurring situational patterns)**
 - [[offshoots/book-value-symmetry-and-anti-speculation]] — One observable valuation rule in every direction prevents punitive exits and speculative ownership games.
@@ -50,6 +51,7 @@
 - [[offshoots/family-formation-demographic-flywheel]] — Required loop for fertility at scale: good jobs → early marriage → inexpensive housing → children → community growth → schools/demand → more jobs.
 - [[offshoots/family-legacy-as-mission-multiplier]] — Business is repeatedly framed as a vehicle for family, marriage, legacy, and generational impact.
 - [[offshoots/holy-grail-of-investing]] — Dalio/Robbins frame: 8–12 non-correlated investments + security/growth/dream buckets; contested retail-access claim (SEC/DOL).
+- [[offshoots/harsh-business-lessons-2026]] — Hormozi's 2026 talent and leadership thread: hire smart and hungry, raise IQ density, flatten management, hold the standard, move fast. Lyle called it a goldmine.
 - [[offshoots/honor-edification-and-communication-rhythm]] — Healthy duplication depends on honoring the mentorship chain, edifying the right people, and maintaining clear communication rhythms.
 - [[offshoots/identity-and-belief-drive-behavior]] — Lasting behavioral change comes from identity and belief change, not temporary motivation or surface discipline.
 - [[offshoots/if-it-scales-its-free]] — Hormozi split: what scales is free; what doesn't gets a price. Lyle also ties this to the business model behind flat-rate AI plans.
@@ -67,6 +69,7 @@
 - [[offshoots/principles-permanent-parameters-adaptive]] — Protect durable commitments while continuously recalibrating context-sensitive operating dials.
 - [[offshoots/purpose-and-vision-as-focusing-mechanisms]] — Clear vision and purpose simplify decisions, priorities, reading lists, and relationships.
 - [[offshoots/purple-cow]] — Go after the hard, never-done-before thing; the ordinary gets scrolled past. Lyle treats this as a business and brand principle, not just a content tip.
+- [[offshoots/radial-tower-complex]] — Long-horizon Faleth flagship: concentric rings and a central tower as a 3D wealth ladder, with ground-lease land fees and a pedestrian utilidor.
 - [[offshoots/rejection-that-preserves-agency]] — A truthful rejection can preserve standards and equip future growth by making the present gap and route back legible.
 - [[offshoots/rejection-that-preserves-agency]] — A truthful rejection can preserve standards and equip future growth by making the present gap and route back legible.
 - [[offshoots/self-governance-by-contributors]] — People doing the work and bearing the consequences should govern the conditions under which they work.
@@ -149,6 +152,7 @@
 ## Personal vision
 
 - [[personal/eyeglass-prescription]] — Current eyeglass Rx (exam 2026-10-12, expires 2028-10-12).
+- [[personal/dc-roma-omarchy-riscv-port]] — Lyle's project idea (2026-12-14): buy the DC-ROMA RISC-V Mainboard III for Framework Laptop 13 and work on the Omarchy RISC-V port.
 - [[Personal/Dream Compound Vision]] — Long-term sovereign compound: remote businesses, family presence, advanced manufacturing and AI “brain” (dream-building, not church sermon).
 
 ## Comparisons

@@ -1,7 +1,7 @@
 ---
 title: Messaging UI as the Agent Operating Surface
 created: 2026-08-12
-updated: 2026-08-24
+updated: 2026-12-02
 type: principle
 tags: [ai, software, infrastructure, systems, leverage]
 sources:
@@ -13,6 +13,7 @@ sources:
   - raw/x-bookmarks/26-08-13/2088003994904113614.md
   - raw/transcripts/lyle-x-share-2088305236003926468.md
   - raw/transcripts/lyle-x-share-2091893618801885456.md
+  - raw/transcripts/lyle-x-share-2127934801739198951.md
 confidence: medium
 ---
 
@@ -52,6 +53,14 @@ Matt Palmer's article makes the substrate concrete rather than merely calling th
 The strongest operating example is the author's daily technology-demo loop: scan X bookmarks, draft an experiment, request approval, launch a Cursor Cloud agent, produce a prototype, and validate it with screen recording. That is a full **trigger → research → approval → execution → evidence** loop, not merely chat with a browser.
 
 This sharper architecture maps directly to Hermes: built-in/Honcho/vault project memory should remain layered; cron and events should trigger bounded work; delegate executors should return evidence; and high-impact authentication or purchases should stop at a human checkpoint. Persistent sessions buy convenience by increasing credential blast radius, so isolation, least privilege, revocation, and auditability matter more—not less.
+
+## Event-driven triggers (2026-12-01)
+
+Official @bot announcement: Grok Bot now starts work when an event happens, instead of checking apps on a schedule. The launch video shows scheduled routines such as "Check Gong calls every 10 minutes" rewritten as "Whenever a Gong call finishes," then a bot message fired when a pricing email arrived.
+
+Parker (@DotComParker) quoted that post and said you can save usage by sending the announcement to an existing Grok Bot and telling it to apply the update to current routines. That usage claim is his, not independently checked here. ^[raw/transcripts/lyle-x-share-2127934801739198951.md]
+
+This sharpens a line already on this page: bots can run from messages, schedules, or Slack/Git events. Event-first triggers are now the product default being pushed, and polling on a timer is the path they want people to leave.
 
 ## Product claims worth keeping
 
@@ -112,3 +121,4 @@ The market is catching up to a thesis Lyle already built: **messaging is the coc
 - [[raw/x-bookmarks/26-08-11/2087247083971760207]] — messaging-teammates workflow endorsement
 - [[raw/x-bookmarks/26-08-11/2087234458336604370]] — secondary launch description and screenshots
 - [[raw/x-bookmarks/26-08-13/2088003994904113614]] — Hermes Bot Mode public-beta launch and Desktop screenshots
+- [[raw/transcripts/lyle-x-share-2127934801739198951]] — official event-driven trigger announcement, plus Parker's tip to apply it to existing routines

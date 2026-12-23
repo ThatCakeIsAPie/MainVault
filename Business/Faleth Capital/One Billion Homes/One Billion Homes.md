@@ -14,6 +14,8 @@ Housing is the largest line in most household budgets, and construction producti
 
 We don't win by keeping prices high. A builder that profits from scarcity has every reason to keep supply short. We profit by lowering what it costs to build, and we sell at market. Selling below market only hands an arbitrage paycheck to flippers and forces adversarial deed restrictions, so the way prices fall is **flooding the supply curve**: compress build costs and build times, capture full market margin, compound capital rapidly, and drive down local rents and home prices naturally via supply and demand. Builders who can't keep up either raise their standards or leave the market, and their customers become ours. Every home a competitor builds to our standard still counts toward the mission.
 
+Deed restrictions that police resale (the Habitat for Humanity model) are not the path either — they put a legal leash on the customer. Lyle's 2026-12-01 synthesis keeps the sell-at-market rule and adds the mechanism: compress build cost and cycle time, capture full market margin, and flood supply. Even if investors buy units, they have to rent them, which tends to bring local rents down first and then broader prices. The "$300k build on a $600k market home" figure in that note is an example, not a change to the reference model above. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+
 **Every home is numbered.** Each one carries a plaque — *Home #412 of 1,000,000,000* — and the running count is public, on the website and on the trucks. The first public milestone is one million. The count is the score, and the crews who built each number can point to it.
 
 ---
@@ -131,6 +133,8 @@ The **Component Plant** is how framing and the trades get faster. Wall panels, t
 
 **Vertical Material Procurement (`Faleth Supply Chain`).** Traditional construction stacks distributor markups, subcontractor overhead, and GC fees on top of raw materials. Buying direct from mills and factories and pairing that with prefabricated core assemblies targets a **20%–30% reduction in hard material costs**. Once built to feed One Billion Homes, the procurement and prefabrication arm can spin out as its own standalone Faleth subsidiary (`Faleth Supply Chain`), selling materials and panels to outside builders — Habitat for Humanity affiliates among them — at a profit. A home built by a competitor with our panels and our trained crews still counts toward the mission. Plant sales are business-to-business, so the referral program doesn't apply to them ([[The Marketing and Brand Framework#2. The Referral Program|the Marketing and Brand Framework]]).
 
+Lyle's 2026-12-01 synthesis (v2.3) adds a procurement arm, [[Faleth Supply Chain]], that buys direct from mills and factories and prefabricates core assemblies, aiming for a 20–30% cut in hard material costs. Once it can feed One Billion Homes, it can operate as its own subsidiary and sell to outside builders — the same idea as the plant sales above. ^[raw/conversations/faleth-master-vision-v2.3-2026-12-01.md]
+
 ---
 
 ## 8. Where It Meets the Old Rules
@@ -151,11 +155,38 @@ Employment counsel sets the exact classification and payroll mechanics before th
 
 ## 9. The Hand-Off to Estate Care
 
-Every home One Billion Homes builds comes with a period of free care from Faleth's estate care subsidiary. One Billion Homes buys that care at estate care's normal price and books it as a cost of acquisition, the same line as any incentive to buy a home. Each subsidiary keeps honest books, and the homeowner gets a household that runs itself from the day they move in.
+Every home One Billion Homes builds comes with a period of free care from Faleth's [[Estate Care]] subsidiary. One Billion Homes buys that care at estate care's normal price and books it as a cost of acquisition, the same line as any incentive to buy a home. Each subsidiary keeps honest books, and the homeowner gets a household that runs itself from the day they move in.
 
 The hand-off also protects the guarantee. Estate care crews visit every home on a schedule, and anything they notice — a slow leak, a sticking door, a crack — goes straight to Homeowner Care before it becomes a callback.
 
 Because One Billion Homes builds whole blocks at a time, its homes give estate care its densest routes. A crew that serves a whole street spends its day working instead of driving.
+
+
+## 10. Multi-Family, Ground Lease, and Financing Tracks
+
+Lyle's 2026-12-01 synthesis adds a multi-family path alongside the single-family build-and-sell model in the sections above. These are his positions, not a rewrite of the numbered-home sale mechanics. The v2.3 draft replaces the earlier Track A / Track B pair with three tracks, meant to keep capital moving, earn interest on Faleth's own development margin, and give residents a clean exit, while staying outside Texas Property Code Chapter 5 executory-contract rules. ^[raw/conversations/faleth-master-vision-v2.3-2026-12-01.md]
+
+**Structure and land come apart.** The resident can own the unit; Faleth / [[Estate Care]] keeps the land on a ground lease. The aim is to avoid ordinary condo failure modes: developer defect liability, lender warrantability when too many units sit with absentee investors, and a volunteer HOA acting as a micro-government. Paid professional governance for those communities lives with [[Estate Care]].
+
+**Track 1** is a traditional bank mortgage. The buyer uses an outside lender, and the bank pays Faleth in full at closing. That recoups construction outlay on day one, with no default risk on Faleth's books. This is the role Track A had in the earlier draft.
+
+**Track 2** is an in-house flexible mortgage: a warranty deed, a promissory note, and a deed of trust, so the resident has legal title on day one, plus a guaranteed buyback or right of first refusal. The resident can sell back to Faleth for an immediate equity payout, or sell on the open market. This is how the office earns 30-year interest on its own development equity — units built at a discount and financed at market value. When a unit comes back, [[Estate Care]] refreshes it and it re-enters the pipeline, so the complex doesn't stall at full.
+
+**Track 3** is a standard market-rate lease paired with a separate resident loyalty program that accrues equity credits. No money down. The first six years are a standard vesting period, the kind common in investment relationships and similar arrangements, and they are the down payment. Payments in those years are plain rent. Leaving before year 6 is a normal lease end. There is no equity to gain until the credits vest, so leaving early loses no earned equity — not a forfeiture, and so it fits Faleth's no-forfeit rule. A resident can move to another unit in the complex or the Faleth ecosystem without resetting that clock. At month 72, the credits vest as a 20% down payment into Track 2. (Lyle's earlier Track B framing was the same idea on a five-year cliff; v2.3 moves it to six years and a separate loyalty program, so a departure is just a lease ending rather than a forfeited contract.)
+
+**Rate as a throttle.** While construction capital still needs to come back, Track 2 rates stay at or slightly above market, which steers buyers toward Track 1. Once the build is recouped, Track 2 rates can drop about 1.5–2.0% below market, so remaining buyers take the in-house note and the office starts stacking interest on house-money units.
+
+**Organs of cells.** In a high-velocity model the bottlenecks are often permitting, land prep, and closing speed, not just crews. The synthesis calls for specialized cells — "organs" — that exist to crush one bottleneck: a permitting organ that works with city councils, a land-prep organ that pre-stages lots. Fighting one zoning battle for 100 multi-family units amortizes that friction compared to 100 separate lots. That sits on top of the stage cells already in §3, rather than replacing them.
+
+**Texas Property Code Chapter 5.** Track 2 is structured as a real mortgage (title on day one) and Track 3 as a standard lease plus a separate loyalty program, so neither is an executory contract. Texas real estate counsel still has to set the documents. Originating more than five seller-financed residential loans in a 12-month period in Texas requires a licensed Residential Mortgage Loan Originator; the plan is to start with third-party flat-fee RMLOs, then stand up [[Faleth Lending]] in-house. Governing documents should also cap absentee investors, to protect conventional mortgage warrantability.
+
+The office pool's existing half-liquid rule in [[The Financial Framework]] is the dry powder for buying land in a downturn, with the 30-year housing notes as the stable cash-flow side of that barbell. The long-horizon flagship that uses this model is the [[offshoots/radial-tower-complex]]. The v2.3 draft locks that flagship as Option B: 619 residential units.
+
+## Related source (2026-11-30)
+
+Lyle filed an Alex Hormozi video here and against [[Estate Care]] (relayed via Chief of Staff, not a verbatim quote). ^[raw/transcripts/youtube-o64cI6tebnU-2026-11-30.md]
+
+The part that fits is this hand-off. In the video, a roofing company is told to attach a maintenance membership at the end of a big install so the relationship becomes recurring. That is the same seam as the free period of estate care that comes with every home.
 
 ---
 
