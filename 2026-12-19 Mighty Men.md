@@ -26,3 +26,41 @@ In 2018, they were invited to speak at a church in San Diego, at a men's confere
 In 2019, they called a meeting and laid out the document that became the Mighty Men Path
 A subculture is when people are more loyal to a lower leader than the larger team.
 The idea is that they create a fallible enough model, and that they come to churches across the world. His first 15 years of the church, he traveled the world.
+They had 379 sign up for the path who said they would do the path, by December they had 228. The highest they have ever had graduate was that.
+Only you can clarify what tribe you want to be a part of. Most you go to, you aren't part a tribe of a church.
+Most churches you just go to that church, but dont really care about church.
+There is a higher calling, God wants you to be a part of a tribe going in the same direction.
+Most churches don't have a men's conference.
+His heart is discipleship, not men's conferences. He could make some calls and fill Dr. Pepper arena.
+Totally, they have had 252 individual men graduate the path.
+They have a little over 8000 people who call this their church. He doesnt care about building a big church, but great men.
+Most pastors care about big churches.
+If you just follow templates, you can build a certain size in your industry. Success is hidden not in your routine but templates.
+They have been a mega church since they were 4 years old. Many churches have volunteers, they have servant leaders.
+A pastor's greatest need is provision for the vision, not butts in seats.
+Per capita, they have one of the top giving churches in the world.
+***Personal note: my heart was never on following templates, but on building individuals up as much as possible***
+If you get in a tribe and alignment, it works.
+What % of people tithe according to the median income in Frisco? Only 12.9% of their church tithes. 50.2% of Mighty Men households tithe. The average is 2% in America.
+It isn't about money, but honor.
+It is not ok that only 50% of men are putting God first.
+The low fruit goal has not been to sign up and get through the path once, but to sign up again and bring a man with you.
+If you make it through the path, you now have an anointing on your life to help another man do the same.
+If you just do that, you won't just double the men in the group, but double the men who make it through the path.
+A woman's #1 need is security. If she can lead you away from y'alls tribe, then she lost her security in you.
+Disagreeing can strength the tribe, not divide it
+You can be a king and not have money, but without money, you aren't functioning as a king
+Make Saturday morning your priority
+You've got to be a great follower to be a great leader. You'll never be a great leader if you aren't a great follower.
+"Do they have my best interests in mind?"
+You have to lead yourself well to follow God well. As you follow God well, you follow your fellow men well, if you follow well, you will lead well.
+He's got to follow himself well to follow God well to lead well.
+"I dont follow men, i follow God" You are a numbnut if you think that
+*The men who are disloyal to women are because they have never been loyal to another man*
+Jesus said love your neighbor like yourself
+People are hard to love well
+Mighty Men dont talk behind other men's backs
+***1 Peter 2:13-17 AMP (READ THIS)***
+When you choose to do hard things, you are training yourself to do great things
+"Show respect for all people, treat them honorably, love the brotherhood of believers, fear God, honor the king."
+Dont help him just fill the building, but help him raise up great men
