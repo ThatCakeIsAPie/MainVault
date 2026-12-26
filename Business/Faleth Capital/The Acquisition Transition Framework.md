@@ -1,27 +1,24 @@
-# The Acquisition Transition Framework
-
+### The Acquisition Transition Framework
 *How an existing business joins the portfolio without coercion, surprise, or broken trust.*
-*Faleth Capital · Internal Framework · Version 2.1*
+*Faleth Capital · Internal Framework · Version 2.3*
 *Companion to [[The Contribution Framework]], [[The Governance Framework]], and [[The Financial Framework]]. The acquisition commitment itself is [[Faleth Capital Constitution#Article VI Acquisitions|Article VI of the Constitution]].*
 
 ---
 
-## 1. Why Acquisitions Are Different
-
+#### 1. Why Acquisitions Are Different
 Faleth Capital doesn't only build businesses from scratch. When an existing business and the person running it align with the mission, the office can buy it and bring it into the portfolio.
 
 But acquiring isn't founding. A founded subsidiary starts clean — everyone who joined chose to, and the Contribution Framework is the only system that business has ever had. An acquired company has people who didn't choose this. They chose a job, under a boss, with a paycheck their family may depend on, and habits and relationships built around a system that's about to change underneath them.
 
 Handle that the way we handle everything else — voluntary participation, real transparency, a genuine exit for anyone who doesn't want to be here — and what remains is a team that chose this with open eyes. Handle it carelessly and we get exactly what the traditional model produces: compliance without conviction.
 
-What happens to the seller depends on the deal. Buying from another private equity firm or holding company means they're paid and gone. An individual who wants to keep running the business — someone who came looking for help, or for a system they believe will make it better — is paid, typically places the proceeds in a Managed Capital Account, and stays on as the acting executive. Between those sits a range of arrangements, all of them terms of a transaction rather than matters of principle.
+What happens to the seller depends on the deal. Buying from another private equity firm or holding company means they're paid and gone. An individual who wants to keep running the business — someone who came looking for help, or for a system they believe will make it better — is paid, typically places the proceeds in Class C shares, and stays on as the acting executive. Between those sits a range of arrangements, all of them terms of a transaction rather than matters of principle.
 
 The principles are what follow. Timelines, sequencing, and specific terms flex with the business. How people are treated does not.
 
 ---
 
-## 2. The Commitments
-
+#### 2. The Commitments
 Five promises to every person inside a business we acquire, identical in every deal.
 
 **You will not be surprised.** Everyone learns what's happening, why, and what it means for them personally before anything changes — in direct conversation, not a memo from new ownership.
@@ -38,8 +35,7 @@ These are non-negotiable. Everything else — durations, sequencing, severance t
 
 ---
 
-## 3. The Transition
-
+#### 3. The Transition
 No two acquisitions are alike, and the sequencing, timing, and department order belong to the executive and the office at the time. But every transition follows the same arc.
 
 **Business as usual.** The company keeps operating exactly as it did. No structural changes, no compensation changes, no new systems; existing managers keep their authority, and schedules and reporting lines stay intact. This builds trust, and it buys time to learn how the business actually runs — not how the org chart says it runs, but how work really flows, who makes things happen, and where value is genuinely created. Behind that, the office and the executive are mapping processes, studying the cost structure, and beginning to design the point system and COF rate this subsidiary will eventually run on. None of it is visible yet. It's preparation, not implementation.
@@ -56,8 +52,7 @@ At that point it isn't an acquired business in transition. It's a subsidiary, st
 
 ---
 
-## 4. The Middle Management Question
-
+#### 4. The Middle Management Question
 Acquisitions surface something most organizations avoid naming. The Contribution Framework replaces management hierarchy with self-organization, tracked contribution, and elected leadership. For most people that's straightforwardly better. For someone whose career was built on managing others, it asks a harder question: what do I produce?
 
 That isn't a judgment. Plenty of middle managers are excellent coordinators, mentors, process designers, and problem solvers, and those skills translate directly into the Lead role or into high-value indirect processes. Some will find they were always good at the direct work and got promoted away from it, and the framework offers a path back with no stigma attached.
@@ -67,6 +62,20 @@ But there's no role for someone whose only function is making sure other people 
 Which is why that period matters most for this group. A manager watching a subsidiary run well without traditional management usually has one of two reactions: they see where they fit and get energized by it, or they recognize the system doesn't need what they've been selling and leave with clarity instead of resentment. Both beat clinging to a title that no longer carries authority, slowly souring, and eventually poisoning the culture they were meant to support.
 
 A generous exit for someone whose role has been structurally dissolved isn't charity. It's respect.
+
+---
+
+#### 5. Market-Value Deals and Goodwill Recovery
+Book value is always our opening offer, but refusing to ever pay above it is a self-imposed handicap — strong businesses on sale in a downturn or strategic teams rarely sell at liquidation value. Paying a market premium, however, creates two risks: it exposes the shared pool to an unbacked hit, and it opens an arbitrage trap where a seller pockets a premium upfront and forks out later at tangible book value.
+
+The fix is equivalent exchange without trapping anyone. Class A may approve a market-value acquisition whenever the long-term economics earn it, provided the premium is treated as capital the business must earn back for the pool before unlocking ground-up terms.
+
+* **Goodwill Recovery Balance.** Every dollar paid above tangible Faleth book value sits on a separate recovery ledger and is excluded from internal Class B and Class C book value ([[The Equity Framework]]). Because that upfront premium lowers tangible book value per share and draws down liquid capital, it can pause or dim Class B dividends until the pool earns the dip back ([[The Financial Framework#3. The Quarterly Snapshot|The Financial Framework]]) — giving Class A a natural structural brake against overpaying unless the strategic upside genuinely earns it.
+* **Paydown.** Once integrated, the subsidiary pays the standard one-third office fee with no added penalty ([[The Financial Framework#1. How Money Moves Through a Subsidiary|The Financial Framework]]). Every dollar of the **80% pool slice** reduces the balance dollar for dollar — unaffected by how the office allocates its own share — and the subsidiary may pay it down faster out of net profit if it chooses.
+* **Peaceful Fork.** Separation stays open on day one ([[Faleth Capital Constitution#Article V: Separation and the Peaceful Fork|Article V of the Constitution]]), priced at tangible book value plus any remaining Goodwill Recovery Balance. Once the balance hits zero, separation returns to pure book value.
+* **Class A Clock.** A seller who takes a market premium and stays on as acting executive begins the eight-quarter Class A profitability clock only after the balance reaches zero ([[Faleth Capital Constitution#Article III: Membership|Article III of the Constitution]]).
+
+A founder who wants ground-up terms on day one takes book value; a founder who insists on market rate simply takes the guardrails with it.
 
 ---
 

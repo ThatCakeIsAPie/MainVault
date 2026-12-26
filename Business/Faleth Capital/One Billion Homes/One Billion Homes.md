@@ -1,7 +1,7 @@
 # One Billion Homes
 
 *How the first Faleth subsidiary builds homes, trains the people who build them, and pays them for the homes they finish.*
-*Faleth Capital · Subsidiary Framework · Version 1.0 (Draft)*
+*Faleth Capital · Subsidiary Framework · Version 1.1 (Draft)*
 *Runs under [[The Contribution Framework]], [[The Cell Framework]], [[The Governance Framework]], and [[The Financial Framework]]. The philosophy is in the [[Faleth Capital Constitution]].*
 
 ---
@@ -12,7 +12,7 @@ One Billion Homes exists to be so good at building homes that an ordinary family
 
 Housing is the largest line in most household budgets, and construction productivity has barely moved in decades. A home's cost is mostly the hours of skilled people, the markup at every handoff between companies, and the time a house sits unfinished. All three are problems of how the work is organized, and organizing work is what Faleth was built to do.
 
-We don't win by keeping prices high. A builder that profits from scarcity has every reason to keep supply short. We profit by lowering what it costs to build, and we sell at market. Selling below market only hands the difference to whoever flips the house, so the way prices fall is supply, and the way supply grows is a builder whose costs keep dropping. Builders who can't keep up either raise their standards or leave the market, and their customers become ours. Every home a competitor builds to our standard still counts toward the mission.
+We don't win by keeping prices high. A builder that profits from scarcity has every reason to keep supply short. We profit by lowering what it costs to build, and we sell at market. Selling below market only hands an arbitrage paycheck to flippers and forces adversarial deed restrictions, so the way prices fall is **flooding the supply curve**: compress build costs and build times, capture full market margin, compound capital rapidly, and drive down local rents and home prices naturally via supply and demand. Builders who can't keep up either raise their standards or leave the market, and their customers become ours. Every home a competitor builds to our standard still counts toward the mission.
 
 Deed restrictions that police resale (the Habitat for Humanity model) are not the path either — they put a legal leash on the customer. Lyle's 2026-12-01 synthesis keeps the sell-at-market rule and adds the mechanism: compress build cost and cycle time, capture full market margin, and flood supply. Even if investors buy units, they have to rent them, which tends to bring local rents down first and then broader prices. The "$300k build on a $600k market home" figure in that note is an example, not a change to the reference model above. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
 
@@ -70,7 +70,7 @@ Under [[The Cell Framework#2. Map the Work, Then Draw the Cells|the Cell Framewo
 | Sales and Closing | A finished home, or one under way | A closed sale and a homeowner who knows what they bought |
 | Homeowner Care | A closed home | A first year without surprises, and a hand-off to estate care |
 
-Early on, One Billion Homes is one cell doing some of this and buying the rest. As each trade comes in-house, its stage becomes work the team does itself, and eventually a cell of its own.
+Early on, One Billion Homes is one cell doing some of this and buying the rest. As each trade comes in-house, its stage becomes work the team does itself, and eventually a cell of its own. When a single bottleneck — such as permitting, land prep, or closing speed — caps the entire pipeline, cells cluster into specialized **organs of cells** dedicated exclusively to crushing that constraint.
 
 The subsidiary-layer points split each home's pool among the stages, negotiated by the Leads on each side of every seam ([[The Cell Framework#3. Two Layers of Points|the Cell Framework]]). Inside each cell, the people who do the work point their own processes.
 
@@ -125,13 +125,13 @@ Speed pays the people who create it. Points are earned on completion, not by the
 
 ---
 
-## 7. Bringing Work In-House
+## 7. Bringing Work In-House & Vertical Procurement (`Faleth Supply Chain`)
 
 Work comes in-house in order of where it pays the most: the trades with the widest gap between installed cost and materials, the most labor, and the most time on the schedule. On the reference model, that starts with framing, where the installed cost is about 6.4 times the lumber, followed by plumbing and electrical rough-ins, the slab, and flatwork.
 
 The **Component Plant** is how framing and the trades get faster. Wall panels, trusses, pre-wired assemblies, and pre-built plumbing trees turn weeks of skilled site work into days of assembly. Published studies have measured component framing at about half the labor hours of stick framing, or less, and the savings land on our books because we own the crews and the plant.
 
-The plant sells to other builders too. Whatever our own homes can't use yet goes to other builders, Habitat for Humanity affiliates among them, which keeps the line running at full speed and lowers the cost of every unit. A home built by a competitor with our panels and our trained crews still counts toward the mission. Plant sales are business-to-business, so the referral program doesn't apply to them ([[The Marketing and Brand Framework#2. The Referral Program|the Marketing and Brand Framework]]).
+**Vertical Material Procurement (`Faleth Supply Chain`).** Traditional construction stacks distributor markups, subcontractor overhead, and GC fees on top of raw materials. Buying direct from mills and factories and pairing that with prefabricated core assemblies targets a **20%–30% reduction in hard material costs**. Once built to feed One Billion Homes, the procurement and prefabrication arm can spin out as its own standalone Faleth subsidiary (`Faleth Supply Chain`), selling materials and panels to outside builders — Habitat for Humanity affiliates among them — at a profit. A home built by a competitor with our panels and our trained crews still counts toward the mission. Plant sales are business-to-business, so the referral program doesn't apply to them ([[The Marketing and Brand Framework#2. The Referral Program|the Marketing and Brand Framework]]).
 
 Lyle's 2026-12-01 synthesis (v2.3) adds a procurement arm, [[Faleth Supply Chain]], that buys direct from mills and factories and prefabricates core assemblies, aiming for a 20–30% cut in hard material costs. Once it can feed One Billion Homes, it can operate as its own subsidiary and sell to outside builders — the same idea as the plant sales above. ^[raw/conversations/faleth-master-vision-v2.3-2026-12-01.md]
 
@@ -187,6 +187,46 @@ The office pool's existing half-liquid rule in [[The Financial Framework]] is th
 Lyle filed an Alex Hormozi video here and against [[Estate Care]] (relayed via Chief of Staff, not a verbatim quote). ^[raw/transcripts/youtube-o64cI6tebnU-2026-11-30.md]
 
 The part that fits is this hand-off. In the video, a roofing company is told to attach a maintenance membership at the end of a big install so the relationship becomes recurring. That is the same seam as the free period of estate care that comes with every home.
+
+---
+
+## 10. Financing & Ownership Architecture (The 3-Track Engine)
+
+Designed to maximize capital velocity, capture 30-year mortgage interest on Faleth's own development margin, and give residents a frictionless exit — while cleanly bypassing Texas's strict **Property Code Chapter 5** executory contract ("contract for deed") laws.
+
+| Track | Structure | Resident Experience | Strategic Role for Faleth |
+| :--- | :--- | :--- | :--- |
+| **Track 1: Traditional Bank Mortgage** | Buyer secures external bank loan; bank pays Faleth 100% at closing. | Standard ownership; financing relationship is with their chosen bank. | **Immediate Cash Velocity:** Recoups construction capital on Day 1 with zero default risk on Faleth's books. |
+| **Track 2: Flexible Mortgage (In-House)** | **Warranty Deed + Promissory Note + Deed of Trust** (resident gets legal title Day 1). Paired with a **Guaranteed Buyback / Right of First Refusal**. | Regular down payment, competitive rate, and frictionless exit — when moving, sell straight back to Faleth for an immediate equity payout (or sell on the open market). | **High-Yield Interest Engine:** Captures 30-year interest on Faleth's own development margin. Creates an evergreen buyback & refresh cycle. |
+| **Track 3: Standard Lease + 6-Year Loyalty** | 100% standard market-rate lease paired with a separate **Resident Loyalty Program** accruing equity credits. | Zero upfront cash required. Leaving before Year 6 is a normal lease end. At **Month 72 (6 years)**, credits vest as a **20% down payment** to jump into Track 2. | **Zero-Friction On-Ramp:** Pulls renters into the ecosystem cleanly; natural 2–4 year turnover boosts margins while avoiding Chapter 5 forfeiture traps. |
+
+**Dynamic Rate-Undercut Throttle.** Faleth uses Track 2's interest rate as an active capital-allocation dial:
+* **Phase 1 (Capital Recoupment):** Keep Track 2 rates **at or slightly above market rate**. This naturally steers buyers toward Track 1 (external banks) so Faleth recoups 100% of its construction outlay as fast as possible.
+* **Phase 2 (Yield Stacking):** Once construction costs are recouped, gradually drop Track 2 rates **1.5% to 2.0% below market rate**. This makes Faleth's in-house Flexible Mortgage an instant no-brainer, vacuuming up remaining buyers to stack high-margin, 30-year interest income on house-money units.
+
+**Evergreen Buyback & Refresh Cycle.** Because Track 2 buyers can sell directly back to Faleth when they move, complexes never hit a stagnant capacity ceiling. Returned units are refreshed by [[Estate Care]] and re-entered into the 3-Track pipeline, continually compounding transaction velocity and keeping the internal wealth ladder circulating.
+
+**Texas RMLO Compliance (`Faleth Lending`).** Originating more than 5 seller-financed residential loans in a 12-month period in Texas requires a licensed Residential Mortgage Loan Originator (RMLO). Start with third-party flat-fee RMLOs, then spin up an in-house `Faleth Lending` subsidiary.
+
+---
+
+## 11. Multi-Family Sequencing, Ground-Lease & The Radial Tower Flagship
+
+**Single-Family to Multi-Family Barbell.** Early phases focus on single-family homes and Track 1 sales for rapid, lump-sum capital compounding. Once capital and crews are dialed in, One Billion Homes scales into multi-family complexes — fighting one zoning/permitting battle for 100+ units to dramatically amortize municipal friction compared to individual single-family lots, while stacking steady 30-year mortgage and land-lease cash flows.
+
+**Hybrid Ground-Lease.** On multi-family complexes, structure ownership is separated from land ownership (retained by Faleth / [[Estate Care]]). Paid professionals handle reserves, fee collection, and maintenance while residents retain strategic voting voice — eliminating HOA dysfunction while keeping monthly ownership costs low.
+
+**Long-Term Flagship Concept: The Radial Tower Complex (Option B — 619 Units).** A 15-story "North Star" architectural landmark acting as a **3D blueprint of the Faleth wealth ladder**, allowing residents to upgrade their lives without ever leaving their community:
+* **Target Economics:** ~$300M–$350M vertically integrated build cost; ~$15M–$20M/yr stabilized recurring cash flow (~$11M/yr housing/ground-lease + Estate Care spend across 619 units; ~$5M–$10M/yr commercial core). Repeatable CAD, arched skybridge templates, and permitting playbooks turn the flagship into an urban franchise.
+* **Two-Tier Park & Energy Gradient:** An **Active Inner Park** (pools with mechanical vaults dropped into B1, tennis/pickleball courts, event plaza, cafes, and Central Market) contrasted with a **Quiet Outer Park** (tree-lined walking sanctuary lined with residential units on both sides).
+* **Locked 619-Unit Ladder:**
+  * **Outer Ring (Fl 1–3):** 288 1-Bedroom Condos (pure residential, 96/fl).
+  * **Inner Ring (Fl 1 Outer):** 24 Walk-Out 2-Bed Garden Condos facing the Quiet Outer Park (buffered from inner retail by a hidden L1 service hallway).
+  * **Inner Ring (Fl 2–5):** 192 Standard 2-Bedroom Condos (48/fl; 6 rear-stair elevator nodes).
+  * **Central Tower (Fl 2–6):** 80 3-Bedroom Condos (+ 5 floors of interior offices).
+  * **Central Tower (Fl 8–11):** 32 Pizza-Slice Luxury Condos (8/fl, 45° wedges).
+  * **Central Tower (Fl 12–14):** 3 Full-Floor Uber-Luxury Penthouses (360° wrap-around terraces).
+* **Commercial & Core Program:** Floor 1 Central Market; Floor 7 Panoramic Gym connected to all 6 arched skybridges (Outer Ring Fl 3 → Inner Ring Fl 5 → Fl 7); Floor 15 Panoramic Rooftop Restaurant; ~23 resident-owned retail bays + Leasing/Estate Care Concierge Hub on Inner Ring Fl 1; central interlocking Scissor Staircase + 5 elevators; Subterranean Utilidor (B1) for parking, pool vaults, and cargo delivery via 4 cardinal portal ramps.
 
 ---
 

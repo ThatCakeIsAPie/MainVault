@@ -1,13 +1,11 @@
-# The Marketing and Brand Framework
-
+### The Marketing and Brand Framework
 *How customers become part of the network, and what the brand commits to.*
-*Faleth Capital · Internal Framework · Version 2.1*
+*Faleth Capital · Internal Framework · Version 2.2*
 *Companion to [[The Financial Framework]], [[The Contribution Framework]], and [[The Equity Framework]]. The governing philosophy is in the [[Faleth Capital Constitution]].*
 
 ---
 
-## 1. Why Customers Share
-
+#### 1. Why Customers Share
 The usual arrangement between a business and its customers is extractive by design. The customer pays, the business keeps it, and the customer's advocacy — the reviews, the recommendations, the friends they send — creates real value that returns nothing to them.
 
 We reject that for the same reason we reject it for the people doing the work: whoever creates value should share in it.
@@ -16,14 +14,13 @@ Underneath that is a simpler claim. **Building a business is building a network.
 
 That is also the Prosumer idea, which names what financially sophisticated people have always done: not merely consuming, but owning a stake in what they consume from, so every expense doubles as an asset. What keeps most people out of that isn't ambition. It's the gate — capital, connections, complexity. The referral program is the way through, because it asks for nothing anyone doesn't already have: a service they were paying for anyway, and people they already know.
 
-Which makes three ways in. Invest labor and earn Class B. Invest capital and open a Managed Capital Account. Or invest a network, and turn what the people you brought spend into a stake of your own.
+Which makes three ways in. Invest labor and earn Class B. Invest capital in Class C shares. Or invest a network, and turn what the people you brought spend into a stake of your own.
 
 Not everyone will walk it to the end. Anyone can start.
 
 ---
 
-## 2. The Referral Program
-
+#### 2. The Referral Program
 Any consumer-facing subsidiary — retail or services sold to individuals and households — may run the referral program. It isn't applied to manufacturing, government contracting, or other B2B work, where the customer relationship and cost structure don't fit.
 
 **The bonus is 20% of the referred customer's topline spend, paid to the referrer, for as long as that customer keeps spending.** Not a finder's fee. A customer who sticks around forever is value that sticks to us forever, and the person who brought them is paid accordingly. Equivalent exchange.
@@ -32,14 +29,13 @@ The arithmetic is the part worth remembering: **refer five customers who spend w
 
 It runs **one level deep**. A referrer earns on the people they personally brought, not on anyone those people bring. That boundary is deliberate: a second level makes this a network marketing compensation plan, which requires far more of topline than this model allocates and a different business built around it from day one. Anyone who wants income that compounds through a network already has that path available independently. This is a customer loyalty tool, and it should stay simple enough to explain in one sentence.
 
-Earnings accumulate as **credits** rather than payments. Every qualifying purchase credits the referrer's account at 20% of topline, credits never expire, and they can be redeemed against that customer's own purchases at any participating subsidiary — which is what makes their service free before any cash changes hands. Once the balance exceeds their own spending and turns net positive, they may convert it to cash or contribute it to a Managed Capital Account.
+Earnings accumulate as **credits** rather than payments. Every qualifying purchase credits the referrer's account at 20% of topline, credits never expire, and they can be redeemed against that customer's own purchases at any participating subsidiary — which is what makes their service free before any cash changes hands. Once the balance exceeds their own spending and turns net positive, they may convert it to cash or contribute it to Class C shares.
 
-Credits first, for two reasons. It keeps the office from issuing a tax document to every customer who ever referred a neighbor, since most will spend their credits on their own bill long before a balance accrues. And it lets the relationship deepen at the customer's own pace: someone redeeming credits against their bill is a loyal customer, someone carrying a positive balance is an advocate, and someone converting that balance into an MCA has become a stakeholder in what they helped grow ([[The Equity Framework#4. Managed Capital Accounts|The Equity Framework]]). That last step depends on the securities structure in place at the time, and no MCA is offered to anyone until it exists.
+Credits first, for two reasons. It keeps the office from issuing a tax document to every customer who ever referred a neighbor, since most will spend their credits on their own bill long before a balance accrues. And it lets the relationship deepen at the customer's own pace: someone redeeming credits against their bill is a loyal customer, someone carrying a positive balance is an advocate, and someone converting that balance into Class C shares has become a stakeholder in what they helped grow ([[The Equity Framework#4. Class C Shares|The Equity Framework]]). That last step depends on the securities structure in place at the time, and no Class C shares are offered to anyone until it exists.
 
 ---
 
-## 3. What It Costs
-
+#### 3. What It Costs
 The referral bonus is **cost of acquisition**, the same line that pays an ad platform or a lead service. A referred customer's ticket carries 20%, a walk-in who found the place on their own carries none, and advertising is spent and measured by the month.
 
 Credits are expensed as COA when they accrue rather than when they're spent, and the outstanding balance sits as a liability until the customer redeems or converts it. For where COA falls in the rest of the waterfall, see [[The Financial Framework#1. How Money Moves Through a Subsidiary|The Financial Framework]].
@@ -50,13 +46,12 @@ Design whatever suits the actual economics. Two requirements: it comes out of ac
 
 ---
 
-## 4. Brand Standards
-
+#### 4. Brand Standards
 The brand isn't a visual identity handed down from the office. It's a short list of commitments every subsidiary makes to everyone who touches the ecosystem, and it's the only part that has to be consistent.
 
 **Transparency.** Any customer who asks how the referral program works gets a complete answer. Any participant who asks how their pay is calculated can verify the math themselves. Nothing is hidden because nothing needs to be.
 
-**Dignity.** Customers, participants, MCA holders, and people on their way out are all treated as people with families and lives that matter. How we treat someone leaving says more about the brand than how we treat someone staying.
+**Dignity.** Customers, participants, Class C holders, and people on their way out are all treated as people with families and lives that matter. How we treat someone leaving says more about the brand than how we treat someone staying.
 
 **The Prosumer promise.** Every consumer-facing subsidiary says plainly that spending here can become earning here — as the actual value proposition, not a gimmick in fine print.
 
