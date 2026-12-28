@@ -15,7 +15,10 @@
               "state": {
                 "file": "2026-12-19 Mighty Men.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "2026-12-19 Mighty Men"
