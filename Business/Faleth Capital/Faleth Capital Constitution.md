@@ -29,7 +29,7 @@ Faleth Capital is a multi-family office that owns, funds, and mentors operating 
 
 The name comes from *Fah Leth*, meaning "individual," and it's the root of the model. Faleth begins with the individual contributor: the person whose agency, skill, and judgment should be strengthened by an organization rather than swallowed by it. The goal isn't isolated individualism. It's voluntary alignment — sovereign people choosing to work together because together they can build, protect, and multiply more than they can alone.
 
-The mission is to **create and steward generational wealth**: to make it reachable for people who never had a path to it, and to grow it by reinvesting in the ones just starting. We do that by building a portfolio of businesses run by people with genuine ownership of their results, and by proving that paying for value beats paying for time on every measure that matters — productivity, retention, innovation, and human dignity.
+The mission is to **empower human agency by aligning incentives, and creating and democratizing generational wealth**: to make it reachable for people who never had a path to it, and to grow it by reinvesting in the ones just starting. We do that by building a portfolio of businesses run by people with genuine ownership of their results, and by proving that paying for value beats paying for time on every measure that matters — productivity, retention, innovation, and human dignity.
 
 #### 1.2 — Three Ways In
 There are three doors, open to different people at different stages of life.

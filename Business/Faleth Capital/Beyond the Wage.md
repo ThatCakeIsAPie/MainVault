@@ -150,4 +150,4 @@ The last major philosophy is that we refuse to entrap or ensnare our people in a
 
 All of this is to serve our end mission:
 
-***To eliminate the wage and salary model by creating and managing generational wealth.***
+***To empower human agency by aligning incentives, and creating and democratizing generational wealth***
