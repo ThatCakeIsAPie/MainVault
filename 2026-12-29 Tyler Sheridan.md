@@ -123,4 +123,28 @@ We are all called to sow seed bountifully. Sow as much seed as possible and take
 Keith Craft says "maybe im not your priest, but maybe there is a reason you are in my room. im just a puppet He is talking through"
 God supplies seed to the sower
 2 Corinthians 9:6, 10
-Our 2027 posture: you never run out of seed when you keep moving. Sow bountifully in
+Our 2027 posture: you never run out of seed when you keep moving. Sow bountifully in conversations, service, and follow-up
+Do you believe the Word, or does the Word just not apply to Amway?
+Do not wait for perfect conditions
+Ecclesiastes 11:4, 6
+In the morning sow your seed, and at evening withhold not your hand, for you do not know which will prosper, this or that, or whether both will
+S.O.W:
+S- Show up
+	Show up to represent your last name
+O- Open Conversations
+	Start genuine conversations with people on your list
+	Share products you personally use and love via your shop link
+	Extend simple, natural invitations without pressure or hype
+W- Work Consistently
+	Follow up promptly with every prospect and customer
+	Serve customers with excellence, DITTO, and Amway Membership
+	Sow every week and refuse to quit before due season
+One action, one seed today: write down a list of people, plant one seed today, lock in your weekly rhythm
+There is no bad time to plant
+Psalm 126:5-6
+If you sow through tears, you are going to win
+If you sow faithfully, you will harvest
+If you want your life to change, you need to sow more seed
+Most people want their life to increase, but they don't want to pay the price
+The greatest gift from God is who you become
+What you become is in the adventure
