@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "9e28f1d80fc545fc",
+        "id": "ba259d7559d09db3",
         "type": "tabs",
         "children": [
           {
-            "id": "21ee2e17868e5026",
+            "id": "eb666ef9df167d84",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-29 Tyler Sheridan.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-29 Tyler Sheridan"
             }
           }
         ]
@@ -198,16 +205,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "21ee2e17868e5026",
+  "active": "eb666ef9df167d84",
   "lastOpenFiles": [
-    "2026-12-22 Tyler Sheridan.md",
+    "Business/LTD Amway/Info Sessions/2026/2026-11-24 Tyler Sheridan.md",
+    "2026-12-29 Tyler Sheridan.md",
     "Tighten the Loop.md",
+    "Personal/Church/2026/2026-12-05 Mighty Men.md",
+    "Business/LTD Amway/Info Sessions/2026/2026-12-09 Tyler Sheridan.md",
+    "Business/LTD Amway/Info Sessions/2026/2026-12-22 Tyler Sheridan.md",
     "Business/Faleth Capital/faleth_capital_master_vision_incubator_urban_architecture_framework.md",
-    "2026-12-19 Mighty Men.md",
-    "2026-12-17 Tyler Sheridan.md",
+    "Personal/Church/2026/2026-12-19 Mighty Men.md",
+    "Business/LTD Amway/Info Sessions/2026/2026-12-17 Tyler Sheridan.md",
     "Business/LTD Amway/Others/2026/2026-12-14 Monetizing Social media.md",
     "Personal/Church/2026/2026-12-13.md",
-    "2026-12-09 Tyler Sheridan.md",
     "Business/LTD Amway/Info Sessions/2026/2026-12-03 Tyler Sheridan.md",
     "Business/LTD Amway/Info Sessions/2026/2026-11-19 Tyler Sheridan.md",
     "Business/LTD Amway/Info Sessions/2026/2026-11-28 Mighty Men.md",
@@ -225,9 +235,6 @@
     "Business/Faleth Capital/The Marketing and Brand Framework.md",
     "Business/Faleth Capital/The Governance Framework.md",
     "Business/Faleth Capital/The Financial Framework.md",
-    "Business/Faleth Capital/The Equity Framework.md",
-    "Business/Faleth Capital/The Contribution Framework.md",
-    "Business/Faleth Capital/The Acquisition Transition Framework.md",
     "Research/raw/assets/x/2105963013937205634/HTklZ7JagAATbVz.png",
     "Research/raw/assets/x/2105963013937205634/HTklc9nbUAAiFsB.png",
     "Research/raw/assets/x/2105963013937205634/HTklbaFakAAs3cq.png",
