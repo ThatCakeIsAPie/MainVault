@@ -1,8 +1,8 @@
 ---
 title: Countering a Coordinated Takedown
 created: 2026-11-12
-updated: 2026-11-12
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [leadership, strategy, culture, personal-development, mental-model]
 sources:
   - raw/transcripts/lyle-x-share-2119869150143091175.md

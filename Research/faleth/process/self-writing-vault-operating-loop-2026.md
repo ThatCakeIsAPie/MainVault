@@ -1,8 +1,8 @@
 ---
 title: Self-Writing Vault as an Operating Loop (2026)
 created: 2026-07-13
-updated: 2026-09-01
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, systems, automation, personal-development]
 sources:
   - research/raw/x-bookmarks/26-07-13/2076107957277008100.md

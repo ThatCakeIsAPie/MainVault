@@ -1,8 +1,8 @@
 ---
 title: Faleth Document Review and Sanctioning Architecture (2026-07-09)
 created: 2026-07-09
-updated: 2026-08-30
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [governance, equity, compensation, leadership, business, standards, framework]
 sources:
   - "[[Research/External AI Memory/2026-07-09 Faleth Document Review and Sanctioning Architecture]]"

@@ -1,8 +1,8 @@
 ---
 title: Obsidian CLI as Semantic Vault Interface (2026)
 created: 2026-09-01
-updated: 2026-09-01
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, systems, operations, obsidian]
 sources:
   - raw/transcripts/lyle-x-share-2094723185904365880.md

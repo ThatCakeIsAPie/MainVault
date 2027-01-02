@@ -16,10 +16,14 @@ tags:
   - operating-style
   - process-motivation
   - sales
+octree_depth: 2
+octree_parent: offshoots/persistent-consistent-action
+updated: 2027-01-02
 ---
 
 # Volume-Based Standards with Detached Outcomes
 
+> **Octree:** Depth 2 under [[offshoots/persistent-consistent-action]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 High personal standards are maintained while emotional attachment and expectations are deliberately removed from any single instance. Excellence is expected from the system (volume + right intentions), not from individual outcomes.
 
 ## Core Mechanism

@@ -1,11 +1,14 @@
 ---
 title: Sweat Equity as the Primary Selection Mechanism
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2027-01-02
 type: principle
 tags: [business, leadership, network-marketing]
 confidence: high
+octree_depth: 2
+octree_parent: foundational/selection-and-polarization-before-persuasion
 ---
+> **Octree:** Depth 2 under [[foundational/selection-and-polarization-before-persuasion]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 
 Because there is no financial buy-in or formal commitment required, consistent effort becomes the real filter that determines who succeeds.
 

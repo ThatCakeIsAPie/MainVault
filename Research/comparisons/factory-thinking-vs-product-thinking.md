@@ -37,4 +37,4 @@ The sequence matters. First build the product manually enough times to understan
 - [[offshoots/factory-over-product-thinking]]
 - [[offshoots/systems-and-duplication-as-leverage]]
 - [[offshoots/systems-building-through-training-and-delegation]]
-- [[queries/trust-as-root-of-business-systems]]
+- [[offshoots/trust-as-coordination-infrastructure]]

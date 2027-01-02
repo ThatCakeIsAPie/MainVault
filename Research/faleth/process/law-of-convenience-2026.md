@@ -6,10 +6,14 @@ origin: Lyle Cole
 source: "[[research/raw/transcripts/lyle-telegram-2026-07-22-distribution-before-production]]"
 related: ["[[research/faleth/process/distribution-before-production-2026]]", "[[concepts/offshoots/networking-and-connection-skills]]", "[[concepts/offshoots/trust-as-coordination-infrastructure]]"]
 tags: [faleth, business, convenience, opportunity-cost, specialization, sales, customer-pain]
+octree_depth: 2
+octree_parent: foundational/scarcity-unlimited-wants-limited-means
+updated: 2027-01-02
 ---
 
 # The Law of Convenience
 
+> **Octree:** Depth 2 under [[foundational/scarcity-unlimited-wants-limited-means]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 ## Thesis
 
 People often pay not because they are incapable of producing an outcome themselves, but because buying it costs less than acquiring the knowledge, tools, time, attention, and risk required to produce it personally.

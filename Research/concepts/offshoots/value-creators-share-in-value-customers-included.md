@@ -5,10 +5,13 @@ updated: 2027-01-02
 type: principle
 tags: [faleth, customers, referrals, compensation, ownership, marketing]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/contribution-over-wage-compensation
 ---
 
 # Value Creators Share in Value — Customers Included
 
+> **Octree:** Depth 2 under [[offshoots/contribution-over-wage-compensation]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 > **When someone measurably creates value for the network, the system should return a share of that value to them—whether they contributed labor, capital, or relationships.**
 
 ## Rationale

@@ -1,16 +1,19 @@
 ---
 title: Unstructured Time as Cognitive Infrastructure
 created: 2026-07-15
-updated: 2026-07-15
+updated: 2027-01-02
 type: concept
 tags: [personal-development, mental-model, systems, philosophy]
 sources: [raw/x-bookmarks/26-07-13/2076704921601351856.md]
 confidence: low
 contested: true
+octree_depth: 2
+octree_parent: offshoots/principles-permanent-parameters-adaptive
 ---
 
 # Unstructured Time as Cognitive Infrastructure
 
+> **Octree:** Depth 2 under [[offshoots/principles-permanent-parameters-adaptive]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 Unstructured time is not merely unused capacity. Quiet intervals without a feed, task, or entertainment prompt may function as **cognitive infrastructure**: space for memory integration, self-reflection, spontaneous association, and the development of original thought.
 
 ## The Claim

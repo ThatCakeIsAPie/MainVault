@@ -9,10 +9,13 @@ sources:
   - Research/raw/transcripts/2026-09-09 — Alex Hormozi — If It Scales Its Free — short OA_6vQHI9Yc.md
   - Research/raw/transcripts/lyle-x-share-2124211995016851831.md
 confidence: high
+octree_depth: 2
+octree_parent: foundational/scarcity-unlimited-wants-limited-means
 ---
 
 # If It Scales, It's Free
 
+> **Octree:** Depth 2 under [[foundational/scarcity-unlimited-wants-limited-means]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 > **Anything that scales → give it away. Anything that doesn't scale → put a price on it.**
 
 Distilled from [[alex-hormozi|Alex Hormozi]] (YouTube Short, 2026-09-09): [If It Scales, It's Free. If It Doesn't, You Pay.](https://youtube.com/shorts/OA_6vQHI9Yc)

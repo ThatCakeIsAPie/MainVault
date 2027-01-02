@@ -6,10 +6,14 @@ origin: Lyle Cole
 source: "[[research/raw/transcripts/lyle-telegram-2026-07-22-distribution-before-production]]"
 related: ["[[research/faleth/mindset/three-ps-motivation-2026]]", "[[research/faleth/process/law-of-convenience-2026]]", "[[research/faleth/process/customer-success-as-post-sale-proof-and-network-curation-2026]]", "[[concepts/offshoots/trust-as-coordination-infrastructure]]", "[[concepts/offshoots/alignment-as-voluntary-shared-direction]]"]
 tags: [faleth, influence, manipulation, mutual-benefit, trust, brand, leadership, ethics]
+octree_depth: 2
+octree_parent: offshoots/trust-as-coordination-infrastructure
+updated: 2027-01-02
 ---
 
 # Mutual Benefit Distinguishes Influence from Manipulation
 
+> **Octree:** Depth 2 under [[offshoots/trust-as-coordination-infrastructure]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 ## Thesis
 
 Influence and manipulation may use many of the same practical mechanics: attention, framing, emotional salience, social proof, storytelling, urgency, and calls to action. The decisive difference is not the existence of persuasion. It is the persuader's intended alignment with the other person's good.

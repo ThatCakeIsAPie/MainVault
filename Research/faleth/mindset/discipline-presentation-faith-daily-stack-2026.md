@@ -18,10 +18,14 @@ tags:
   - faleth
   - lyle-x-share
   - mindset
+octree_depth: 2
+octree_parent: offshoots/trust-as-coordination-infrastructure
+updated: 2027-01-02
 ---
 
 # Discipline Stack — Presentation, Focus, Faith
 
+> **Octree:** Depth 2 under [[offshoots/trust-as-coordination-infrastructure]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 ## Provenance
 
 @eagleseyeinc “man to man” thread ([2073649355882443207](https://x.com/i/status/2073649355882443207)), Lyle Telegram 2026-07-05. Raw: [[research/raw/transcripts/lyle-x-share-2073649355882443207]]. Same author as [[research/faleth/content/segmented-buyer-psychology-sell-outcome-2026]] (sales psychology + personal discipline in one feed).

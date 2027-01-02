@@ -1,16 +1,19 @@
 ---
 title: Governed Content Plane Is Not a Company Brain (2026)
 created: 2026-08-29
-updated: 2026-08-29
+updated: 2027-01-02
 type: principle
 tags: [ai, software, architecture, systems, operations]
 sources:
   - raw/transcripts/lyle-x-share-2093537700561461374.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/self-governance-by-contributors
 ---
 
 # Governed Content Plane Is Not a Company Brain (2026)
 
+> **Octree:** Depth 2 under [[offshoots/self-governance-by-contributors]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 ## Principle
 
 Call the layers by what they do. A **permissioned content plane** stores, versions, searches, and ACL-gates files. A **vendor retrieval plane** answers questions over those files without dumping source bodies into the coding model. An **orchestrator** chooses tools, confirms destructive acts, and verifies writes. None of those three is a brain: a brain also remembers, graphs, contradicts itself in public, and improves.

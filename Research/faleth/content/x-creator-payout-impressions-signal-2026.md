@@ -1,7 +1,7 @@
 ---
-type: principle
+type: summary
 title: 'X Creator Payout vs Impressions (signal, not forecast)'
-status: active
+status: archived
 related:
   - research/raw/transcripts/lyle-x-share-2073218889446728183
   - concepts/offshoots/asset-creation-over-linear-income
@@ -18,6 +18,7 @@ tags:
   - faleth
   - twitter
   - x-ingest
+updated: 2027-01-02
 ---
 
 # X Creator Payout vs Impressions (signal, not forecast)

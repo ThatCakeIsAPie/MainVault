@@ -1,5 +1,5 @@
 ---
-type: principle
+type: concept
 title: Systematic X Voice Layer (PRINTER pattern)
 status: active
 related:
@@ -16,6 +16,7 @@ tags:
   - faleth
   - twitter
   - x-ingest
+updated: 2027-01-02
 ---
 
 # Systematic X Voice Layer (PRINTER pattern)

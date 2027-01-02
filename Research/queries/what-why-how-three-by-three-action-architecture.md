@@ -6,10 +6,14 @@ origin: Lyle Cole
 sources: ["[[research/raw/transcripts/lyle-three-by-three-what-why-how-refinement-2026-07-24]]", "[[research/raw/transcripts/lyle-what-first-sequencing-and-model-compression-2026-07-24]]", "[[research/raw/transcripts/lyle-what-why-how-pyramid-refinement-2026-07-24]]", "[[research/raw/transcripts/lyle-what-why-how-pyramid-troubleshooting-2026-07-24]]", "[[research/raw/transcripts/lyle-what-why-how-cross-branch-repair-2026-07-24]]", "[[research/raw/transcripts/lyle-x-share-2080003549564432425]]", "[[research/raw/transcripts/lyle-x-share-2080002464959316047]]"]
 related: ["[[research/faleth/mindset/three-ps-motivation-2026]]", "[[research/faleth/process/three-treasures-resource-conversion-and-stewardship-2026]]"]
 tags: [what-why-how, three-ps, time-talent-treasure, action, agency, resource-conversion]
+octree_depth: 2
+octree_parent: offshoots/generosity-as-stewardship-time-talent-treasure
+updated: 2027-01-02
 ---
 
 # The What–Why–How Pyramid
 
+> **Octree:** Depth 2 under [[offshoots/generosity-as-stewardship-time-talent-treasure]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 ![[assets/what-why-how-pyramid-in-motion-2026-07-24.png]]
 
 **Canonical visual:** The pyramid operating top-down for planning, bottom-up for support, and laterally for cross-branch repair. Generated with GPT Image 2 High on 2026-07-24; prompt preserved at `raw/prompts/what-why-how-pyramid-in-motion-gpt-image-2026-07-24.txt`.

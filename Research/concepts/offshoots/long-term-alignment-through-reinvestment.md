@@ -1,11 +1,14 @@
 ---
 title: Long-Term Alignment Through Reinvestment
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2027-01-02
 type: principle
 tags: [business, equity, compensation]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/asset-creation-over-linear-income
 ---
+> **Octree:** Depth 2 under [[offshoots/asset-creation-over-linear-income]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 
 Participants should have structural incentives to think and act in the long-term interest of the organization by reinvesting a portion of their earnings back into it.
 

@@ -1,18 +1,21 @@
 ---
 title: Family Formation Demographic Flywheel
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2027-01-02
 type: principle
 tags: [family, demography, systems, strategy, culture, mental-model]
 sources:
   - raw/transcripts/lyle-telegram-chatgpt-baby-boom-causes-2026-08-24.md
   - raw/transcripts/lyle-telegram-fertility-incentives-2026-08-24.md
-  - faleth/mindset/wholeness-over-unidimensional-perfection-2026.md
+  - concepts/offshoots/portfolio-life-as-antifragile-strategy.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/family-legacy-as-mission-multiplier
 ---
 
 # Family Formation Demographic Flywheel
 
+> **Octree:** Depth 2 under [[offshoots/family-legacy-as-mission-multiplier]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 A high-fertility society is not produced by one subsidy or one housing story. It is produced by a self-reinforcing loop around young families. Lyle's 2026-08-24 instruction: treat the boom flywheel as the **required condition set** for the fertility problem as a whole, not as postwar trivia.
 
 ## Required conditions
@@ -45,11 +48,11 @@ If kids are net economic consumption for the household, the only groups that kee
 - [[offshoots/family-legacy-as-mission-multiplier]]
 - [[offshoots/portfolio-life-as-antifragile-strategy]]
 - [[offshoots/goal-current-state-path]]
-- [[faleth/mindset/wholeness-over-unidimensional-perfection-2026]]
+- [[offshoots/portfolio-life-as-antifragile-strategy]]
 
 ## References
 
 - [[Research/raw/transcripts/lyle-telegram-chatgpt-baby-boom-causes-2026-08-24]]
 - [[Research/raw/transcripts/lyle-telegram-fertility-incentives-2026-08-24]]
-- [[Research/faleth/mindset/wholeness-over-unidimensional-perfection-2026]]
+- [[offshoots/portfolio-life-as-antifragile-strategy]]
 - [[Personal/Ideas/Inbox]]

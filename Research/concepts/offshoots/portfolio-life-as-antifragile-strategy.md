@@ -1,18 +1,21 @@
 ---
 title: Portfolio Life as Antifragile Strategy
 created: 2026-08-03
-updated: 2026-08-03
+updated: 2027-01-02
 type: principle
 tags: [philosophy, relationships, strategy, purpose, mental-model]
 sources:
   - raw/transcripts/lyle-x-share-2083794337586974823.md
   - raw/x-bookmarks/26-08-02/2083794337586974823.md
-  - faleth/mindset/wholeness-over-unidimensional-perfection-2026.md
+  - concepts/offshoots/portfolio-life-as-antifragile-strategy.md
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/principles-permanent-parameters-adaptive
 ---
 
 # Portfolio Life as Antifragile Strategy
 
+> **Octree:** Depth 2 under [[offshoots/principles-permanent-parameters-adaptive]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 A life oriented around several high-value domains (family, vocation, friendship, meaning outside work) is more antifragile than a life optimized solely for peak rank in one competitive domain — even when the portfolio path reduces odds of extreme single-domain status.
 
 ### Rationale
@@ -50,13 +53,13 @@ Founders under runway pressure default to unidimensional grind because domain ma
 - [[offshoots/asset-creation-over-linear-income]]
 - [[offshoots/master-once-then-duplicate]]
 - [[offshoots/transition-comparison-insecurity-and-surrendered-control]]
-- [[Research/faleth/mindset/wholeness-over-unidimensional-perfection-2026]]
+- [[offshoots/portfolio-life-as-antifragile-strategy]]
 - [[Research/faleth/mindset/dont-be-a-career-jobs-2026]]
 
 ### References
 
 - [[raw/x-bookmarks/26-08-02/2083794337586974823]]
 - [[research/raw/transcripts/lyle-x-share-2083794337586974823]]
-- [[research/faleth/mindset/wholeness-over-unidimensional-perfection-2026]]
+- [[offshoots/portfolio-life-as-antifragile-strategy]]
 - [[research/faleth/mindset/transition-agency-2026]]
 - [[research/faleth/mindset/dont-be-a-career-jobs-2026]]

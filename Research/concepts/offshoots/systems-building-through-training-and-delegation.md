@@ -1,12 +1,15 @@
 ---
 title: Systems Building Through Training and Delegation
 created: 2026-06-04
-updated: 2026-06-06
+updated: 2027-01-02
 type: concept
 tags: [business, operations, leadership, systems]
 sources: [Business/LTD Amway/Info Sessions/2026/2026-05-28 Dale Jones.md, Business/LTD Amway/Info Sessions/2026/2026-06-04 Tyler Sheridan.md]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/systems-and-duplication-as-leverage
 ---
+> **Octree:** Depth 2 under [[offshoots/systems-and-duplication-as-leverage]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 
 True systems emerge not from doing tasks yourself but from investing in training others until they can execute independently at a high level. This is the mechanism that creates leverage and frees the leader's time.
 

@@ -1,13 +1,16 @@
 ---
 title: Persistent Consistent Action
 created: 2026-05-21
-updated: 2026-08-12
+updated: 2027-01-02
 type: principle
 tags: [business, persistence, discipline]
 confidence: high
 sources:
   - raw/x-bookmarks/26-08-11/2086987966283694580.md
+octree_depth: 1
+octree_parent: foundational/faithful-repetition
 ---
+> **Octree:** Depth 1 Macro Bough under [[foundational/faithful-repetition]] *(Origin: [[foundational/heart]])*
 
 Long-term success in this model requires persistent, consistent daily action over an extended period (typically framed as a 2–5 year plan).
 

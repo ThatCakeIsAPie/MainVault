@@ -1,16 +1,19 @@
 ---
 title: Eschatology Shapes Present Stewardship
 created: 2026-08-07
-updated: 2026-08-07
+updated: 2027-01-02
 type: concept
 tags: [theology, worldview, purpose, mental-model]
 sources: [raw/x-bookmarks/26-08-06/2085413416353538176.md]
 confidence: low
 contested: true
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Eschatology Shapes Present Stewardship
 
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## Core idea
 
 Beliefs about the culmination of history do not remain abstract. They influence what Christians prepare for, attend to, fear, hope for, and consider worth building or preserving now.

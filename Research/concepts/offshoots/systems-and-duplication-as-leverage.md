@@ -1,11 +1,14 @@
 ---
 title: Systems and Duplication as Leverage
 created: 2026-05-21
-updated: 2026-06-06
+updated: 2027-01-02
 type: principle
 tags: [business, systems, leverage]
 confidence: high
+octree_depth: 1
+octree_parent: foundational/faithful-repetition
 ---
+> **Octree:** Depth 1 Macro Bough under [[foundational/faithful-repetition]] *(Origin: [[foundational/heart]])*
 
 Systems and duplication create leverage so that results are no longer limited by personal time or effort.
 

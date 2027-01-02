@@ -1,8 +1,8 @@
 ---
 title: Family Legacy as Mission Multiplier
 created: 2026-06-04
-updated: 2026-08-24
-type: concept
+updated: 2027-01-02
+type: principle
 tags: [business, theology, philosophy, framework]
 sources:
   - Business/LTD Amway/Conferences & Events/2025/Summit 2025.md
@@ -10,10 +10,13 @@ sources:
   - Business/LTD Amway/Others/2026/FNL Men_s Leadership 3_7_26.md
   - Business/LTD Amway/Others/2025/5_9_25 FNL.md
 confidence: medium
+octree_depth: 1
+octree_parent: foundational/faithful-repetition
 ---
 
 # Family Legacy as Mission Multiplier
 
+> **Octree:** Depth 1 Macro Bough under [[foundational/faithful-repetition]] *(Origin: [[foundational/heart]])*
 The business is repeatedly framed as a vehicle for family, marriage, legacy, and generational impact rather than merely personal income or status.
 
 ### Rationale

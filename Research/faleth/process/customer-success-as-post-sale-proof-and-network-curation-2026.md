@@ -6,10 +6,14 @@ origin: Lyle Cole
 source: "[[research/raw/transcripts/lyle-telegram-2026-07-22-distribution-before-production]]"
 related: ["[[research/faleth/process/mutual-benefit-distinguishes-influence-from-manipulation-2026]]", "[[research/faleth/mindset/three-ps-motivation-2026]]", "[[concepts/offshoots/trust-as-coordination-infrastructure]]", "[[concepts/offshoots/pipeline-abundance-through-repetition]]"]
 tags: [faleth, customer-success, referrals, customer-selection, network, outcomes, metrics]
+octree_depth: 2
+octree_parent: offshoots/contribution-over-wage-compensation
+updated: 2027-01-02
 ---
 
 # Customer Success as Post-Sale Proof and Network Curation
 
+> **Octree:** Depth 2 under [[offshoots/contribution-over-wage-compensation]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 ## Thesis
 
 A sale records that a customer believed the promise. Customer success determines whether the promise became reality.

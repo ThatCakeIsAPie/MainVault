@@ -1,5 +1,5 @@
 ---
-type: principle
+type: concept
 title: Segmented Buyer Psychology — Sell the Outcome (2026)
 related:
   - research/faleth/bridge-strategy/automation-services-2026
@@ -16,6 +16,7 @@ tags:
   - marketing
   - positioning
   - sales
+updated: 2027-01-02
 ---
 
 # Segmented Buyer Psychology — Sell the Outcome

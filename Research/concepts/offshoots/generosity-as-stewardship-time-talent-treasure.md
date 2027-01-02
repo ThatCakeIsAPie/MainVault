@@ -1,18 +1,21 @@
 ---
-type: concept
+type: principle
 title: Generosity as Stewardship (Time, Talent, Treasure)
 created: 2026-06-28
-updated: 2026-06-28
+updated: 2027-01-02
 tags: [theology, discipleship, philosophy, framework]
 confidence: medium
 sources:
   - Personal/Church/2025/5_5_25 Values 301.md
   - Personal/Church/2025/11_2_25.md
   - Personal/Church/2025/9_14_25.md
+octree_depth: 1
+octree_parent: foundational/agency-and-stewardship
 ---
 
 # Generosity as Stewardship (Time, Talent, Treasure)
 
+> **Octree:** Depth 1 Macro Bough under [[foundational/agency-and-stewardship]] *(Origin: [[foundational/heart]])*
 Everything belongs to God; believers are stewards. Generosity is not occasional overflow but **identity** ("I am generous"), expressed through time (seek first the Kingdom, refresh others), talent (gifts attached to the body), and treasure (tithe and offering as hard obedience backed by trust).
 
 ### Rationale

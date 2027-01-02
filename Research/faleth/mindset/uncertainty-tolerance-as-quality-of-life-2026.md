@@ -19,10 +19,14 @@ tags:
   - three-ps
   - transition
   - x-ingest
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
+updated: 2027-01-02
 ---
 
 # Uncertainty Tolerance as a Core Quality-of-Life Lever
 
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 High tolerance for uncertainty is one of the strongest predictors of quality of life, resilience, and adaptability — often stronger than income, relationships, or other traditional factors.
 
 ## Core Mechanism

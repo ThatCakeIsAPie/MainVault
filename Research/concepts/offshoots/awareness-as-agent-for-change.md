@@ -1,12 +1,15 @@
 ---
 title: Awareness as the Greatest Agent for Change
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2027-01-02
 type: concept
 tags: [business, philosophy, personal-development, leadership]
 sources: [Business/LTD Amway/Info Sessions/2026/2026-05-28 Dale Jones.md]
 confidence: medium
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 
 Awareness of one's own blind spots, habits, and energy is positioned as the primary driver of personal and professional transformation in leadership development contexts.
 

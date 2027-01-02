@@ -6,10 +6,14 @@ origin: Lyle Cole
 sources: ["[[research/raw/transcripts/lyle-x-share-2080002464959316047]]", "[[research/raw/transcripts/lyle-x-share-2080003549564432425]]"]
 related: ["[[concepts/offshoots/generosity-as-stewardship-time-talent-treasure]]", "[[concepts/offshoots/trust-as-coordination-infrastructure]]", "[[concepts/offshoots/contribution-over-wage-compensation]]", "[[research/faleth/process/distribution-before-production-2026]]"]
 tags: [faleth, time, talent, treasure, stewardship, resource-conversion, capital-allocation]
+octree_depth: 2
+octree_parent: offshoots/generosity-as-stewardship-time-talent-treasure
+updated: 2027-01-02
 ---
 
 # The Three Treasures: Resource Conversion and Stewardship
 
+> **Octree:** Depth 2 under [[offshoots/generosity-as-stewardship-time-talent-treasure]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 ## Thesis
 
 Time, Talent, and Treasure are the three fundamental resources an operator can steward. Each can be exchanged, in the right context, to acquire or amplify the other two.

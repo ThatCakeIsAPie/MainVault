@@ -1,17 +1,20 @@
 ---
 title: Action Without Audience Permission (2026)
 created: 2026-07-13
-updated: 2026-08-06
+updated: 2027-01-02
 type: principle
 tags: [personal-development, discipline, philosophy, mental-model]
 sources:
   - raw/x-bookmarks/26-07-13/2076194221711581196.md
   - raw/x-bookmarks/26-08-05/2085018834528849974.md
 confidence: medium
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Action Without Audience Permission (2026)
 
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## Principle
 
 Most hesitation caused by imagined social scrutiny rests on a false premise: that a large audience is closely monitoring ordinary attempts. Usually, few people notice, and those who do have their own lives. The practical move is to stop treating spectators as a permissioning authority and build.

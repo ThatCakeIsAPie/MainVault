@@ -1,16 +1,19 @@
 ---
 title: First-Step Reframe — Fear to Problem-Solving (2026)
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2027-01-02
 type: principle
 tags: [mental-model, personal-development, discipline, philosophy]
 sources:
   - research/raw/x-bookmarks/26-07-10/2072808215298117931.md
 confidence: medium
+octree_depth: 3
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # First-Step Reframe — Fear to Problem-Solving (2026)
 
+> **Octree:** Depth 3 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## Claim
 
 Replacing **“this is hard”** with **“what’s the first step?”** shifts processing from threat response (amygdala frame) toward executive problem-solving (prefrontal frame). The thread calls that live neuroplasticity.

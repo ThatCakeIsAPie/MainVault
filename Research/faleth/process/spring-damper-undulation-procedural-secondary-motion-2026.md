@@ -1,7 +1,7 @@
 ---
 title: Spring-Damper Undulation for Procedural Secondary Motion (2026)
 created: 2026-08-12
-updated: 2026-08-12
+updated: 2027-01-02
 type: concept
 tags: [software, systems, architecture, skills]
 sources:

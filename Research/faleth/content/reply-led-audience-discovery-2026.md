@@ -1,8 +1,8 @@
 ---
 title: Reply-Led Audience Discovery (2026)
 created: 2026-07-27
-updated: 2026-07-27
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [marketing, networking, strategy, persistence]
 sources:
   - raw/x-bookmarks/26-07-25/2081077962682835074.md

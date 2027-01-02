@@ -1,7 +1,7 @@
 ---
 title: Five-Step Sequencing Model
 created: 2026-05-16
-updated: 2026-11-11
+updated: 2027-01-02
 type: concept
 tags: [business, strategy, framework, mental-model]
 sources: [raw/transcripts/claude-memory-2026-05-16.md]

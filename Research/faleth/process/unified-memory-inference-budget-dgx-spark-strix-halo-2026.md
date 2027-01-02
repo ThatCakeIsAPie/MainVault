@@ -1,8 +1,8 @@
 ---
 title: Unified-Memory Inference Budget — DGX Spark, RTX Spark, and Strix Halo
 created: 2026-07-30
-updated: 2026-11-24
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, llm, inference, hardware, systems]
 sources:
   - research/raw/transcripts/lyle-x-share-2082629254731440546.md

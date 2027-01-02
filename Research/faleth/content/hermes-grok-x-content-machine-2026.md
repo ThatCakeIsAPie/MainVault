@@ -1,8 +1,8 @@
 ---
 title: Hermes + Grok 4.5 Automated X Content Machine (2026)
 created: 2026-07-09
-updated: 2026-07-09
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [marketing, software, automation, systems, llm]
 sources:
   - research/raw/transcripts/lyle-x-share-2075226801920499826

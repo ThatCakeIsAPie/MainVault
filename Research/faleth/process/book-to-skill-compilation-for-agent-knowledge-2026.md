@@ -1,8 +1,8 @@
 ---
 title: Book-to-Skill Compilation for Agent Knowledge
 created: 2026-08-08
-updated: 2026-08-08
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, llm, software, open-source, skills, systems, leverage]
 sources:
   - raw/x-bookmarks/26-08-07/2085761587550519420.md

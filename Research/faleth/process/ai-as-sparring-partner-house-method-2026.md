@@ -1,8 +1,8 @@
 ---
 title: AI as Sparring Partner (House Method, 2026)
 created: 2026-07-11
-updated: 2026-07-17
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, llm, mental-model, systems, leverage, skills]
 sources:
   - research/raw/x-bookmarks/26-07-11/2071000377441300854.md

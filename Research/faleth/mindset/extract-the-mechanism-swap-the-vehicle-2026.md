@@ -1,16 +1,19 @@
 ---
 title: Extract the Mechanism, Swap the Vehicle (2026)
 created: 2026-08-31
-updated: 2026-08-31
+updated: 2027-01-02
 type: principle
 tags: [mental-model, first-principles, faleth, lyle-x-share]
 sources:
   - research/raw/transcripts/lyle-x-share-2094235666825499025.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/principles-permanent-parameters-adaptive
 ---
 
 # Extract the Mechanism, Swap the Vehicle (2026)
 
+> **Octree:** Depth 2 under [[offshoots/principles-permanent-parameters-adaptive]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## Claim
 
 A joke, a meme, or a cargo-cult ritual can still contain a real lever. The move is not to copy the visible object. Isolate the mechanism, then pick a cheaper, cleaner vehicle. If there is no mechanism, do not invent one to justify the ritual.

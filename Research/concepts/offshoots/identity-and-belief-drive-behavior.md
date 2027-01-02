@@ -15,16 +15,19 @@ sources:
     raw/transcripts/lyle-religion-as-behavior-collection-churchianity-2026-06-04.md
   - raw/x-bookmarks/26-07-13/2076626535977554251.md
   - raw/x-bookmarks/26-07-15/2077197706326671377.md
-updated: '2026-07-16T00:00:00.000Z'
+updated: 2027-01-02
 confidence: medium
 ingested_via: 'mcp:put_page'
 ingested_at: '2026-06-28T13:26:53.409Z'
 source_kind: 'mcp:put_page'
 tags: [business, framework, mental-model, philosophy]
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Identity and Belief Drive Behavior
 
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 Lasting behavioral change comes from identity and belief change, not from temporary motivation or surface-level discipline.
 
 ### Rationale

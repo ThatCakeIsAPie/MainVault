@@ -1,16 +1,19 @@
 ---
 title: God Would Not Plant an Unreachable Dream (2026)
 created: 2026-07-11
-updated: 2026-07-11
+updated: 2027-01-02
 type: principle
 tags: [philosophy, theology, purpose, vision, personal-development, faith]
 sources:
   - research/raw/x-bookmarks/26-07-11/2070642609932910677.md
 confidence: medium
+octree_depth: 3
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # God Would Not Plant an Unreachable Dream
 
+> **Octree:** Depth 3 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## Claim
 
 **God would not plant a dream in a person incapable of reaching it.** Capacity is implied by the calling; the work is to align effort, character, and obedience with the planted vision—not to negotiate the dream down to current comfort.

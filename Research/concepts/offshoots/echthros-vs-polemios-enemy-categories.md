@@ -1,7 +1,7 @@
 ---
 title: Echthros vs Polemios Enemy Categories
 created: 2026-08-17
-updated: 2026-08-17
+updated: 2027-01-02
 type: concept
 tags: [theology, ethics, worldview, controversy, mental-model]
 sources:

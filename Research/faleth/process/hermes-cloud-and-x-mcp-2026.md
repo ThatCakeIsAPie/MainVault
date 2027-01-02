@@ -1,8 +1,8 @@
 ---
 title: Hermes Cloud + Hosted X MCP (agent stack, 2026)
 created: 2026-07-10
-updated: 2026-11-12
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, software, infrastructure, open-source, leverage, systems]
 sources:
   - research/raw/x-bookmarks/26-07-10/2074878754485043333.md

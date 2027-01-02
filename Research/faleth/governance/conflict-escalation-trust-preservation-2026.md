@@ -1,7 +1,7 @@
 ---
 title: Conflict Escalation, Trust Preservation, and Anti-Bureaucratic Governance
 created: 2026-07-18
-updated: 2026-07-27
+updated: 2027-01-02
 type: principle
 status: active-design-direction
 owner: Lyle Cole
@@ -15,10 +15,13 @@ related:
   - "[[The Cell Framework]]"
   - "[[The Contribution Framework]]"
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/self-governance-by-contributors
 ---
 
 # Conflict Escalation, Trust Preservation, and Anti-Bureaucratic Governance
 
+> **Octree:** Depth 2 under [[offshoots/self-governance-by-contributors]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 > **Resolve conflict within the smallest impartial group capable of deciding, then expand participation only as the scope of impact grows.**
 
 This page captures Lyle's current governance mindset for Faleth Capital. It is the distilled decision doctrine behind the detailed source document, not a claim that every mechanism has already been ratified into the formal framework suite.

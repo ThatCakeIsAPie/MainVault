@@ -2,7 +2,7 @@
 type: concept
 title: Transition, Comparison, Insecurity, and Surrendered Control
 created: 2026-06-28
-updated: 2026-06-28
+updated: 2027-01-02
 tags: [theology, discipleship, mental-model, leadership]
 confidence: medium
 sources:
@@ -12,10 +12,13 @@ sources:
   - Personal/Church/2026/2_8_26.md
   - Personal/Church/2025/12_7_25.md
   - Personal/Church/2025/6_29_25.md
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Transition, Comparison, Insecurity, and Surrendered Control
 
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 Seasons of change surface comparison ("Why is God moving faster in their life?"), which feeds insecurity, which then drives **control**—taking matters into your own hands instead of trusting God's timing and your own calling.
 
 ### Rationale

@@ -8,7 +8,7 @@ related:
   - research/faleth/mindset/anti-charismatic-exceptional-work-2026
 sources:
   - 'https://x.com/i/status/2070507497480454303'
-updated: '2026-06-27T00:00:00.000Z'
+updated: 2027-01-02
 confidence: high
 ingested_via: 'mcp:put_page'
 ingested_at: '2026-06-27T13:09:03.624Z'
@@ -21,10 +21,13 @@ tags:
   - mindset
   - three-ps
   - x-ingest
+octree_depth: 2
+octree_parent: offshoots/principles-permanent-parameters-adaptive
 ---
 
 # Bezos Wandering Rule — Invention vs Efficiency
 
+> **Octree:** Depth 2 under [[offshoots/principles-permanent-parameters-adaptive]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 Jeff Bezos frames **efficiency** and **real invention** as opposing modes. When the path is known, move in a straight line. When the problem is still being discovered, you need **permission to wander** — lateral thinking, not incremental polish.
 
 ## Core quotes (clip via @aerockrose, ~Jun 26 2026)

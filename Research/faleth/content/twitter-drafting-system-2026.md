@@ -1,5 +1,5 @@
 ---
-type: reference
+type: concept
 title: Twitter / X Drafting System (2026)
 status: active
 related:
@@ -13,6 +13,7 @@ tags:
   - content
   - faleth
   - twitter
+updated: 2027-01-02
 ---
 
 # Twitter / X Drafting System (2026)

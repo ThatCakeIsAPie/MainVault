@@ -10,10 +10,13 @@ sources:
   - Business/LTD Amway/Info Sessions/2026/2026-09-10 Shaylon Robbins.md
   - Business/LTD Amway/Info Sessions/2026/2026-09-29 Joshe Jackson.md
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/principles-permanent-parameters-adaptive
 ---
 
 # S-Curve Reinvention and Rhythm Over Balance
 
+> **Octree:** Depth 2 under [[offshoots/principles-permanent-parameters-adaptive]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 > **Balance only works in a static world. Durable growth runs on dynamic rhythm — scheduled seasons of work and rest, chapters that move permanently forward, and deliberate S-curve reinvention at the crest before competence turns into a cage.**
 
 ## Core Mechanics
@@ -32,5 +35,5 @@ confidence: high
 
 - [[queries/universal-principles-connecting-threads-2026]]
 - [[offshoots/principles-permanent-parameters-adaptive]]
-- [[faleth/mindset/wholeness-over-unidimensional-perfection-2026]]
+- [[offshoots/portfolio-life-as-antifragile-strategy]]
 - [[ltd-amway/info-sessions/2026-q3-info-sessions-distillate]]

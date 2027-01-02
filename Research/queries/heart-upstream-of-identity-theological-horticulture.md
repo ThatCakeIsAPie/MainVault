@@ -1,8 +1,8 @@
 ---
 title: Heart Upstream of Identity — Theological Horticulture
 created: 2026-06-04
-updated: 2026-06-04
-type: query
+updated: 2027-01-02
+type: principle
 tags: [theology, philosophy, mental-model, framework]
 sources:
   - raw/transcripts/lyle-heart-shift-religion-vs-relationship-2026-06-04.md
@@ -11,10 +11,13 @@ sources:
   - concepts/offshoots/identity-and-belief-drive-behavior.md
   - concepts/offshoots/faith-anchored-action-and-obedience.md
 confidence: medium
+octree_depth: 1
+octree_parent: foundational/root-before-fruit
 ---
 
 # Heart Upstream of Identity — Theological Horticulture
 
+> **Octree:** Depth 1 Macro Bough under [[foundational/root-before-fruit]] *(Origin: [[foundational/heart]])*
 ## Core Metaphor
 
 Religion tries to force fruit onto a tree. Relationship changes the root, and then fruit becomes the natural output. Duct-taping apples to a dead branch does not make it an apple tree.

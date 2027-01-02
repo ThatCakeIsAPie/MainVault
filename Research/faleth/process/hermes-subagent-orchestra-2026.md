@@ -1,5 +1,5 @@
 ---
-type: principle
+type: summary
 title: 'Hermes Subagent Orchestra: steer, stop, and watch live'
 status: active
 related:
@@ -10,7 +10,7 @@ sources:
   - 'https://x.com/Teknium/status/2087986084592709814'
   - raw/x-bookmarks/26-08-13/2088003994904113614.md
 effective_date: '2026-08-13'
-updated: 2026-08-14
+updated: 2027-01-02
 tags:
   - hermes
   - delegation

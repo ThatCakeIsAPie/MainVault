@@ -17,10 +17,14 @@ tags:
   - transition
   - uncertainty-tolerance
   - x-ingest
+octree_depth: 3
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
+updated: 2027-01-02
 ---
 
 # Do It "For Fun" — Anxiety Reframe
 
+> **Octree:** Depth 3 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 Anxiety is amplified when tasks and outcomes are treated as high-stakes or identity-defining. Reframing actions as "for fun" or low-pressure experiments reduces the emotional charge and breaks the cycle of catastrophic thinking.
 
 ## Core Mechanism

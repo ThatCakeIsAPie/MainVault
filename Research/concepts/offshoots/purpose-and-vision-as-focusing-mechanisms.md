@@ -1,11 +1,14 @@
 ---
 title: Purpose and Vision as Focusing Mechanisms
 created: 2026-05-21
-updated: 2026-06-28
+updated: 2027-01-02
 type: principle
 tags: [business, vision, purpose, leadership]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/principles-permanent-parameters-adaptive
 ---
+> **Octree:** Depth 2 under [[offshoots/principles-permanent-parameters-adaptive]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 
 A clear vision and sense of purpose act as powerful filters that simplify decisions, priorities, reading lists, and relationships.
 

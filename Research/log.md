@@ -5,6 +5,13 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2027-01-02] refactor | Octree principle architecture built in Research/ (Heart → 4 Trunk Laws → 12 Macro Boughs → 68 Branches/Leaves)
+- Implemented Lyle's octree hierarchy across `Research/` without deleting granular leaf lessons or touching any file outside `Research/` or inside `Research/raw/`.
+- Created 6 foundational pages: [[foundational/heart]] (Depth -1 Origin), [[foundational/root-before-fruit]], [[foundational/agency-and-stewardship]], [[foundational/aligned-incentives]], [[foundational/faithful-repetition]] (Depth 0 Trunk Laws), and [[foundational/selection-and-polarization-before-persuasion]] (Depth 1 Macro Bough #6).
+- Wired all 12 Depth 1 Macro Boughs and all 68 Depth 2/3 branch & leaf pages with explicit `octree_depth`, `octree_parent`, and upward `> **Octree:**` links straight to Heart.
+- Retyped 63 technical/agent/benchmark/playbook pages cleanly out of `type: principle` into `type: concept` (34) or `type: summary` (29, marking retired X Ads Revenue Sharing as `status: archived`).
+- Folded diagnostic question into [[offshoots/trust-as-coordination-infrastructure]], archived only the 2 true same-day exact duplicates (`wholeness-over-unidimensional-perfection-2026.md`, `trust-as-root-of-business-systems.md`) to `Research/_archive/`, updated 9 inbound link files, and added the Octree Origin & Trunk map to `Research/index.md`.
+
 ## [2027-01-02] lint | Whole-vault principle audit & root architecture (154 wiki pages + 340 source notes)
 - Audited all 154 existing `Research/` principle/mindset/content/process/query pages alongside all 340 non-Research source notes (2024–2027 Church, LTD conferences & info sessions, Faleth canon, `Business/Ideas/`, `Personal/`, and `Research/raw/`).
 - Created [[queries/vault-principle-audit-and-root-map-2027]] mapping 12 irreducible bedrock roots (including newly surfaced #6 Selection & Polarization Before Persuasion), ~48 merge candidates, ~58 retype candidates (out of `type: principle`), ~16 prune/archive candidates, old LTD/Faleth claims that no longer hold up, 2 unresolved tensions, and 10 rediscovered 2025–2026 Lyle personal notes.

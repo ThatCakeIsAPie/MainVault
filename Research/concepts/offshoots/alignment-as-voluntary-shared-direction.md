@@ -1,11 +1,14 @@
 ---
 title: Alignment as Voluntary Shared Direction
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2027-01-02
 type: principle
 tags: [business, alignment, leadership]
 confidence: high
+octree_depth: 2
+octree_parent: foundational/equip-people-until-they-no-longer-need-you
 ---
+> **Octree:** Depth 2 under [[foundational/equip-people-until-they-no-longer-need-you]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 
 Alignment means voluntarily moving in the same direction as the team and upline without becoming a carbon copy or submitting to subjugation.
 

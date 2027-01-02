@@ -12,7 +12,7 @@ sources:
     raw/transcripts/lyle-theological-horticulture-heart-upstream-identity-2026-06-04.md
   - >-
     raw/transcripts/lyle-religion-as-behavior-collection-churchianity-2026-06-04.md
-updated: '2026-06-28T00:00:00.000Z'
+updated: 2027-01-02
 confidence: medium
 ingested_via: 'mcp:put_page'
 ingested_at: '2026-06-28T13:29:13.842Z'
@@ -22,10 +22,13 @@ tags:
   - framework
   - philosophy
   - theology
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Faith-Anchored Action and Obedience
 
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 Faith in the LTD Amway notes is not treated as vague optimism. It is treated as action taken before full proof appears, especially when the instruction comes from a trustworthy source and aligns with mission, character, and biblical conviction.
 
 ### Rationale

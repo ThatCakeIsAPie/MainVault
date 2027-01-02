@@ -1,16 +1,19 @@
 ---
 title: The Made World and the Will to Ship
 created: 2026-11-10
-updated: 2026-11-10
+updated: 2027-01-02
 type: concept
 tags: [personal-development, persistence, mental-model]
 sources:
   - raw/transcripts/lyle-x-share-2119894036316398055.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/persistent-consistent-action
 ---
 
 # The Made World and the Will to Ship
 
+> **Octree:** Depth 2 under [[offshoots/persistent-consistent-action]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 Three quotes Lyle saved together on 2026-11-10. They say the same kind of thing in different words: the world is made by people, shipping is hard because order is rare, and you can poke life and change it.
 
 ## Lyle's take

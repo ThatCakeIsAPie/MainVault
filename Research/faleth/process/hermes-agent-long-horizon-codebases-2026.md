@@ -1,8 +1,8 @@
 ---
 title: Hermes Agents on Long-Horizon Codebases (MMORPG revival signal, 2026)
 created: 2026-07-09
-updated: 2026-07-09
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, software, systems, automation, hermes, open-source]
 sources:
   - research/raw/transcripts/lyle-x-share-2074574493486649651

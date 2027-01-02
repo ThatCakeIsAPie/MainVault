@@ -1,8 +1,8 @@
 ---
 title: Free-Electron Laser EUV as a Central Fab Light Utility
 created: 2026-08-08
-updated: 2026-08-08
-type: concept
+updated: 2027-01-02
+type: summary
 tags: [hardware, infrastructure, architecture, systems]
 sources:
   - raw/x-bookmarks/26-08-07/2085545377651212626.md

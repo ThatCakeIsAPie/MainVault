@@ -1,8 +1,8 @@
 ---
 title: Open-Source Situational Awareness with World Monitor (2026)
 created: 2026-07-21
-updated: 2026-07-21
-type: concept
+updated: 2027-01-02
+type: summary
 tags: [software, ai, open-source, infrastructure, strategy, data]
 sources:
   - raw/x-bookmarks/26-07-20/2079156922406875492.md

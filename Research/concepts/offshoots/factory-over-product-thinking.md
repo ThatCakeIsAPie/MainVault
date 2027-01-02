@@ -1,12 +1,15 @@
 ---
 title: Factory Over Product Thinking
 created: 2026-06-06
-updated: 2026-06-06
+updated: 2027-01-02
 type: concept
 tags: [business, strategy, operations]
 sources: [raw/transcripts/Trust_Effective_Effort_and_The_Factory.md, Business/LTD Amway/Info Sessions/2026/2026-06-04 Tyler Sheridan.md]
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/systems-and-duplication-as-leverage
 ---
+> **Octree:** Depth 2 under [[offshoots/systems-and-duplication-as-leverage]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 
 The highest-leverage builders focus less on the visible product and more on the factory that repeatedly produces products, teams, leaders, and future capacity.
 

@@ -1,14 +1,17 @@
 ---
 title: Equip People Until They No Longer Need You
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2027-01-02
 type: principle
 tags: [faleth, leadership, discipleship, agency, ownership, systems]
 confidence: high
+octree_depth: 1
+octree_parent: foundational/agency-and-stewardship
 ---
 
 # Equip People Until They No Longer Need You
 
+> **Octree:** Depth 1 Macro Bough under [[foundational/agency-and-stewardship]] *(Origin: [[foundational/heart]])*
 > **The purpose of leadership is to develop independent builders, not permanent dependents.**
 
 This is the apex principle of the rewritten Faleth framework suite. A system is built correctly when people become more capable, more sovereign, and less dependent on any particular leader for permission, income, judgment, or continuity.

@@ -1,9 +1,10 @@
 ---
-type: principle
+type: concept
 status: active
 date: 2026-07-22
 source: "[[research/raw/transcripts/lyle-x-share-2079594120977527102]]"
 tags: [faleth, process, product, simplicity, parallelism, entrepreneurship, systems]
+updated: 2027-01-02
 ---
 
 # Product Focus, Parallelism, and Compounding Simplicity

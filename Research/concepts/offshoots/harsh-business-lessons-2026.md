@@ -1,8 +1,8 @@
 ---
 title: Harsh Business Lessons (Hormozi, 2026)
 created: 2026-12-02
-updated: 2026-12-02
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [business, leadership, teams, culture, compensation, standards]
 sources: [raw/transcripts/lyle-x-share-2128161468113993866.md]
 confidence: medium

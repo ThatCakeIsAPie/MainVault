@@ -1,8 +1,8 @@
 ---
 title: Holy Grail of Investing
 created: 2026-09-21
-updated: 2026-09-21
-type: concept
+updated: 2027-01-02
+type: summary
 tags: [finance, strategy, mental-model, framework, personal-development]
 sources:
   - raw/transcripts/youtube-DuRcrbP3kag-2026-09-21.md

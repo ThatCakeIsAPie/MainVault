@@ -6,10 +6,14 @@ origin: Lyle Cole
 source: "[[research/raw/transcripts/lyle-telegram-2026-07-22-distribution-before-production]]"
 related: ["[[research/faleth/process/product-focus-parallelism-and-compounding-simplicity-2026]]", "[[research/faleth/process/law-of-convenience-2026]]", "[[research/faleth/process/mutual-benefit-distinguishes-influence-from-manipulation-2026]]", "[[research/faleth/process/product-distribution-as-training-data-flywheel-2026]]", "[[concepts/offshoots/factory-over-product-thinking]]", "[[concepts/offshoots/marketing-first-principles]]"]
 tags: [faleth, business, distribution, supply-demand, product-development, capital-efficiency]
+octree_depth: 2
+octree_parent: foundational/scarcity-unlimited-wants-limited-means
+updated: 2027-01-02
 ---
 
 # Distribution Before Production
 
+> **Octree:** Depth 2 under [[foundational/scarcity-unlimited-wants-limited-means]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 ## Thesis
 
 A capital-constrained entrepreneur does not need to begin by manufacturing supply. Under a customer-funded distribution arrangement, the entrepreneur can begin with **zero financial capital**: identify demand, collect customer payment, pay the supplier from that collected cash, retain the margin, and have the supplier fulfill directly. The initial investment is effort, trust, judgment, and selling ability rather than inventory or working-capital float.

@@ -11,10 +11,14 @@ tags:
   - ltd-amway
   - mindset
   - faleth
+octree_depth: 2
+octree_parent: offshoots/contribution-over-wage-compensation
+updated: 2027-01-02
 ---
 
 # Independent thinking is respecting purpose, not rejecting people
 
+> **Octree:** Depth 2 under [[offshoots/contribution-over-wage-compensation]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 LTD slide drop (2026-08-13). Room photos. Romans 12:2 as the banner.
 
 **Lyle confirmation (2026-08-14):** the mindset already matches how he thinks. The deck is recognition, not conversion.

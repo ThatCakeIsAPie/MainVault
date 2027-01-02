@@ -1,8 +1,8 @@
 ---
 title: File-Native Canvases as Agent Work Surfaces (2026)
 created: 2026-07-18
-updated: 2026-07-18
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, systems, infrastructure, open-source]
 sources:
   - raw/x-bookmarks/26-07-16/2077784657869902121.md

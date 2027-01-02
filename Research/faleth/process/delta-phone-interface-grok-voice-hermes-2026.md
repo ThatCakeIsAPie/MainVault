@@ -1,8 +1,8 @@
 ---
 title: Delta Phone Interface — Grok Voice over Hermes
 created: 2026-07-14
-updated: 2026-08-05
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, infrastructure, software, systems, leverage]
 sources:
   - research/raw/articles/2026-07-14-xai-grok-voice-agent-builder.md

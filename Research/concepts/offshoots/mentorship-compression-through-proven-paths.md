@@ -1,11 +1,14 @@
 ---
 title: Mentorship Compression Through Proven Paths
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2027-01-02
 type: principle
 tags: [business, leadership, network-marketing]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/systems-and-duplication-as-leverage
 ---
+> **Octree:** Depth 2 under [[offshoots/systems-and-duplication-as-leverage]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 
 The fastest way to reduce avoidable mistakes is to learn from someone who has already walked the path rather than discovering every landmine yourself.
 

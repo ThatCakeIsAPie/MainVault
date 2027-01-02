@@ -5,7 +5,10 @@ updated: 2027-01-02
 type: principle
 tags: [business, governance, leadership]
 confidence: high
+octree_depth: 1
+octree_parent: foundational/agency-and-stewardship
 ---
+> **Octree:** Depth 1 Macro Bough under [[foundational/agency-and-stewardship]] *(Origin: [[foundational/heart]])*
 
 The people doing the work and bearing its consequences should govern the conditions under which they work.
 

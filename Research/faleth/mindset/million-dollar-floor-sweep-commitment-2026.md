@@ -1,16 +1,19 @@
 ---
 title: Million-Dollar Floor Sweep Commitment (Terry Crews, 2026)
 created: 2026-07-11
-updated: 2026-07-11
+updated: 2027-01-02
 type: principle
 tags: [discipline, personal-development, persistence, mental-model, standards]
 sources:
   - research/raw/x-bookmarks/26-07-11/2069818079744512167.md
 confidence: high
+octree_depth: 3
+octree_parent: offshoots/persistent-consistent-action
 ---
 
 # Million-Dollar Floor Sweep Commitment
 
+> **Octree:** Depth 3 under [[offshoots/persistent-consistent-action]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 ## Claim
 
 Terry Crews describes beating depression by **imagining he was paid a million dollars to sweep a warehouse floor**—then sweeping as if that were true. Full presence and excellence applied to the task in front of you rewires energy and breaks collapse loops.

@@ -19,10 +19,14 @@ tags:
   - three-ps
   - voluntary-alignment
   - x-ingest
+octree_depth: 2
+octree_parent: foundational/equip-people-until-they-no-longer-need-you
+updated: 2027-01-02
 ---
 
 # Anti-Charismatic Exceptional Work
 
+> **Octree:** Depth 2 under [[foundational/equip-people-until-they-no-longer-need-you]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 Exceptional, frontier-moving work frequently correlates with low tolerance for performative socializing, small talk, and the constant social energy tax that most professional environments demand.
 
 ## Core Pattern

@@ -1,7 +1,7 @@
 ---
 title: Member-Gated Compute Mesh for Sovereign Agents
 created: 2026-07-22
-updated: 2026-08-05
+updated: 2027-01-02
 type: concept
 tags: [ai, llm, hardware, infrastructure, inference, systems, leverage]
 sources:

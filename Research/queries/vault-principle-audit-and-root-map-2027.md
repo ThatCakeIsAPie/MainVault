@@ -38,6 +38,8 @@ sources:
 
 # Whole-Vault Principle Audit & Root Architecture (2027-01-02)
 
+> **Octree Status (Implemented 2027-01-02):** Per Lyle's octree architecture, granular leaf lessons were **preserved intact** rather than deleted, and compressed recursively upward into **Depth -1** ([[foundational/heart]]) → **Depth 0** (4 Trunk Laws: [[foundational/root-before-fruit]], [[foundational/agency-and-stewardship]], [[foundational/aligned-incentives]], [[foundational/faithful-repetition]]) → **Depth 1** (12 Macro Boughs, including new [[foundational/selection-and-polarization-before-persuasion]]) → **Depth 2/3** (68 wired branch & leaf pages). Only 2 exact same-day duplicates were moved to `_archive/`, and 63 tactical/tech/benchmark pages were retyped cleanly out of `type: principle` into `concept`/`summary`.
+
 > Full-vault audit of all **154** existing `Research/` principle/mindset/content/process/query pages plus all **340** source notes (2024–2027 Church, LTD conferences & info sessions, Faleth canon, `Business/Ideas/`, `Personal/`, and `Research/raw/`). Purpose: separate **true irreducible roots** from derivative branches to merge, tactical/tech notes to retype, and thin single-tweet clutter to prune.
 
 ## Summary Counts (154 Audited Pages)

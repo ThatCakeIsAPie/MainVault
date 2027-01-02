@@ -1,8 +1,8 @@
 ---
-type: principle
+type: summary
 title: Transition Mindset - Agency Over Waiting (2026)
 status: active
-updated: '2027-01-02'
+updated: 2027-01-02
 ingested_via: 'mcp:put_page'
 ingested_at: '2026-07-05T14:07:58.697Z'
 source_kind: 'mcp:put_page'
@@ -67,5 +67,5 @@ God → wife → kids → business → everything else.
 
 - [[faleth/bridge-strategy/automation-services-2026]]
 - [[research/business/vxe/full-time-transition-research-2026]]
-- [[faleth/mindset/wholeness-over-unidimensional-perfection-2026]] — hell-month as bounded unidimensional sprint inside a portfolio life
+- [[offshoots/portfolio-life-as-antifragile-strategy]] — hell-month as bounded unidimensional sprint inside a portfolio life
 - [[concepts/offshoots/portfolio-life-as-antifragile-strategy]]

@@ -1,8 +1,8 @@
 ---
 title: GrapheneOS Hardware Diversification (2026)
 created: 2026-07-29
-updated: 2026-07-29
-type: concept
+updated: 2027-01-02
+type: summary
 tags: [software, hardware, infrastructure, open-source, strategy]
 sources:
   - raw/x-bookmarks/26-07-28/2082044844759757058.md

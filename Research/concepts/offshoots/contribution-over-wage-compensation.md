@@ -1,11 +1,14 @@
 ---
 title: Contribution Over Wage Compensation
 created: 2026-05-18
-updated: 2026-07-27
+updated: 2027-01-02
 type: principle
 tags: [business, compensation, leadership]
 confidence: high
+octree_depth: 1
+octree_parent: foundational/aligned-incentives
 ---
+> **Octree:** Depth 1 Macro Bough under [[foundational/aligned-incentives]] *(Origin: [[foundational/heart]])*
 
 Traditional wages and salaries break the direct connection between value created and reward received. A better system pays for contribution, not time.
 

@@ -2,7 +2,7 @@
 type: concept
 title: Ongoing Spirit-Filling and Gifts for the Common Good
 created: 2026-06-28
-updated: 2026-06-28
+updated: 2027-01-02
 tags: [theology, discipleship, leadership, philosophy]
 confidence: medium
 sources:
@@ -12,10 +12,13 @@ sources:
   - Personal/Church/2026/2026-04-21 MYA.md
   - Personal/Church/2025/6_15_25.md
   - Personal/Church/2025/04_21_25 301.md
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Ongoing Spirit-Filling and Gifts for the Common Good
 
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 The Holy Spirit is not a one-time deposit at conversion only. Ephesians 5:18 frames **be filled** as a present imperative—an ongoing command to keep receiving what you cannot supply yourself. Empowerment is **power for a purpose** (witness, service, battle), and spiritual gifts are distributed for the **common good**, not personal display.
 
 ### Rationale

@@ -1,8 +1,8 @@
 ---
 title: X Original Content Rewards to SuperGrok Prosumer (2026)
 created: 2026-08-14
-updated: 2026-08-14
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [marketing, strategy, systems, leverage, personal-development]
 sources:
   - faleth/content/x-for-you-algorithm-action-weights-2026.md

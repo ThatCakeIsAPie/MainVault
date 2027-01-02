@@ -1,7 +1,7 @@
 ---
 title: Hundreds for Team and Customers
 created: 2026-09-03
-updated: 2026-09-03
+updated: 2027-01-02
 type: query
 status: active
 origin: Lyle Cole
@@ -9,10 +9,13 @@ confidence: medium
 sources: ["[[raw/transcripts/lyle-telegram-hundreds-team-and-customers-2026-09-03]]"]
 related: ["[[concepts/offshoots/pipeline-abundance-through-repetition]]", "[[ltd-amway/playbooks/recruiting-and-pipeline-playbook]]", "[[ltd-amway/playbooks/network-growth-operating-system-2026]]", "[[concepts/offshoots/systems-and-duplication-as-leverage]]", "[[faleth/mindset/volume-based-standards-with-detached-outcomes-2026]]"]
 tags: [network-marketing, operations, mental-model, framework, duplication, teams, marketing]
+octree_depth: 2
+octree_parent: offshoots/persistent-consistent-action
 ---
 
 # Hundreds for Team and Customers
 
+> **Octree:** Depth 2 under [[offshoots/persistent-consistent-action]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 Lyle's operating phrase:
 
 > Want a team? Interview 100 people. Want a customer base? Tell 100 people about your products. If either isn't enough, do 100 more.

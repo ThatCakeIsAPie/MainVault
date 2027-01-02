@@ -2,7 +2,7 @@
 type: concept
 title: Spiritual Gatekeeping in the Home
 created: 2026-06-28
-updated: 2026-06-28
+updated: 2027-01-02
 tags: [theology, family, leadership, discipleship]
 confidence: medium
 sources:
@@ -12,10 +12,13 @@ sources:
   - Personal/Church/2026/2026-05-24.md
   - Personal/Church/2025/5_11_25 Mothers Day.md
   - Personal/Church/2025/04_27_25.md
+octree_depth: 2
+octree_parent: offshoots/family-legacy-as-mission-multiplier
 ---
 
 # Spiritual Gatekeeping in the Home
 
+> **Octree:** Depth 2 under [[offshoots/family-legacy-as-mission-multiplier]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 Fathers and husbands are called to **welcome and honor God's presence** in the home—word, prayer, church priority, and moral gatekeeping—so blessing and legacy compound across generations. Obed-Edom (2 Samuel 6; 1 Chronicles 26) is the recurring case study: short season with the ark produced household blessing; later he became gatekeeper of the sacred.
 
 ### Rationale

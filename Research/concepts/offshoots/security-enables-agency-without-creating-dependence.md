@@ -1,14 +1,17 @@
 ---
 title: Security Enables Agency Without Creating Dependence
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2027-01-02
 type: principle
 tags: [faleth, compensation, transition, agency, dignity, risk]
 confidence: high
+octree_depth: 2
+octree_parent: foundational/equip-people-until-they-no-longer-need-you
 ---
 
 # Security Enables Agency Without Creating Dependence
 
+> **Octree:** Depth 2 under [[foundational/equip-people-until-they-no-longer-need-you]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 > **Provide enough security for people to choose and think beyond survival, but design the security to support capability rather than permanent dependence.**
 
 ## Rationale

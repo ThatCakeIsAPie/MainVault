@@ -1,7 +1,7 @@
 ---
 title: Character Assessment Through Fruit Inspection
 created: 2026-06-04
-updated: 2026-06-28
+updated: 2027-01-02
 type: concept
 tags: [business, philosophy, leadership, relationships, theology]
 sources:
@@ -10,7 +10,10 @@ sources:
   - Personal/Church/2026/2_10_26 MYA.md
   - Personal/Church/2026/2_8_26.md
 confidence: medium
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 
 In evaluating potential partners, mentors, team members—or your own walk—prioritize observable **fruit** (character, relationships, results under pressure) over credentials, gifts, appearances, or self-reported spirituality. "Be a fruit inspector, check the fruit on the tree."
 

@@ -1,8 +1,8 @@
 ---
 title: Refusal-Vector Ablation and Open-Model Control (2026)
 created: 2026-07-26
-updated: 2026-07-26
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, ml, llm, alignment, open-source, infrastructure, ethics]
 sources:
   - raw/x-bookmarks/26-07-24/2080607945071686030.md

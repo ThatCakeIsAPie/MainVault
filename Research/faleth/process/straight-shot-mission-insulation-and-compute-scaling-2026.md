@@ -9,10 +9,14 @@ tags:
   - strategy
   - artificial-intelligence
   - capital-allocation
+octree_depth: 2
+octree_parent: offshoots/principles-permanent-parameters-adaptive
+updated: 2027-01-02
 ---
 
 # Straight-shot mission insulation and compute scaling
 
+> **Octree:** Depth 2 under [[offshoots/principles-permanent-parameters-adaptive]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## The SSI pattern
 
 Safe Superintelligence Inc. is an unusual frontier-AI company because it has deliberately removed the normal startup scoreboard:

@@ -1,16 +1,19 @@
 ---
 title: Scarcity — Unlimited Wants, Limited Means
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2027-01-02
 type: principle
 tags: [business, philosophy, mental-model, framework]
 sources:
   - raw/transcripts/youtube-comment-marcusmoonst-2026-12-01.md
 confidence: high
+octree_depth: 1
+octree_parent: foundational/aligned-incentives
 ---
 
 # Scarcity — Unlimited Wants, Limited Means
 
+> **Octree:** Depth 1 Macro Bough under [[foundational/aligned-incentives]] *(Origin: [[foundational/heart]])*
 > The first principle of economics: "Human wants are unlimited". The second principle of economics: "The available means we have to satisfy those wants are limited". Thus economics is the study of how humans try to meet unlimited wants with limited means.
 
 A YouTube comment by @MarcusMoonst... (handle truncated; source video unidentified), posted about 2026-11-25. Lyle saved it on 2026-12-01. ^[raw/transcripts/youtube-comment-marcusmoonst-2026-12-01.md]

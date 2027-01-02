@@ -5,7 +5,10 @@ updated: 2027-01-02
 type: principle
 tags: [business, equity, compensation]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/contribution-over-wage-compensation
 ---
+> **Octree:** Depth 2 under [[offshoots/contribution-over-wage-compensation]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 
 Equity should be earned through contribution and reinvestment, not purchased with outside capital.
 

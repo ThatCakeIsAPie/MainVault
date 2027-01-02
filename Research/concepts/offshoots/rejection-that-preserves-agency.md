@@ -1,15 +1,18 @@
 ---
 title: Rejection That Preserves Agency
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2027-01-02
 type: principle
 tags: [leadership, culture, standards, personal-development]
 sources: [raw/transcripts/2026-08-24-crubtv-valve-rejection-letter.md, raw/transcripts/2026-08-24-lyle-why-not-rejection-feels-personal.md]
 confidence: medium
+octree_depth: 2
+octree_parent: foundational/equip-people-until-they-no-longer-need-you
 ---
 
 # Rejection That Preserves Agency
 
+> **Octree:** Depth 2 under [[foundational/equip-people-until-they-no-longer-need-you]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 A high-quality rejection does not blur the standard or manufacture false hope. It tells the person:
 
 1. **The decision:** no, clearly and promptly.

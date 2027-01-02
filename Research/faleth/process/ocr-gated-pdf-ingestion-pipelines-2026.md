@@ -1,8 +1,8 @@
 ---
 title: OCR-Gated PDF Ingestion Pipelines
 created: 2026-08-04
-updated: 2026-08-04
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, open-source, data, systems]
 sources:
   - raw/x-bookmarks/26-08-02/2083759818133688517.md

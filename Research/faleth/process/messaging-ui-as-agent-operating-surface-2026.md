@@ -1,8 +1,8 @@
 ---
 title: Messaging UI as the Agent Operating Surface
 created: 2026-08-12
-updated: 2026-12-02
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, infrastructure, systems, leverage]
 sources:
   - raw/transcripts/lyle-x-share-2087247083971760207.md

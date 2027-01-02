@@ -1,8 +1,8 @@
 ---
 title: Local MiniMax H3 Video Generation Tradeoffs
 created: 2026-08-09
-updated: 2026-08-15
-type: concept
+updated: 2027-01-02
+type: summary
 tags: [ai, ml, hardware, inference]
 sources: [raw/x-bookmarks/26-08-09/2086253065657790895.md, raw/x-bookmarks/26-08-08/2086171185134686509.md, raw/x-bookmarks/26-08-08/2086106500766843287.md, raw/x-bookmarks/26-08-09/2086521366300512391.md, raw/transcripts/lyle-x-share-2086532726967112049.md, raw/transcripts/lyle-x-share-2086531287754448949.md, raw/x-bookmarks/26-08-13/2087983106972057602.md, raw/x-bookmarks/26-08-14/2088152335008571532.md]
 confidence: medium

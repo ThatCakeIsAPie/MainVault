@@ -1,7 +1,7 @@
 ---
 title: Texas Mini-Triangle Asset Accumulation Thesis
 created: 2026-08-06
-updated: 2026-08-07
+updated: 2027-01-02
 type: concept
 tags: [strategy, finance, infrastructure, operations]
 sources:

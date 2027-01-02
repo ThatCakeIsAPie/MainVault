@@ -1,8 +1,8 @@
 ---
 title: UX Psychology — Decision Load, Defaults, Progress (2026)
 created: 2026-07-09
-updated: 2026-07-09
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [marketing, systems, operations, personal-development, framework]
 sources:
   - research/raw/transcripts/lyle-yt-ux-psychology-apps-2TlIg3VokY8

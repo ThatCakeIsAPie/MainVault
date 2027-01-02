@@ -1,12 +1,15 @@
 ---
 title: Trust as Coordination Infrastructure
 created: 2026-06-06
-updated: 2026-07-27
-type: concept
+updated: 2027-01-02
+type: principle
 tags: [business, strategy, operations]
 sources: [raw/transcripts/Trust_Effective_Effort_and_The_Factory.md, Business/LTD Amway/Info Sessions/2026/2026-06-04 Tyler Sheridan.md]
 confidence: medium
+octree_depth: 1
+octree_parent: foundational/aligned-incentives
 ---
+> **Octree:** Depth 1 Macro Bough under [[foundational/aligned-incentives]] *(Origin: [[foundational/heart]])*
 
 Trust is the invisible infrastructure that allows people to coordinate effort toward shared objectives without every interaction becoming expensive, defensive, or adversarial.
 
@@ -35,6 +38,8 @@ The Tyler Sheridan session frames the business as people helping other people wi
 ### Strategic Implication
 
 Many apparent constraints are downstream of trust. A business may think it lacks money, leads, labor, or approvals when the deeper bottleneck is that people do not yet trust the operator, the offer, the system, or the incentive structure enough to coordinate around it. ^[raw/transcripts/Trust_Effective_Effort_and_The_Factory.md]
+
+**Diagnostic question:** When a business system is stuck, ask: *"What trust is missing?"* — whether in the person, the process, the payoff, or the mission.
 
 ### Related Principles
 

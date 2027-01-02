@@ -1,17 +1,20 @@
 ---
 title: Post-Hardship Quantum Leaps (2026)
 created: 2026-07-10
-updated: 2026-07-14
+updated: 2027-01-02
 type: principle
 tags: [mental-model, personal-development, philosophy, purpose, vision, persistence]
 sources:
   - research/raw/x-bookmarks/26-07-10/2071263156148519319.md
   - raw/x-bookmarks/26-07-14/2076508413962416274.md
 confidence: medium
+octree_depth: 3
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Post-Hardship Quantum Leaps (2026)
 
+> **Octree:** Depth 3 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## Claim
 
 After prolonged hardship and uncertainty, multi-domain “quantum leaps” often follow — **if** you do not abandon yourself mid-tunnel.

@@ -1,8 +1,8 @@
 ---
 title: Frontier Model Cost-Speed Tradeoff (SWE-1.7 signal, 2026)
 created: 2026-07-09
-updated: 2026-08-12
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, llm, inference, strategy, systems, leverage]
 sources:
   - research/raw/transcripts/lyle-x-share-2074882968770728416

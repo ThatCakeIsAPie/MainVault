@@ -17,10 +17,14 @@ tags:
   - three-ps
   - transition
   - x-ingest
+octree_depth: 2
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
+updated: 2027-01-02
 ---
 
 # Mindset as Infrastructure — Mental Diet
 
+> **Octree:** Depth 2 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 Chronic negative self-talk is not a personality quirk; it is **degraded operating infrastructure**. What you rehearse in your head becomes the default runtime for decisions, risk tolerance, and persistence under setback.
 
 ## Rationale

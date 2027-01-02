@@ -1,17 +1,20 @@
 ---
 title: Owner Manages the Agent Manager, Not the Work
 created: 2026-08-14
-updated: 2026-08-15
+updated: 2027-01-02
 type: principle
 tags: [ai, software, systems, leverage, marketing, operations, leadership]
 sources:
   - raw/transcripts/lyle-x-share-2088305236003926468.md
   - raw/x-bookmarks/26-08-14/2088305236003926468.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/systems-and-duplication-as-leverage
 ---
 
 # Owner Manages the Agent Manager, Not the Work (2026)
 
+> **Octree:** Depth 2 under [[offshoots/systems-and-duplication-as-leverage]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 ## Thesis
 
 > **The owner should manage a named manager-agent. The manager-agent should own the calendar, the review, and the next hire. The owner should not remain the weekly review bottleneck.**

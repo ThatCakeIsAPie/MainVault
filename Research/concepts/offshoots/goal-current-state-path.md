@@ -1,8 +1,8 @@
 ---
 title: Goal, Current State, Path
 created: 2026-08-24
-updated: 2026-08-24
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [framework, strategy, leadership, standards, personal-development]
 sources: [raw/transcripts/2026-08-24-lyle-goal-current-state-path-principle.md, raw/transcripts/2026-08-24-crubtv-valve-rejection-letter.md]
 confidence: high

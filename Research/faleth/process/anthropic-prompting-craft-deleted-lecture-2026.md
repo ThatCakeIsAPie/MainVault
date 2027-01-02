@@ -1,8 +1,8 @@
 ---
 title: Anthropic Prompting Craft (Deleted Lecture Signal, 2026)
 created: 2026-07-11
-updated: 2026-07-11
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, llm, skills, mental-model, systems]
 sources:
   - research/raw/x-bookmarks/26-07-11/2069884250132721840.md

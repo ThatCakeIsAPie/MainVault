@@ -2,16 +2,19 @@
 type: principle
 title: Peaceful Fork and Voluntary Alignment (2026)
 created: 2026-06-26
-updated: 2026-07-27
+updated: 2027-01-02
 status: active
 ingested_at: '2026-06-26T01:33:56.295Z'
 source_kind: put_page
 ingested_via: put_page
 tags: [compensation, faleth, governance, network-marketing, voluntary-alignment]
+octree_depth: 2
+octree_parent: foundational/equip-people-until-they-no-longer-need-you
 ---
 
 # Peaceful Fork and Voluntary Alignment (2026)
 
+> **Octree:** Depth 2 under [[foundational/equip-people-until-they-no-longer-need-you]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 **Core Principle**: Faleth’s mission is to empower the individual. A peaceful fork means voluntary alignment without perpetual upline rent, coercive structures, punitive valuation, or confiscation of earned stakes.
 
 ## Key Ideas

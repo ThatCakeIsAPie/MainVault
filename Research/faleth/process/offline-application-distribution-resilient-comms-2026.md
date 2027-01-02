@@ -1,8 +1,8 @@
 ---
 title: Offline Application Distribution for Resilient Communications (2026)
 created: 2026-07-29
-updated: 2026-07-29
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [software, infrastructure, open-source, systems, leverage]
 sources:
   - raw/x-bookmarks/26-07-28/2082106744788955310.md

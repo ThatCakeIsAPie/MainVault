@@ -1,11 +1,12 @@
 ---
-type: analysis
+type: summary
 status: active
 date: 2026-07-22
 origin: Delta synthesis for Lyle Cole
 sources: ["[[research/raw/sources/block-buzz-2026-07-22]]", "[[research/raw/articles/jack-why-were-buzzing-2026-07-22]]"]
 related: ["[[research/faleth/process/agent-swarm-coordination-context-economics-2026]]", "[[research/faleth/process/customer-success-as-post-sale-proof-and-network-curation-2026]]", "[[concepts/offshoots/trust-as-coordination-infrastructure]]", "[[concepts/offshoots/factory-over-product-thinking]]"]
 tags: [faleth, buzz, agents, collaboration, sovereignty, audit, orchestration, nostr]
+updated: 2027-01-02
 ---
 
 # Buzz: Sovereign Agent Workspace Analysis

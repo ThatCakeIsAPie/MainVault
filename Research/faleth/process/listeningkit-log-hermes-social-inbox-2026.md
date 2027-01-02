@@ -1,8 +1,8 @@
 ---
 title: ListeningKit log as a Hermes social inbox (2026)
 created: 2026-11-12
-updated: 2026-11-12
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, software, infrastructure, open-source, systems, leverage]
 sources:
   - raw/transcripts/lyle-x-share-2120940613726265419.md

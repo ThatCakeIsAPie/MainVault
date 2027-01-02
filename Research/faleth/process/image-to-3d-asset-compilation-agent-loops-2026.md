@@ -1,8 +1,8 @@
 ---
 title: Image-to-3D Asset Compilation Inside Agent Coding Loops (2026)
 created: 2026-07-24
-updated: 2026-07-24
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, systems, skills, leverage]
 sources: [raw/x-bookmarks/26-07-23/2080158264323448978.md]
 confidence: low

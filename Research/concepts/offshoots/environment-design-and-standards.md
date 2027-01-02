@@ -1,11 +1,14 @@
 ---
 title: Environment Design and Standards of Excellence
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2027-01-02
 type: principle
 tags: [business, environment, standards, culture]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/trust-as-coordination-infrastructure
 ---
+> **Octree:** Depth 2 under [[offshoots/trust-as-coordination-infrastructure]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 
 Your environment (the people and culture you surround yourself with) will either lift you or pull you down, so deliberately design it and hold high standards of excellence.
 

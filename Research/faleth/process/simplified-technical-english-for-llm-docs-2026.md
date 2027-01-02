@@ -1,8 +1,8 @@
 ---
 title: Simplified Technical English as an LLM Documentation Constraint (2026)
 created: 2026-07-19
-updated: 2026-07-19
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, llm, skills, systems, standards]
 sources:
   - research/raw/x-bookmarks/26-07-18/2078492579511906771.md

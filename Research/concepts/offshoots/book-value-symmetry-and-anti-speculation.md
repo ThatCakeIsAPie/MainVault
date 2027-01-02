@@ -5,10 +5,13 @@ updated: 2027-01-02
 type: principle
 tags: [faleth, equity, finance, valuation, peaceful-fork]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/asset-creation-over-linear-income
 ---
 
 # Book-Value Symmetry and Anti-Speculation
 
+> **Octree:** Depth 2 under [[offshoots/asset-creation-over-linear-income]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 > **Use one observable valuation method in every direction so entry, exit, ownership, and separation cannot be selectively repriced.**
 
 ## Rationale

@@ -1,7 +1,7 @@
 ---
 title: Nature as Telos, Not Occurrence Catalog
 created: 2026-08-14
-updated: 2026-08-14
+updated: 2027-01-02
 type: concept
 tags: [philosophy, theology, ethics, worldview]
 sources:

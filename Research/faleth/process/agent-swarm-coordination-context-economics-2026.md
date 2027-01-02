@@ -1,8 +1,8 @@
 ---
 title: Agent Swarm Coordination and Context Economics (Cursor SQLite signal, 2026)
 created: 2026-07-20
-updated: 2026-07-20
-type: principle
+updated: 2027-01-02
+type: concept
 status: active
 confidence: medium
 contested: true

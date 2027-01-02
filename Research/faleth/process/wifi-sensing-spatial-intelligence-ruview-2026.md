@@ -1,8 +1,8 @@
 ---
 title: WiFi Sensing as Camera-Free Spatial Intelligence (RuView signal, 2026)
 created: 2026-07-21
-updated: 2026-07-21
-type: concept
+updated: 2027-01-02
+type: summary
 tags: [hardware, ai, infrastructure, open-source, ethics, data]
 sources:
   - raw/x-bookmarks/26-07-20/2079236265254285617.md

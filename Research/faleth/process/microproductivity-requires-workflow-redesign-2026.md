@@ -11,10 +11,14 @@ related:
   - "[[concepts/offshoots/factory-over-product-thinking]]"
   - "[[research/faleth/process/agent-swarm-coordination-context-economics-2026]]"
 tags: [ai, productivity, workflow-redesign, organizational-design, bottlenecks, factory-thinking]
+octree_depth: 2
+octree_parent: offshoots/systems-and-duplication-as-leverage
+updated: 2027-01-02
 ---
 
 # Microproductivity Requires Workflow Redesign
 
+> **Octree:** Depth 2 under [[offshoots/systems-and-duplication-as-leverage]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 ## Principle
 
 > **A capability improvement at one task does not become an outcome improvement until the surrounding system is redesigned to convert it.**

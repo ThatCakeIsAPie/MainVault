@@ -1,8 +1,8 @@
 ---
 title: MAGI-2 Open MoE Video Generation (2026)
 created: 2026-08-15
-updated: 2026-08-15
-type: concept
+updated: 2027-01-02
+type: summary
 tags: [ai, ml, open-source, architecture, inference, hardware]
 sources:
   - raw/x-bookmarks/26-08-14/2088152335008571532.md

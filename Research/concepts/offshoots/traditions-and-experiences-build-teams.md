@@ -1,11 +1,14 @@
 ---
 title: Traditions and Experiences Build Real Teams
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2027-01-02
 type: principle
 tags: [business, teams, culture, traditions]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/trust-as-coordination-infrastructure
 ---
+> **Octree:** Depth 2 under [[offshoots/trust-as-coordination-infrastructure]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 
 Traditions and shared experiences are what turn a group of people into a real team with heart, belonging, and long-term loyalty — not just an organization or structure.
 

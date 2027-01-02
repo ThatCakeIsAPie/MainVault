@@ -1,8 +1,8 @@
 ---
 title: Demonstration-to-Skill Capture for Agent Workflows (2026)
 created: 2026-07-22
-updated: 2026-07-22
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, operations, systems, skills, leverage]
 sources: [raw/x-bookmarks/26-07-21/2079595988998554047.md]
 confidence: medium

@@ -1,17 +1,20 @@
 ---
 title: Heart, Intuition, Guts Over Analysis (Bezos, 2026)
 created: 2026-07-11
-updated: 2026-08-11
+updated: 2027-01-02
 type: principle
 tags: [mental-model, business, strategy, founder, philosophy]
 sources:
   - research/raw/x-bookmarks/26-07-11/2070979230838686084.md
   - raw/x-bookmarks/26-08-09/2086434570031993112.md
 confidence: medium
+octree_depth: 3
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Heart, Intuition, Guts Over Analysis
 
+> **Octree:** Depth 3 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## Claim
 
 Jeff Bezos: **best decisions in life and business came from heart, intuition, and guts—not analysis.** Spreadsheets and models inform; they do not replace judgment under uncertainty.

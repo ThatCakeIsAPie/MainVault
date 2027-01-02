@@ -1,7 +1,7 @@
 ---
 title: Honor, Edification, and Communication Rhythm
 created: 2026-06-04
-updated: 2026-06-28
+updated: 2027-01-02
 type: concept
 tags: [business, operations, philosophy, framework]
 sources:
@@ -11,10 +11,13 @@ sources:
   - Business/LTD Amway/Conferences & Events/2025/Harris Fall Leadership 2025.md
   - Business/LTD Amway/Others/2025/11_7_25 FNL Joshe Jackson.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/trust-as-coordination-infrastructure
 ---
 
 # Honor, Edification, and Communication Rhythm
 
+> **Octree:** Depth 2 under [[offshoots/trust-as-coordination-infrastructure]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 Healthy duplication depends on intentionally honoring the chain of mentorship, edifying the right people in context, and maintaining frequent, clear communication rhythms.
 
 ### Rationale

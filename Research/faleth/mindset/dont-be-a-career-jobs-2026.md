@@ -1,16 +1,19 @@
 ---
 title: Don't Be a Career (Jobs, 2026)
 created: 2026-07-11
-updated: 2026-08-03
+updated: 2027-01-02
 type: principle
 tags: [personal-development, purpose, vision, identity, business, strategy]
 sources:
   - research/raw/x-bookmarks/26-07-11/2070323963817865371.md
 confidence: medium
+octree_depth: 3
+octree_parent: queries/heart-upstream-of-identity-theological-horticulture
 ---
 
 # Don't Be a Career (Steve Jobs)
 
+> **Octree:** Depth 3 under [[queries/heart-upstream-of-identity-theological-horticulture]] → [[foundational/root-before-fruit]] → [[foundational/heart]]
 ## Claim
 
 **Don’t be a career.** Identity and life trajectory should not collapse into a job title, ladder, or institutional path. Build work that serves a larger mission; refuse to *become* the role.
@@ -37,7 +40,7 @@ confidence: medium
 ## Related
 
 - [[faleth/mindset/transition-agency-2026]]
-- [[faleth/mindset/wholeness-over-unidimensional-perfection-2026]]
+- [[offshoots/portfolio-life-as-antifragile-strategy]]
 - [[concepts/offshoots/portfolio-life-as-antifragile-strategy]]
 - [[faleth/mindset/anti-charismatic-exceptional-work-2026]]
 - [[concepts/offshoots/identity-and-belief-drive-behavior]]

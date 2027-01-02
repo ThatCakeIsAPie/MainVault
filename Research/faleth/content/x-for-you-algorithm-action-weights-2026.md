@@ -1,5 +1,5 @@
 ---
-type: principle
+type: summary
 title: 'X For You ranks predicted actions, not post quality'
 status: active
 related:
@@ -12,7 +12,7 @@ sources:
   - 'https://x.com/doganuraldesign/status/2087969186219778252'
   - raw/x-bookmarks/26-08-13/2087969186219778252.md
 effective_date: '2026-08-13'
-updated: 2026-08-14
+updated: 2027-01-02
 tags:
   - content
   - faleth

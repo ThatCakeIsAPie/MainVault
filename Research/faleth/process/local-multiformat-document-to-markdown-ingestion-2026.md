@@ -1,8 +1,8 @@
 ---
 title: Local Multiformat Document-to-Markdown Ingestion (2026)
 created: 2026-08-06
-updated: 2026-08-06
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, open-source, data, systems]
 sources:
   - raw/x-bookmarks/26-08-04/2084669934194266370.md

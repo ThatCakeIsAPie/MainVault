@@ -1,7 +1,7 @@
 ---
 title: Intelligence as Compression and Correlation
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2027-01-02
 type: concept
 tags: [ai, philosophy, mental-model, epistemology]
 sources:

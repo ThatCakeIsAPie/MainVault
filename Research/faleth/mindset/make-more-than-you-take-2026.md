@@ -19,10 +19,14 @@ tags:
   - transition
   - value-creation
   - x-ingest
+octree_depth: 3
+octree_parent: offshoots/generosity-as-stewardship-time-talent-treasure
+updated: 2027-01-02
 ---
 
 # Make More Than You Take
 
+> **Octree:** Depth 3 under [[offshoots/generosity-as-stewardship-time-talent-treasure]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 The core orientation of a value creator is to produce more value than they consume — to be a net contributor to society, teams, and systems rather than a net extractor.
 
 ## Core Framing

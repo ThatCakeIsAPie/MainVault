@@ -1,8 +1,8 @@
 ---
 title: Dream 100 Bulk Congregation (2026)
 created: 2026-08-14
-updated: 2026-08-14
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [marketing, strategy, networking, leverage, systems]
 sources:
   - faleth/content/x-ocr-to-supergrok-prosumer-2026.md

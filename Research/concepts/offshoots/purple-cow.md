@@ -1,8 +1,8 @@
 ---
 title: Purple Cow
 created: 2026-11-22
-updated: 2026-11-22
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [business, marketing, strategy, mental-model]
 sources:
   - raw/transcripts/lyle-x-share-2124459878408433851.md

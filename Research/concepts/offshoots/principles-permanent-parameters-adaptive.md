@@ -1,14 +1,17 @@
 ---
 title: Principles Permanent, Parameters Adaptive
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2027-01-02
 type: principle
 tags: [faleth, governance, adaptation, standards, systems]
 confidence: high
+octree_depth: 1
+octree_parent: foundational/root-before-fruit
 ---
 
 # Principles Permanent, Parameters Adaptive
 
+> **Octree:** Depth 1 Macro Bough under [[foundational/root-before-fruit]] *(Origin: [[foundational/heart]])*
 > **Protect the commitments that make the system itself; continuously recalibrate the numbers and methods that make it work here and now.**
 
 ## Rationale

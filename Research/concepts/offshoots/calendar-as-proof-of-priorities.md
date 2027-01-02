@@ -1,7 +1,7 @@
 ---
 title: Calendar as Proof of Priorities
 created: 2026-06-04
-updated: 2026-06-04
+updated: 2027-01-02
 type: concept
 tags: [business, operations, mental-model, framework]
 sources:
@@ -10,10 +10,13 @@ sources:
   - Business/LTD Amway/Conferences & Events/2025/Free Enterprise Day 2025.md
   - Business/LTD Amway/Others/2026/FNL Men_s Leadership 3_7_26.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/persistent-consistent-action
 ---
 
 # Calendar as Proof of Priorities
 
+> **Octree:** Depth 2 under [[offshoots/persistent-consistent-action]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 A person's calendar reveals their real priorities more reliably than their stated intentions.
 
 ### Rationale

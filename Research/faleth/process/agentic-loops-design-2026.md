@@ -1,9 +1,9 @@
 ---
 title: Agentic Loops — Design Over Prompting (2026)
 created: 2026-07-07
-updated: 2026-08-11
+updated: 2027-01-02
 tags: [ai, software, systems, operations, framework]
-type: principle
+type: concept
 sources:
   - raw/transcripts/lyle-x-share-2074424941286719706.md
   - raw/x-bookmarks/26-08-02/2084065915004747888.md

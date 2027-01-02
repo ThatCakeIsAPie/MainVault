@@ -1,11 +1,14 @@
 ---
 title: Master Once, Then Duplicate — Train Yourself Out of a Job
 created: 2026-05-21
-updated: 2026-05-21
+updated: 2027-01-02
 type: principle
 tags: [business, duplication, leadership, leverage]
 confidence: high
+octree_depth: 2
+octree_parent: offshoots/systems-and-duplication-as-leverage
 ---
+> **Octree:** Depth 2 under [[offshoots/systems-and-duplication-as-leverage]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 
 True scale comes from mastering a skillset once and then teaching others to do it, rather than remaining the best individual performer forever.
 

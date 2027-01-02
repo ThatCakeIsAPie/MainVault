@@ -1,8 +1,8 @@
 ---
 title: Text-to-CAD as an Engineering Compiler (2026)
 created: 2026-07-29
-updated: 2026-08-02
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, software, open-source, systems, leverage]
 sources:
   - raw/x-bookmarks/26-07-27/2081826428295729284.md

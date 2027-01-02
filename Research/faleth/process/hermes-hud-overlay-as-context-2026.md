@@ -1,8 +1,8 @@
 ---
 title: Hermes HUD Overlay as Context
 created: 2026-08-24
-updated: 2026-08-27
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, software, systems, leverage, operations]
 sources:
   - raw/transcripts/lyle-x-share-2091893618801885456.md

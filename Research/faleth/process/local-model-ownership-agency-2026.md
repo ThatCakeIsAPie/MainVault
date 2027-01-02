@@ -1,7 +1,7 @@
 ---
 title: Local Model Ownership Agency (2026)
 created: 2026-07-10
-updated: 2026-08-15
+updated: 2027-01-02
 type: principle
 tags: [ai, ml, open-source, leverage, software, infrastructure]
 sources:
@@ -11,10 +11,13 @@ sources:
   - raw/x-bookmarks/26-08-04/2084645635815284821.md
   - raw/x-bookmarks/26-08-13/2087983106972057602.md
 confidence: medium
+octree_depth: 2
+octree_parent: foundational/equip-people-until-they-no-longer-need-you
 ---
 
 # Local Model Ownership Agency (2026)
 
+> **Octree:** Depth 2 under [[foundational/equip-people-until-they-no-longer-need-you]] → [[foundational/agency-and-stewardship]] → [[foundational/heart]]
 ## Claim
 
 Running and breaking **local** models produces a form of agency (open weights, tune, destroy, rebuild) that pure API rental never fully replicates.

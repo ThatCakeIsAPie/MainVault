@@ -6,10 +6,14 @@ origin: Lyle Cole insight, researched and distilled by Delta
 sources: ["[[research/raw/transcripts/lyle-telegram-2026-07-23-spacexai-cursor-data-flywheel]]", "[[research/raw/sources/spacexai-cursor-grok-4-5-evidence-2026-07-23]]"]
 related: ["[[research/faleth/process/distribution-before-production-2026]]", "[[research/faleth/process/product-focus-parallelism-and-compounding-simplicity-2026]]", "[[research/faleth/process/buzz-sovereign-agent-workspace-analysis-2026]]", "[[research/faleth/process/member-gated-compute-mesh-for-sovereign-agents-2026]]", "[[research/faleth/process/three-treasures-resource-conversion-and-stewardship-2026]]"]
 tags: [faleth, ai, distribution, cursor, spacexai, grok, tesla, autopilot, data-flywheel, reinforcement-learning, vertical-integration]
+octree_depth: 2
+octree_parent: foundational/scarcity-unlimited-wants-limited-means
+updated: 2027-01-02
 ---
 
 # Product Distribution as a Training-Data Flywheel
 
+> **Octree:** Depth 2 under [[foundational/scarcity-unlimited-wants-limited-means]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 ## Core principle
 
 > **The strongest AI application is not merely where a model is sold. It is where the next model is trained.**

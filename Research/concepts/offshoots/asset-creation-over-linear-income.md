@@ -1,11 +1,14 @@
 ---
 title: Asset Creation Over Linear Income
 created: 2026-05-18
-updated: 2026-06-06
+updated: 2027-01-02
 type: principle
 tags: [business, leadership, network-marketing]
 confidence: high
+octree_depth: 1
+octree_parent: foundational/aligned-incentives
 ---
+> **Octree:** Depth 1 Macro Bough under [[foundational/aligned-incentives]] *(Origin: [[foundational/heart]])*
 
 The model prioritizes building something that generates returns without requiring continuous personal time input.
 

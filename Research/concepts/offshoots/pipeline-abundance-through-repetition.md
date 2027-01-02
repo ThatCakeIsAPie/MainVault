@@ -1,7 +1,7 @@
 ---
 title: Pipeline Abundance Through Repetition
 created: 2026-06-04
-updated: 2026-09-03
+updated: 2027-01-02
 type: concept
 tags: [business, operations, mental-model, framework]
 sources:
@@ -13,10 +13,13 @@ sources:
   - raw/x-bookmarks/26-07-15/2077258699412812056.md
   - raw/transcripts/lyle-telegram-hundreds-team-and-customers-2026-09-03.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/persistent-consistent-action
 ---
 
 # Pipeline Abundance Through Repetition
 
+> **Octree:** Depth 2 under [[offshoots/persistent-consistent-action]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 Confidence in people work comes less from perfect wording and more from having enough people in process that no single prospect carries emotional weight.
 
 ### Rationale

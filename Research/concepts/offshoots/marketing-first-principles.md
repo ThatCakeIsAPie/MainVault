@@ -1,7 +1,7 @@
 ---
 title: Marketing from First Principles
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2027-01-02
 type: concept
 tags: [business, marketing, strategy, framework]
 sources: [raw/conversations/deepseek-marketing-first-principles-2026-10-29.md]

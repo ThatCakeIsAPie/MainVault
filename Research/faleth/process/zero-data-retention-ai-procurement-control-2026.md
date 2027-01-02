@@ -1,8 +1,8 @@
 ---
 title: Zero Data Retention as an AI Procurement Control (2026)
 created: 2026-07-14
-updated: 2026-07-14
-type: principle
+updated: 2027-01-02
+type: concept
 tags: [ai, data, infrastructure, governance, strategy]
 sources:
   - raw/x-bookmarks/26-07-14/2076692402442846289.md

@@ -1,8 +1,8 @@
 ---
 title: Hermes Bot Mode Persistent Profiles
 created: 2026-08-14
-updated: 2026-08-14
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, software, infrastructure, systems, leverage]
 sources:
   - raw/x-bookmarks/26-08-13/2088003994904113614.md

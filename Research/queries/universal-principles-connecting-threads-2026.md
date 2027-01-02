@@ -107,7 +107,7 @@ Connects to: [[offshoots/family-legacy-as-mission-multiplier]], [[offshoots/fami
 - **LTD / Amway:** Unscheduled rest gets stolen outside the calendar; *"Competence can become a cage"* — stack S-curves roughly every 5 years **at the peak**, keeping principles fixed while replacing methods. ^[Business/LTD Amway/Info Sessions/2026/2026-09-10 Shaylon Robbins.md] Chapters close permanently rather than oscillating back and forth. ^[Business/LTD Amway/Info Sessions/2026/2026-09-29 Joshe Jackson.md]
 - **Faleth Capital:** Same structural split as [[offshoots/principles-permanent-parameters-adaptive]] and bounded-sprint discipline in [[faleth/mindset/transition-agency-2026]].
 
-Connects to: [[concepts/offshoots/s-curve-reinvention-and-rhythm-over-balance]], [[faleth/mindset/wholeness-over-unidimensional-perfection-2026]].
+Connects to: [[concepts/offshoots/s-curve-reinvention-and-rhythm-over-balance]], [[offshoots/portfolio-life-as-antifragile-strategy]].
 
 ## 8. Prove the wedge, act before you feel, and encode truth into the move
 

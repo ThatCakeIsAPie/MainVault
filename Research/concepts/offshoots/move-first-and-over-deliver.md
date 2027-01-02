@@ -1,7 +1,7 @@
 ---
 title: Move First and Over-Deliver — Others Mirror the Frame You Set
 created: 2026-10-28
-updated: 2026-10-28
+updated: 2027-01-02
 type: principle
 tags: [relationships, networking, skills, personal-development, mental-model]
 sources:
@@ -9,10 +9,13 @@ sources:
   - raw/conversations/lyle-note-2026-10-28-two-tokens.md
   - raw/transcripts/youtube-YuQ8ve1Amto-2026-10-28.md
 confidence: low
+octree_depth: 3
+octree_parent: offshoots/trust-as-coordination-infrastructure
 ---
 
 # Move First and Over-Deliver — Others Mirror the Frame You Set
 
+> **Octree:** Depth 3 under [[offshoots/trust-as-coordination-infrastructure]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 > **Status: hypothesis for Lyle to confirm.** This page names a thread Wiki Drop sees across Lyle's October 2026 shares. It is a synthesis, not a claim any single source makes.
 
 ## The pattern

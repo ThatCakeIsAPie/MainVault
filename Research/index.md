@@ -2,12 +2,12 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2027-01-02 | Total pages: 161+
+> Last updated: 2027-01-02 | Total pages: 165+
 
 ## Meta / schema
 
 - [[SCHEMA]] — Wiki conventions, frontmatter, tags, raw provenance
-|- [[SOURCE-MANIFEST]] — Where knowledge lives (Obsidian, GBrain, Hermes, AgentMemory, Honcho, External AI Memory)
+- [[SOURCE-MANIFEST]] — Where knowledge lives (Obsidian, GBrain, Hermes, AgentMemory, Honcho, External AI Memory)
 - [[raw/memory-layers-2026-08-17/README]] — Calcified Honcho conclusions/card plus GBrain timeline; wiki pages were already the vault.
 - [[External AI Memory/memory-system-bakeoff-baseline-2026-06-11]] — Lyle's layered-memory baseline, updated with the August 2026 seven-provider MemConflict benchmark and conflict-arbitration decision.
 - [[OKF-COMPATIBILITY]] — Open Knowledge Format v0.1 alignment and gaps
@@ -28,12 +28,20 @@
 
 ## Concepts
 
-**Foundational Principles**
+**Octree Origin & Trunk (Depth -1 → Depth 0)**
+- [[foundational/heart]] — **Depth -1 (Origin):** The deepest root of the entire vault — heart drives identity, drives agency, aligned hearts multiply, and a heart in faithful submission has no fear in repetition.
+- [[foundational/root-before-fruit]] — **Depth 0 (Trunk Law 1):** Heart shapes identity, identity shapes behavior; lock permanent principles while adapting methods and seasonal rhythms.
+- [[foundational/agency-and-stewardship]] — **Depth 0 (Trunk Law 2):** God owns all; people are free stewards, not dependents — equip until unneeded, govern close to consequence, select before persuading.
+- [[foundational/aligned-incentives]] — **Depth 0 (Trunk Law 3):** Under scarcity, groups drift toward economic incentives; align ownership, realized truth, and mutual benefit so trust compounds.
+- [[foundational/faithful-repetition]] — **Depth 0 (Trunk Law 4):** Mood-independent daily floors repeated inside replicable systems — and passed to the next generation — beat willpower and heroics.
+
+**Foundational & Depth 1 Macro Boughs**
 - [[foundational/equip-people-until-they-no-longer-need-you]] — Faleth's marketplace commandment: service should improve the recipient and produce fulfilled builders rather than hollow dependents.
+- [[foundational/selection-and-polarization-before-persuasion]] — Depth 1 Macro Bough: polarize clearly on standards and select for demonstrated hunger/alignment instead of trying to convince the unwilling.
+- [[foundational/scarcity-unlimited-wants-limited-means]] — Economics as meeting unlimited wants with limited means. Lyle loves the framing because it applies so well to business.
 - [[foundational/faleth-capital-economic-philosophy]] — The philosophical foundation underlying [[faleth-capital]]'s structure.
 - [[foundational/five-step-sequencing-model]] — Lyle's framework for sequencing major life/business commitments rather than pursuing them simultaneously.
 - [[foundational/network-marketing-as-leadership-development-system]] — Network marketing, when approached seriously, functions primarily as a leadership development system rather than just a product distribution model.
-- [[foundational/scarcity-unlimited-wants-limited-means]] — Economics as meeting unlimited wants with limited means. Lyle loves the framing because it applies so well to business.
 
 **Offshoots (recurring situational patterns)**
 - [[offshoots/book-value-symmetry-and-anti-speculation]] — One observable valuation rule in every direction prevents punitive exits and speculative ownership games.
@@ -176,9 +184,8 @@
 - [[heart-upstream-of-identity-theological-horticulture]] — Theological horticulture metaphor: heart/root upstream of identity and behavior/fruit.
 - [[how-ltd-amway-functions-as-leadership-incubator]] — Explains how LTD Amway develops leadership through mentorship, duplication, environment, and sweat equity.
 - [[hundreds-for-team-and-customers]] — Want a team? Interview 100. Want customers? Tell 100. Not enough? Another 100. Keep ~10–20; 10 personals share ~100 interviews/month.
-- [[trust-as-root-of-business-systems]] — Synthesizes trust as the root asset beneath compensation, mentorship, delegation, governance, sales, and culture.
 - [[universal-principles-connecting-threads-2026]] — Ten universal, timeless principles connecting Lyle's Faleth Capital canon, Business Ideas, H2 2026 LTD info sessions, and H2 2026 – Jan 2027 Church & Mighty Men notes.
-- [[vault-principle-audit-and-root-map-2027]] — Whole-vault audit of all 154 existing Research principle/process/mindset pages and 340 source notes: 12 irreducible roots, ~48 merge candidates, ~58 retype candidates, ~16 prune candidates, and unresolved tensions.
+- [[vault-principle-audit-and-root-map-2027]] — Whole-vault audit and Octree consolidation record (`Depth -1 Heart → Depth 0 Trunk → Depth 1 Macro Boughs → Branches & Leaves`).
 
 ## X bookmark principles (2026-07)
 

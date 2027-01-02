@@ -1,8 +1,8 @@
 ---
 title: LLM Foundations Skill Stack (CS229 signal, 2026)
 created: 2026-07-09
-updated: 2026-07-11
-type: principle
+updated: 2027-01-02
+type: summary
 tags: [ai, ml, training, personal-development, skills, leverage]
 sources:
   - research/raw/transcripts/lyle-x-share-2074501533362684206

@@ -1,7 +1,7 @@
 ---
 title: Networking and Connection Skills as Learnable Assets
 created: 2026-05-21
-updated: 2026-11-06
+updated: 2027-01-02
 type: principle
 tags: [business, skills, networking, relationships]
 sources:
@@ -10,10 +10,13 @@ sources:
   - raw/transcripts/lyle-x-share-2118522165238858001.md
   - raw/conversations/lyle-note-2026-11-06-0xsero-value-money-mindset.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/trust-as-coordination-infrastructure
 ---
 
 # Networking and Connection Skills as Learnable Assets
 
+> **Octree:** Depth 2 under [[offshoots/trust-as-coordination-infrastructure]] → [[foundational/aligned-incentives]] → [[foundational/heart]]
 Networking and genuine connection are learnable, teachable skills—not charisma someone either inherited or missed at the factory.
 
 ## Core mechanism

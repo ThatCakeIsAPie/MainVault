@@ -1,7 +1,7 @@
 ---
 title: Fertility Crisis Is Incentives
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2027-01-02
 type: query
 tags: [family, demography, philosophy, strategy, mental-model]
 sources:
@@ -9,10 +9,13 @@ sources:
   - raw/transcripts/lyle-ideas-fertility-retirement-was-kids-2026-08-24.md
   - raw/transcripts/lyle-telegram-chatgpt-baby-boom-causes-2026-08-24.md
 confidence: medium
+octree_depth: 2
+octree_parent: offshoots/family-legacy-as-mission-multiplier
 ---
 
 # Fertility Crisis Is Incentives
 
+> **Octree:** Depth 2 under [[offshoots/family-legacy-as-mission-multiplier]] → [[foundational/faithful-repetition]] → [[foundational/heart]]
 Lyle's claim: the fertility crisis comes down to incentives. There is no incentive to have more kids.
 
 ## Household claim
@@ -44,7 +47,7 @@ This page preserves Lyle's mechanism. ChatGPT's boom essay is supporting histori
 - [[offshoots/family-formation-demographic-flywheel]]
 - [[offshoots/family-legacy-as-mission-multiplier]]
 - [[offshoots/portfolio-life-as-antifragile-strategy]]
-- [[faleth/mindset/wholeness-over-unidimensional-perfection-2026]]
+- [[offshoots/portfolio-life-as-antifragile-strategy]]
 
 ## References
 
