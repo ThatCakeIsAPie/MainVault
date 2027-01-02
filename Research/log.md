@@ -5,6 +5,13 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2027-01-02] lint | Whole-vault principle audit & root architecture (154 wiki pages + 340 source notes)
+- Audited all 154 existing `Research/` principle/mindset/content/process/query pages alongside all 340 non-Research source notes (2024–2027 Church, LTD conferences & info sessions, Faleth canon, `Business/Ideas/`, `Personal/`, and `Research/raw/`).
+- Created [[queries/vault-principle-audit-and-root-map-2027]] mapping 12 irreducible bedrock roots (including newly surfaced #6 Selection & Polarization Before Persuasion), ~48 merge candidates, ~58 retype candidates (out of `type: principle`), ~16 prune/archive candidates, old LTD/Faleth claims that no longer hold up, 2 unresolved tensions, and 10 rediscovered 2025–2026 Lyle personal notes.
+- Fixed `Research/index.md` duplicate entries (`rejection-that-preserves-agency`, `goal-current-state-path`) and added missing `portfolio-life-as-antifragile-strategy` + audit page.
+- Fixed 3 Wave 2 nits: `universal-principles-connecting-threads-2026.md` Delony citation, `full-time-transition-research-2026.md` `updated` field, and `investor-concentration-and-office-pool-floor-2026.md` non-taxonomy `class-c` tag.
+- Awaits Lyle's go-ahead before executing destructive merges/prunes on existing pages.
+
 ## [2027-01-02] ingest | Wave 2 vault digestion — Business/Ideas, Class C canon sweep, 100% of 2026 Church & H2 2026 LTD
 - Digested all 10 remaining undigested `Business/Ideas/` notes (plus checked `Personal/Ideas/Faleth Wardrobe Aesthetic.md`), all 8 remaining 2026 Church notes (`Jul 21`–`Oct 17`, completing 100% of 2026 Church notes), and all 8 Q3 2026 LTD info sessions (`Jul 15`–`Sep 29`, completing 100% of H2 2026 LTD sessions).
 - Created (3 pages): [[faleth/gotein-unit-economics-and-shelf-menu-2026]], [[ltd-amway/info-sessions/2026-q3-info-sessions-distillate]], [[concepts/offshoots/s-curve-reinvention-and-rhythm-over-balance]].

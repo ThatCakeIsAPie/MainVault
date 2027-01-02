@@ -3,7 +3,7 @@ title: Investor Concentration Caps and Office Pool Floor
 created: 2026-08-16
 updated: 2027-01-02
 type: principle
-tags: [faleth, class-c, mca, investors, book-value, governance, capital]
+tags: [faleth, mca, investors, book-value, governance, capital]
 confidence: medium
 status: proposed
 sources:

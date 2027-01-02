@@ -2,6 +2,7 @@
 type: business
 title: VXE Full-Time Transition — 5 Paths Research (June 2026)
 date: '2026-06-16T00:00:00.000Z'
+updated: '2027-01-02'
 source: deep-research-dive
 ingested_at: '2026-06-26T01:38:07.575Z'
 source_kind: put_page

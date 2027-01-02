@@ -66,12 +66,12 @@
 - [[offshoots/offer-stacking]] — Bundle many cheap-to-serve perks into one subscription so perceived value far exceeds the price. Lyle, on the Google AI Ultra stack: "Actually insane value, wtf."
 - [[offshoots/persistent-consistent-action]] — Long-term success requires persistent, consistent daily action over an extended period.
 - [[offshoots/pipeline-abundance-through-repetition]] — Confidence in people work comes from having enough people in process that no single prospect carries emotional weight.
+- [[offshoots/portfolio-life-as-antifragile-strategy]] — Invest concurrently across health, family, faith, and enterprise so no single domain suffers irreversible closed-window ruin.
 - [[offshoots/principles-permanent-parameters-adaptive]] — Protect durable commitments while continuously recalibrating context-sensitive operating dials.
 - [[offshoots/purpose-and-vision-as-focusing-mechanisms]] — Clear vision and purpose simplify decisions, priorities, reading lists, and relationships.
 - [[offshoots/purple-cow]] — Go after the hard, never-done-before thing; the ordinary gets scrolled past. Lyle treats this as a business and brand principle, not just a content tip.
 - [[offshoots/radial-tower-complex]] — Long-horizon Faleth flagship: locked Option B (619 units) concentric rings and central tower as a 3D wealth ladder, with ground-lease land fees, B1 utilidor, and Selah Simple Homes governance.
 - [[offshoots/s-curve-reinvention-and-rhythm-over-balance]] — Rhythm, scheduled seasons, closed chapters, and stacking S-curves at the peak before competence becomes a cage.
-- [[offshoots/rejection-that-preserves-agency]] — A truthful rejection can preserve standards and equip future growth by making the present gap and route back legible.
 - [[offshoots/rejection-that-preserves-agency]] — A truthful rejection can preserve standards and equip future growth by making the present gap and route back legible.
 - [[offshoots/self-governance-by-contributors]] — People doing the work and bearing the consequences should govern the conditions under which they work.
 - [[offshoots/security-enables-agency-without-creating-dependence]] — Bounded security makes voluntary choice real without severing reward from contribution.
@@ -82,7 +82,6 @@
 - [[offshoots/trust-as-coordination-infrastructure]] — Trust is the invisible infrastructure that lets people coordinate effort without every interaction becoming expensive or defensive.
 - [[offshoots/value-creators-share-in-value-customers-included]] — Labor, capital, and customer advocacy receive distinct returns from the value each contributes.
 - [[offshoots/generosity-as-stewardship-time-talent-treasure]] — Generosity as steward identity over time, talent, and treasure—not occasional overflow.
-- [[offshoots/goal-current-state-path]] — Improvement requires a visible destination, an honest starting point, and a credible path across the gap.
 - [[offshoots/goal-current-state-path]] — Improvement requires a visible destination, an honest starting point, and a credible path across the gap.
 - [[offshoots/ongoing-spirit-filling-and-gifts-for-common-good]] — Spirit-filled life and gifts exercised for the body, not gatekept performance.
 - [[offshoots/transition-comparison-insecurity-and-surrendered-control]] — Waiting seasons: comparison, insecurity, and surrendering control without losing agency.
@@ -179,6 +178,7 @@
 - [[hundreds-for-team-and-customers]] — Want a team? Interview 100. Want customers? Tell 100. Not enough? Another 100. Keep ~10–20; 10 personals share ~100 interviews/month.
 - [[trust-as-root-of-business-systems]] — Synthesizes trust as the root asset beneath compensation, mentorship, delegation, governance, sales, and culture.
 - [[universal-principles-connecting-threads-2026]] — Ten universal, timeless principles connecting Lyle's Faleth Capital canon, Business Ideas, H2 2026 LTD info sessions, and H2 2026 – Jan 2027 Church & Mighty Men notes.
+- [[vault-principle-audit-and-root-map-2027]] — Whole-vault audit of all 154 existing Research principle/process/mindset pages and 340 source notes: 12 irreducible roots, ~48 merge candidates, ~58 retype candidates, ~16 prune candidates, and unresolved tensions.
 
 ## X bookmark principles (2026-07)
 

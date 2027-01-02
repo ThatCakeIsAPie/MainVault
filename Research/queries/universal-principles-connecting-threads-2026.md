@@ -96,7 +96,7 @@ Connects to: [[offshoots/persistent-consistent-action]], [[offshoots/identity-an
 ## 6. Generational legacy over short-term extraction — with family as the guardrail
 
 - **Church:** *"Legacy is not what you leave behind, but what you set in motion"* ^[Personal/Church/2026/2026-11-01.md]; one generation prepares while the next builds. ^[Personal/Church/2026/2026-11-15.md] Keith Craft kept family ahead of platform size. ^[Personal/Church/2026/2026-11-13 Marketplace Leadership.md]
-- **LTD / Amway:** *"One of the greatest gifts you can give your children is a purpose-driven marriage"* (citing Dr. John Delony); *"The most selfish thing you can do is make just enough money for you and your family."* ^[Business/LTD Amway/Info Sessions/2026/2026-07-23 Richard Anderson.md]
+- **LTD / Amway:** *"One of the greatest gifts you can give your children is a purpose-driven marriage"* (citing Dr. John Delony) ^[Business/LTD Amway/Info Sessions/2026/2026-07-15 Clayton Robbins.md]; *"The most selfish thing you can do is make just enough money for you and your family."* ^[Business/LTD Amway/Info Sessions/2026/2026-07-23 Richard Anderson.md]
 - **Faleth Capital:** Class B converts 1:1 into Class C for heirs; [[faleth/selah-simple-homes-2026]] and [[faleth/priority-subsidiary-verticals-2026]] return time and ownership to families. ^[Business/Faleth Capital/The Equity Framework.md]
 
 Connects to: [[offshoots/family-legacy-as-mission-multiplier]], [[offshoots/family-formation-demographic-flywheel]], [[foundational/faleth-capital-economic-philosophy]].
