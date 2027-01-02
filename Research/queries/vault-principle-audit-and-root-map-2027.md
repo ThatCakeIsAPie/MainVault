@@ -17,8 +17,8 @@ sources:
   - Business/Faleth Capital/The Governance Framework.md
   - Business/Faleth Capital/The Marketing and Brand Framework.md
   - Business/Faleth Capital/The Acquisition Transition Framework.md
-  - Business/Faleth Capital/One Billion Homes.md
-  - Business/Faleth Capital/Selah Simple Homes.md
+  - Business/Faleth Capital/One Billion Homes/One Billion Homes.md
+  - Business/Faleth Capital/Estate Care/Selah Simple Homes.md
   - Business/LTD Amway/Conferences & Events/2025/Harris Fall Leadership 2025.md
   - Business/LTD Amway/Conferences & Events/2025/Summit 2025.md
   - Business/LTD Amway/Conferences & Events/2026/Breakthrough 26.md
@@ -98,18 +98,19 @@ All underlying `Research/raw/` files stay untouched; these wiki pages are single
 
 ---
 
-## 4. What Did NOT Hold Up (Old Notes & Unresolved Tensions)
+## 4. Context-Calibrated Rhetoric, Superseded Canon & Live Tensions
 
-### Old LTD Hype vs. Timeless Truth
-- **Anti-fact determinism** (*"The facts don't count if you have a big dream"* ^[Business/LTD Amway/Conferences & Events/2026/Summit 2026.md]; fixed funnel guarantees like *"360 numbers → 12 sponsors → platinum"* ^[Business/LTD Amway/Conferences & Events/2026/Spring Forward 2026.md]) — does not hold up; input ratios are necessary, never mathematically sufficient.
-- **Blind upline submission** (*"buying a car without upline counsel... is always a curse"* ^[Business/LTD Amway/Conferences & Events/2025/Harris Fall Leadership 2025.md]) — conflicts with Root #3 (Sovereign Agency); counsel defeats self-deception, unchecked loyalty violates agency.
-- **Anti-W2 absolutism & tribal/political overreach** — contradicts `Summit 2026.md` financial-prudence training (keep traditional plan/profit-motive discipline) and dilutes universal truth.
+### Stage Heuristics vs. Literal Misreadings (Translate Before Filtering — Lyle's Correction)
+Spoken LTD stage lines are punchy heuristics aimed at a specific room, not literal universal laws — reading them literally produces strawmen and throws away real principles:
+- *"The facts don't count if you have a big dream"* ^[Business/LTD Amway/Conferences & Events/2026/Summit 2026.md] — **Not anti-reality.** Aimed at fear and self-deception: most beginners stall from fear rather than missing facts, and often invent pessimistic "facts" to stay frozen. Underlying principle: **vision and movement break fear-based rationalization** (maps to Roots #1 & #10).
+- *"Buying a car without upline counsel... is always a curse"* ^[Business/LTD Amway/Conferences & Events/2025/Harris Fall Leadership 2025.md] — **Not blind submission for a millionaire.** Aimed at a young earner (e.g., 19-year-old after a raise) about to lock into a 6-year $900/month loan that kills their margin if income shifts. Underlying principle: **guard against lifestyle-inflation traps by borrowing mature financial counsel before irreversible fixed-cost commitments** (protects agency rather than violating it; maps to Roots #3 & #5).
+- **Rule for `Research/`:** Translate audience-calibrated stage coaching into the underlying principle and its scope (beginner/fear/lifestyle-creep guardrail) rather than labeling rhetorical exaggeration "hype to drop." Fixed funnel guarantees (*"360 numbers → 12 sponsors"*) ^[Business/LTD Amway/Conferences & Events/2026/Spring Forward 2026.md] likewise translate cleanly as **law-of-large-numbers input floors** (Root #10), not mathematical guarantees.
 
 ### Superseded Early Faleth & VXE Assumptions
 - **MCAs & 25% office floor** → superseded by **Class C shares**, 50/50 deployed-to-liquid reserve, and 50%→35% Class B dividend dimmer. ^[Business/Faleth Capital/The Equity Framework.md] ^[Business/Faleth Capital/The Financial Framework.md]
 - **5% top-line office fee floor & plain `A − L` book value** → superseded by strictly **1/3 quarterly book-value growth** (zero in flat/down quarters), **`Assets − Liabilities − Unrealized gains/losses`**, and **Goodwill Recovery Balance** for market-value acquisitions. ^[Business/Faleth Capital/The Acquisition Transition Framework.md]
 - **GoTein hidden 5-person referral unlock** → superseded by `The Marketing and Brand Framework.md` upfront Prosumer rule (no hidden gates). ^[Business/Faleth Capital/The Marketing and Brand Framework.md]
-- **OBH 50% pay holdback ("the drip")** → softened in `One Billion Homes.md` v1.1 to a "small share" held until 1-year walkthrough + 3-Track Texas Chapter-5 financing. ^[Business/Faleth Capital/One Billion Homes.md]
+- **OBH 50% pay holdback ("the drip")** → softened in `One Billion Homes.md` v1.1 to a "small share" held until 1-year walkthrough + 3-Track Texas Chapter-5 financing. ^[Business/Faleth Capital/One Billion Homes/One Billion Homes.md]
 - **VXE partner/equity framing** → superseded; Lyle is commission-only contractor with zero VXE equity.
 
 ### Two Live Tensions Still Unreconciled in `Research/`
