@@ -5,6 +5,13 @@
 > Actions: ingest, update, query, lint, create, archive, delete
 > When this file exceeds 500 entries, rotate: rename to log-YYYY.md, start fresh.
 
+## [2027-01-02] ingest | Wave 1 vault digestion — universal principles, Dec Faleth canon, Q4 LTD, Nov–Jan Church & Mighty Men
+- Digested 23 newest undigested vault notes plus the Dec 23–28 Faleth canon updates (`9aed46f`, `a685c13`): `Selah Simple Homes.md`, `Priority Subsidiary Ideas.md`, `faleth_capital_master_vision_incubator_urban_architecture_framework.md`, 11 Oct–Dec 2026 LTD info sessions (Tyler Sheridan + Dale Jones + guest trainers), and 9 Nov 2026 – Jan 2, 2027 Church / Marketplace Leadership / Mighty Men notes.
+- Created: [[queries/universal-principles-connecting-threads-2026]], [[faleth/selah-simple-homes-2026]], [[faleth/priority-subsidiary-verticals-2026]], [[ltd-amway/info-sessions/2026-q4-tyler-sheridan-dale-jones-distillate]].
+- Updated (8 existing pages): [[faleth-capital]], [[foundational/faleth-capital-economic-philosophy]], [[offshoots/radial-tower-complex]] (Option B 619-unit schedule + `Selah Simple Homes`), [[faleth/one-billion-homes-dfw-build-cost-model-2026]] (fixed 4 broken `[[One_Billion_Homes]]` links + Dec 23 canon note), [[tyler-sheridan]], [[dale-jones]], [[mighty-men]] (kept published handout separate from Lyle's notes; linked 2026-11-21 through 2027-01-02; flagged misplaced `2026-11-28 Mighty Men.md`), [[lyle-cole]] (late-2026/early-2027 personal reflections).
+- Deferred to Wave 2 (awaiting Lyle's go-ahead): remaining older `Research/` offshoot pages still referencing MCA terminology (8 pages), 11 older `Business/Ideas/` notes, and older 2025/mid-2026 Church & LTD backlogs.
+- Index updated.
+
 ## [2026-12-02] ingest | Hormozi 2026 harsh business lessons thread
 - Raw: [[raw/transcripts/lyle-x-share-2128161468113993866]] (sha256 `9753e6d6fd6ddf8bd0a7b8e8661bb0e22664b7e53ed74537e6da785788d0d942`)
 - 25-post thread by Alex Hormozi (@AlexHormozi), 2026-12-02: "Harsh business lessons I learned in 2026." Talent density over headcount (smart and hungry over track record, above-market pay, fewer better people), flat orgs over managers, hold the standard, orient around speed. Lyle's note: "Freaking goldmine here."

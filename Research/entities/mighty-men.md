@@ -1,18 +1,19 @@
 ---
 title: Mighty Men
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2027-01-02
 type: entity
 tags: [leadership, theology, personal-development, purpose]
-sources: [raw/documents/mighty-men-2026-11-21-published-notes.md]
+sources:
+  - raw/documents/mighty-men-2026-11-21-published-notes.md
+  - Personal/Church/2026/2026-12-19 Mighty Men.md
+  - Personal/Church/2027/2027-01-02 Mighty Men.md
 confidence: medium
 ---
 
 # Mighty Men
 
-Mighty Men is a men's gathering Lyle attends. He keeps his own session notes under `Personal/Church/`. This page catalogs the group's published notes, kept separate from his.
-
-Lyle's own notes for 2026-11-21 are not in the vault yet. If they land under the existing naming pattern (`Personal/Church/2026/2026-11-21 Mighty Men.md`), they should be cross-linked here.
+Mighty Men is a men's gathering Lyle attends. He keeps his own session notes under `Personal/Church/`. This page catalogs the group's published notes separately from his own session notes.
 
 ## 2026-11-21 — The Most Mighty Principle (Keith A. Craft)
 
@@ -34,6 +35,14 @@ Core points from the published notes (not Lyle's take):
 
 The notes also say the answer to “Steve Krofts question” is this principle — “Most Mighty…for God not Most Mighty for WHAT?!” The handout does not state what Kroft’s question was.
 
+## Origin & Structure (from Lyle's 2026-12-19 session notes, not a published handout)
+
+As captured in [[Personal/Church/2026/2026-12-19 Mighty Men]] (speaker remarks, distinct from published handouts and from Lyle's personal reflections):
+
+- Grew out of Keith Craft's Elevate Life Church context: after an earlier subculture lesson ("The Few"), meetings began at Rudy's in 2013 with Garrett, followed by a 2018 San Diego conference and the 2019 **Mighty Men Path** document.
+- Speaker-reported stats: 252 cumulative Mighty Men Path graduates; 50.2% of Mighty Men households tithe (compared against 12.9% of the broader church and 2% US average).
+- Emphasis is discipleship and raising servant leaders rather than chasing mega-church size or templates ("How well you lead is structure").
+
 ## Lyle's own Mighty Men notes
 
 These are Lyle's notes, not the group's published handouts:
@@ -43,6 +52,11 @@ These are Lyle's notes, not the group's published handouts:
 - [[Personal/Church/2026/2026-10-31 Mighty Men]]
 - [[Personal/Church/2026/2026-11-07 Mighty Men]]
 - [[Personal/Church/2026/2026-11-14 Mighty Men]]
+- [[Personal/Church/2026/2026-11-21 Mighty Men]]
+- [[Business/LTD Amway/Info Sessions/2026/2026-11-28 Mighty Men]] *(currently filed under LTD Amway Info Sessions rather than `Personal/Church/2026/`)*
+- [[Personal/Church/2026/2026-12-05 Mighty Men]]
+- [[Personal/Church/2026/2026-12-19 Mighty Men]]
+- [[Personal/Church/2027/2027-01-02 Mighty Men]]
 
 ## Related
 

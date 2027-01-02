@@ -1,12 +1,17 @@
 ---
 title: Faleth Capital Economic Philosophy
 created: 2026-05-16
-updated: 2026-12-01
+updated: 2027-01-02
 type: principle
 tags: [business, philosophy, theology, framework, faleth]
 confidence: high
 sources:
   - raw/conversations/faleth-master-vision-2026-12-01.md
+  - Business/Faleth Capital/Faleth Capital Constitution.md
+  - Business/Faleth Capital/The Financial Framework.md
+  - Business/Faleth Capital/The Equity Framework.md
+  - Business/Faleth Capital/The Acquisition Transition Framework.md
+  - Business/Faleth Capital/Estate Care/Selah Simple Homes.md
 ---
 
 # Faleth Capital Economic Philosophy
@@ -54,7 +59,7 @@ That reward has corresponding external and internal fruit. Externally, the custo
 
 ## Economic Architecture
 
-The office functions as a thin family office over operating subsidiaries and a shared pool. Labor flexes with gross margin. Subsidiary and office profit shares align local and portfolio performance. Class B equity mints only from earned profit share or reinvested dividends. Managed Capital Accounts give outside capital exposure to pool performance without buying governance or contributor dividends. Liquidity roughly matches deployed subsidiary book value, and all entry, exit, minting, burning, and separation use book value.
+The office functions as a thin family office over operating subsidiaries and a shared pool. Labor flexes with gross margin. Subsidiary and office profit shares align local and portfolio performance. Class B equity mints only from earned profit share or reinvested dividends, and converts 1:1 into Class C for heirs upon death. **Class C shares** (replacing the earlier Managed Capital Account terminology as of 2026-12-23) give outside capital exposure to pool performance without buying governance or contributor dividends. Capital rotation uses 0% Returnable Capital Advances and Voluntary Mature Cash Sweeps (with 0% priority recall). Market-value acquisitions isolate above-book premiums in a Goodwill Recovery Balance excluded from internal Class B/C book value. Liquidity roughly matches deployed subsidiary book value, and all entry, exit, minting, burning, and separation use book value.
 
 
 ## Ownership Revival (2026-12-01)
@@ -69,14 +74,14 @@ Rather than aiming for a vulnerable middle, the synthesis stacks nested barbells
 
 | Layer | High-velocity / upside | Stability / downside |
 | --- | --- | --- |
-| Operating subsidiaries | [[One Billion Homes]] (project-based construction and high-margin development) | [[Estate Care]] (recurring management and lifestyle fees; Premium is household coordination, not the family office) |
+| Operating subsidiaries | [[One Billion Homes]] (project-based construction and high-margin development) | [[Selah Simple Homes]] (formerly Estate Care; recurring household ops and lifestyle fees; licensed legal/tax stays with outside partners) |
 | Real estate cash flows | Single-family homes (spiky lump-sum paydays) | Multi-family complexes (steady 30-year rent-to-own and land-lease cash flows) |
 | Capital and reserves | Deployed working capital (land and vertical builds) | The office pool's existing half-liquid / half-deployed rule in [[Business/Faleth Capital/The Financial Framework|The Financial Framework]], also used as dry powder for distressed land |
 | Flagship architecture | Central tower and luxury penthouses | Outer-ring 1-bed starter units (see [[offshoots/radial-tower-complex]]) |
 
 The 50/50 side is not a new reserve rule. It is the pool discipline already in the Financial Framework, with a housing-specific use: weather downturns and buy land cheap, backed by 30-year housing cash flows.
 
-The 20% performance fee lands in office equity and lifts Class B book value. Cash dividends come from 30% of the office's share of subsidiary fees. That is the Financial and Equity framework wording; the synthesis's looser "Class B receives the performance fee" line is not used.
+Per `The Financial Framework` v2.5 (2026-12-23), Class B cash dividends draw **30% of Total Office Earnings** (pool growth share plus Class C performance fees), gated by an Office Book Value Per Share high-water mark and a **50% → 35% liquidity dimmer** (down quarters pause dividends and retain 100% of incoming cash).
 
 ## Diagnostic Test
 
@@ -122,4 +127,6 @@ If not, the mechanism may carry Faleth vocabulary without carrying Faleth's phil
 - [[raw/transcripts/lyle-faleth-unobstructive-scaffolding-anti-cult-boundary-2026-07-27]]
 - [[raw/conversations/faleth-master-vision-2026-12-01]]
 - [[One Billion Homes]]
-- [[Estate Care]]
+- [[Selah Simple Homes]]
+- [[faleth/selah-simple-homes-2026]]
+- [[queries/universal-principles-connecting-threads-2026]]

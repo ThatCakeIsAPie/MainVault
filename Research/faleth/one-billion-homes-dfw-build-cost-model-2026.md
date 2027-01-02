@@ -1,10 +1,10 @@
 ---
 title: One Billion Homes — DFW build cost model and Lyle's home-construction path
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2027-01-02
 type: summary
 tags: [business, finance, strategy, operations, framework]
-sources: [raw/conversations/spar-2026-11-23-dfw-build-cost-explorer-home-construction.md, raw/conversations/spar-2026-11-23-one-billion-homes-compensation-drip.md, raw/conversations/spar-2026-11-23-one-billion-homes-how-it-starts.md, raw/conversations/spar-2026-11-23-habitat-for-humanity-contacts.md, raw/conversations/spar-2026-11-23-time-per-home-compounding-math.md, raw/documents/dfw-build-cost-explorer-2026-11-23.html]
+sources: [raw/conversations/spar-2026-11-23-dfw-build-cost-explorer-home-construction.md, raw/conversations/spar-2026-11-23-one-billion-homes-compensation-drip.md, raw/conversations/spar-2026-11-23-one-billion-homes-how-it-starts.md, raw/conversations/spar-2026-11-23-habitat-for-humanity-contacts.md, raw/conversations/spar-2026-11-23-time-per-home-compounding-math.md, raw/documents/dfw-build-cost-explorer-2026-11-23.html, Business/Faleth Capital/One Billion Homes/One Billion Homes.md]
 confidence: medium
 ---
 
@@ -16,7 +16,7 @@ confidence: medium
 
 ## What it is
 - Claude built it for Lyle on 2026-11-23 so he could see what it costs to build a house.
-- It is the detailed cost breakdown behind the reference model in [[One_Billion_Homes]]: same NAHB 2024 average home, $665,298 sale price, $91,057 lot.
+- It is the detailed cost breakdown behind the reference model in [[One Billion Homes]]: same NAHB 2024 average home, $665,298 sale price, $91,057 lot.
 - Drill-down: sale price, then construction cost, then 8 stages, then each line, then quantity times unit price, with a source and a confidence level on every row.
 - Underneath is a bottom-up model of one reference home in Dallas-Fort Worth, priced November 2026.
 - Tabs: **Breakdown**, **Opportunities** (lines that are large, labor-heavy, or priced far above their materials), **Model notes** (home spec, labor rates, limits, sources).
@@ -54,8 +54,9 @@ confidence: medium
 - Lot about 55 × 125 ft.
 
 ## Why it matters for One Billion Homes
-- [[One_Billion_Homes]] says every trade brought in-house moves money from cost of goods into the crew's pool. The explorer shows where that money sits, line by line.
+- [[One Billion Homes]] says every trade brought in-house moves money from cost of goods into the crew's pool. The explorer shows where that money sits, line by line.
 - Framing is the clearest example: most of the line is labor and markup, not lumber.
+- **Dec 2026 canon updates (`One Billion Homes.md` v1.1):** Added **Organs of Cells** (§3), **`Faleth Supply Chain`** targeting a 20%–30% hard-material cost reduction (§7), the **3-Track Financing Engine** (bank mortgage, in-house flexible mortgage, standard lease with 6-year loyalty credits vesting into a 20% down payment) with dynamic rate-undercut throttle, evergreen buyback, and `Faleth Lending` RMLO compliance (§10), plus multi-family sequencing and [[offshoots/radial-tower-complex]] Option B (§11).
 - Related housing-cost background: [[Housing Cost Deep Research — Discussion Seed]].
 
 ## Lyle's take and plan (2026-11-23, his words via Spar)
@@ -85,7 +86,7 @@ He called these numbers a hypothetical example, not settled parameters. ^[raw/co
 
 **The drip (new idea)**
 - About half of what someone earns on a finished home is paid monthly over a year, as long as there are no callbacks. A callback stops it.
-- This is bigger than the current quality holdback in [[One_Billion_Homes]] §2, which holds back "a small share" and releases it at the one-year walkthrough.
+- This is bigger than the current quality holdback in [[One Billion Homes]] §2, which holds back "a small share" and releases it at the one-year walkthrough.
 - Who loses it: the crew whose stage failed loses that home's drip. If other departments could have caught a deeper problem, everyone loses it.
 - Example: an apprentice electrician earns $4,000 on a home. $2,000 is paid in Layer 2; $2,000 drips at about $167 a month for a year. At 4 to 5 homes a month the drips stack, and they fade if the person stops working.
 - Purpose, in his words: first quality. Second, it "silently gets people hooked on recurring income," which leads toward Class B dividends, then to building income-producing systems and family wealth.
@@ -113,14 +114,14 @@ He called these numbers a hypothetical example, not settled parameters. ^[raw/co
 - Same goal, different method, in his words:
   - Habitat lowers the price of each house it sells, and uses a contract to keep the profit if the owner resells soon after.
   - He keeps the profit up front, sells or rents like a normal general contractor, and builds so many homes that supply pushes housing prices down.
-- This matches [[One_Billion_Homes]] §1 (sell at market; prices fall through supply). §7 already names Habitat affiliates as buyers from the Component Plant.
+- This matches [[One Billion Homes]] §1 (sell at market; prices fall through supply). §7 already names Habitat affiliates as buyers from the Component Plant.
 - **His ask to them:** he's starting a home construction company and building the team that will build the homes. Do they know people in the industry worth sitting down with?
 - **Funding line:** VXE money can be his own down payment against any capital he raises.
 - **What he'd stress:** the goal is cutting time per home, using the compounding math below.
 
 ## Time per home compounds (Lyle's example, 2026-11-23)
 ^[raw/conversations/spar-2026-11-23-time-per-home-compounding-math.md]
-An illustration, not a forecast. It puts numbers on the speed principle in [[One_Billion_Homes]] §6.
+An illustration, not a forecast. It puts numbers on the speed principle in [[One Billion Homes]] §6.
 
 In his words: "If you put in $500k and get out $600k, and it takes you 12 months, that is 20% APR. If you can do the same, but in 1 month, that is the same math, but in 1 month instead, and compounds 12 times in the same time span as prior."
 

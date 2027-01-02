@@ -1,39 +1,44 @@
 ---
 title: Radial Tower Complex
 created: 2026-12-01
-updated: 2026-12-01
+updated: 2027-01-02
 type: concept
 tags: [business, strategy, vision, framework]
 sources:
   - raw/conversations/faleth-master-vision-2026-12-01.md
+  - Business/Faleth Capital/faleth_capital_master_vision_incubator_urban_architecture_framework.md
+  - Business/Faleth Capital/One Billion Homes/One Billion Homes.md
+  - Business/Faleth Capital/Estate Care/Selah Simple Homes.md
 confidence: medium
 ---
 
 # Radial Tower Complex
 
-A long-horizon flagship for [[faleth-capital]], from Lyle's 2026-12-01 strategy synthesis. It is a North Star, not a near-term build plan. The layout is meant to be a 3D blueprint of the Faleth wealth ladder, so residents can upgrade without leaving the community. ^[raw/conversations/faleth-master-vision-2026-12-01.md]
+A long-horizon flagship for [[faleth-capital]], updated through Lyle's Master Vision v2.4 (Dec 2026) and [[One Billion Homes]] §11. It is a North Star, not a near-term build plan. The layout is a 3D blueprint of the Faleth wealth ladder so residents can upgrade without leaving the community.
 
-## Layout
+## Option B Unit Schedule (619 Units, Locked Design)
 
-Concentric rings around a central tower, stepped so sunlight reaches the parks between them:
+Concentric polygonal rings (straight-walled, repeatable floor plans preserving a circular silhouette) stepped around a central tower so sunlight reaches two distinct park zones (**Active Inner Park** and **Quiet Outer Park**):
 
-- **Outer ring, 3 stories:** 1-bedroom starter condos, the entry point for the 5-year rent-to-own track in [[One Billion Homes]].
-- **Inner ring, 5 stories:** 2-bedroom condos for growing families moving inward.
-- **Central tower, 10–15 stories:** 3-bedroom condos in the lower half; luxury or full-floor penthouses above.
+- **Outer ring:** 288 1-bedroom starter units + 24 walk-out 2-bedroom units (entry point into [[One Billion Homes]] Track 3 / Track 2).
+- **Inner ring:** 192 2-bedroom units for growing families moving inward.
+- **Central tower:** 80 3-bedroom units, 32 luxury "pizza-slice" units, and 3 penthouses.
+- **Target economics (Lyle's model):** $300M–$350M total development cost; $15M–$20M/year recurring cash flow.
 
-The rings would be 12- or 16-sided polygons, not true curves, so the circular silhouette stays while floor plans stay straight-walled and repeatable. Circulation inside the rings is double-loaded corridors.
+## Commercial Core & Circulation
 
-## Commercial core
+- **Tower anchors:** Floor 1 Central Market; Floor 7 Panoramic Gym connected to the ring rooftops via **6 skybridges**; Floor 15 Restaurant to draw outside spending.
+- **Ring retail & buffer:** ~23 retail bays along the ring base, separated from residences by a hidden Level-1 service hallway. Preferred tenants are residents who live in the complex and own the business.
+- **Vertical core:** Scissor stair plus 5 elevators.
 
-Retail along the base of the rings, and a local supermarket at the base of the tower. Preferred tenants are residents who live in the complex and own the business. Four to six skybridges, 60°–90° apart, connect the ring rooftops to the sixth floor of the tower — boutiques, a gym looking over the rings, and possible coworking. A luxury restaurant at the crown is meant to bring outside spending in.
+## Logistics, Ground Lease & Governance
 
-## Logistics and land fees
-
-The surface is pedestrian-only. Parking and cargo sit in a subterranean "utilidor," with cargo elevators to the tower, supermarket, and restaurant. Central-tower and penthouse owners pay higher market-rate land fees, which subsidize that infrastructure and keep outer-ring 1-bedroom land fees lower. Land stays with Faleth / [[Estate Care]] under the ground-lease model described in [[One Billion Homes]] and [[Estate Care]].
+The surface is pedestrian-only. Parking and cargo run through a subterranean **B1 utilidor** feeding cargo elevators to the tower, market, and restaurant. Central-tower and penthouse owners pay higher market-rate land fees that subsidize shared infrastructure and keep outer-ring fees lower. Operations run through [[Selah Simple Homes]] (formerly Estate Care; see [[faleth/selah-simple-homes-2026]]), explicitly preserving resident voting rights under **Texas Property Code §§ 82.103 & 82.105**.
 
 ## Related
 
 - [[foundational/faleth-capital-economic-philosophy]] — the fractal barbell this flagship sits in
 - [[One Billion Homes]]
-- [[Estate Care]]
+- [[Selah Simple Homes]]
+- [[faleth/selah-simple-homes-2026]]
 - [[faleth-capital]]

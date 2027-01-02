@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-01 | Total pages: 154+
+> Last updated: 2027-01-02 | Total pages: 158+
 
 ## Meta / schema
 
@@ -69,7 +69,7 @@
 - [[offshoots/principles-permanent-parameters-adaptive]] — Protect durable commitments while continuously recalibrating context-sensitive operating dials.
 - [[offshoots/purpose-and-vision-as-focusing-mechanisms]] — Clear vision and purpose simplify decisions, priorities, reading lists, and relationships.
 - [[offshoots/purple-cow]] — Go after the hard, never-done-before thing; the ordinary gets scrolled past. Lyle treats this as a business and brand principle, not just a content tip.
-- [[offshoots/radial-tower-complex]] — Long-horizon Faleth flagship: concentric rings and a central tower as a 3D wealth ladder, with ground-lease land fees and a pedestrian utilidor.
+- [[offshoots/radial-tower-complex]] — Long-horizon Faleth flagship: locked Option B (619 units) concentric rings and central tower as a 3D wealth ladder, with ground-lease land fees, B1 utilidor, and Selah Simple Homes governance.
 - [[offshoots/rejection-that-preserves-agency]] — A truthful rejection can preserve standards and equip future growth by making the present gap and route back legible.
 - [[offshoots/rejection-that-preserves-agency]] — A truthful rejection can preserve standards and equip future growth by making the present gap and route back legible.
 - [[offshoots/self-governance-by-contributors]] — People doing the work and bearing the consequences should govern the conditions under which they work.
@@ -117,6 +117,8 @@
 - [[faleth/bridge-strategy/game-finish-bridge-2026]] — Indie game ship as cash-timing bridge alongside GovCon deals.
 - [[faleth/bridge-strategy/automation-services-2026]] — Automation services bridge (ruled out short and long term as of 2026-11-23).
 - [[faleth/one-billion-homes-dfw-build-cost-model-2026]] — DFW build cost explorer (NAHB 2024 home, drill-down to line items) plus Lyle's home-construction plan for One Billion Homes.
+- [[faleth/selah-simple-homes-2026]] — Selah Simple Homes v2.0 (rebranded from Estate Care): 2× household-membership ladder, 5 cells, 35% COF unit economics, and Class C referral flywheel.
+- [[faleth/priority-subsidiary-verticals-2026]] — Lyle's 7 next-leverage Faleth subsidiary verticals beyond housing across the Ownership and Time/Focus pillars.
 
 ## VXE / GovCon ops
 
@@ -148,6 +150,7 @@
 - [[ltd-amway/playbooks/systems-habits-and-scoreboard-playbook]] — Daily/weekly cadence, WKRP diagnosis, battle sheet.
 - [[ltd-amway/playbooks/reconciled-tensions-and-anti-patterns]] — Funnel vs velocity, ratio stack, season honesty, anti-patterns.
 - Field models: [[Business/LTD Amway/Platinum 7500PV Activity Math]], [[Business/LTD Amway/Founders Triple Diamond Work Requirement Model]]
+- Q4 2026 info sessions: [[ltd-amway/info-sessions/2026-q4-tyler-sheridan-dale-jones-distillate]] — 11 Oct–Dec 2026 sessions (70% VCS pivot, $20/mo membership, Valdura/Avellum Wellness Path, guest-trainer frameworks, 2027 S.O.W. relaunch).
 
 ## Personal vision
 
@@ -172,6 +175,7 @@
 - [[how-ltd-amway-functions-as-leadership-incubator]] — Explains how LTD Amway develops leadership through mentorship, duplication, environment, and sweat equity.
 - [[hundreds-for-team-and-customers]] — Want a team? Interview 100. Want customers? Tell 100. Not enough? Another 100. Keep ~10–20; 10 personals share ~100 interviews/month.
 - [[trust-as-root-of-business-systems]] — Synthesizes trust as the root asset beneath compensation, mentorship, delegation, governance, sales, and culture.
+- [[universal-principles-connecting-threads-2026]] — Six universal, timeless principles connecting Lyle's Faleth Capital canon, Q4 2026 LTD info sessions, and Nov 2026 – Jan 2027 Church & Mighty Men notes.
 
 ## X bookmark principles (2026-07)
 
