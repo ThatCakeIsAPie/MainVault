@@ -35,3 +35,15 @@ Share with your brothers an idea you have held back, surrender it to God. We all
 He thought he had it all figured out, he went to the next level, then realized he has a lot to learn
 3. Put it to work
 1 Corinthians 15:10 By the grace of God I am what I am. I worked harder than any of them, though it was not I, but the grace of God within me
+He had a friend who he saw, and he just thought "what a shame that you didn't use what God gave you?"
+Every single thing that God gave you, people should be asking "wow, how did you do that?"
+You will do that not by your own power, but the assignment from God on your life
+Favor didn't make Paul relaxed, this is how your relationship with favor is supposed to be. You can't earn it, you can't work for it. Before you were born, God had an assignment on your life. You earn favor because of it.
+What is the one place that maybe you have been coasting? That you could be doing more, but aren't?
+What if 2027 was the year that was great not because it got easier, but because you stopped pretending? What if you started working like God was betting on you?
+The problem here is you think you have it all figured out
+When he takes men and women to go shoot, the women already know they don't know, so they end up shooting better than the men. Men act like they have it all figured out.
+Shut out every other consideration except for consideration of His highest
+
+Verse of the week: 1 Corinthians 15:10 
+Question for your groups: Where have I been pretending, holding back, or coasting?
