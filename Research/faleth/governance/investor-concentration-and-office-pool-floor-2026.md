@@ -1,9 +1,9 @@
 ---
 title: Investor Concentration Caps and Office Pool Floor
 created: 2026-08-16
-updated: 2026-08-16
+updated: 2027-01-02
 type: principle
-tags: [faleth, mca, investors, book-value, governance, capital]
+tags: [faleth, class-c, mca, investors, book-value, governance, capital]
 confidence: medium
 status: proposed
 sources:
@@ -13,6 +13,8 @@ sources:
 # Investor Concentration Caps and Office Pool Floor
 
 > Book-value pricing attracts more capital than the office can honestly deploy. No new money past 10% of the pool. Auto-trim starts past 15%. Keep the office at no less than 25%. Soft leverage is the thing being bought off.
+
+> **Historical note (Dec 2026 canon):** Written during the Managed Capital Account (MCA) era; MCA was renamed **Class C shares** (non-voting, book-value participating; SEC path: internal → Reg D → continuous Form S-1 DPO) in Dec 2026. The concentration mechanics below remain historical proposed parameters for outside Class C capital.
 
 This is a **proposed parameter fill**, not a ratified framework amendment. [[The Equity Framework]] already states the per-account cap as a principle and lists both its size and total MCA capital relative to the pool as still to be set. The 10% number lived in drafting conversation and did not land in the documents.
 

@@ -143,3 +143,4 @@ This report is saved to your vault for ongoing updates. We can deep-dive any sin
 - [[faleth/mindset/transition-agency-2026]]
 - [[Business/Faleth Capital/VXE (partner)/AI Context/VXE — AI Reference]]
 - [[faleth/bridge-strategy/game-finish-bridge-2026]]
+- [[Business/Ideas/VXE - Canady Investments Location and Employment Capital]] — concrete facility + upfront payroll capital wedge (2026-06-16, relates to Path 4)

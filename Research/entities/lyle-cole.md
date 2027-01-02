@@ -7,6 +7,9 @@ tags: [person, founder, business]
 sources:
   - raw/transcripts/claude-memory-2026-05-16.md
   - External AI Memory/grok-user-memory-export-audit-2026-07-30.md
+  - Personal/Church/2026/2026-07-21 MYA.md
+  - Personal/Church/2026/2026-08-23.md
+  - Business/LTD Amway/Info Sessions/2026/2026-09-10 Shaylon Robbins.md
   - Business/LTD Amway/Info Sessions/2026/2026-12-03 Tyler Sheridan.md
   - Personal/Church/2026/2026-12-19 Mighty Men.md
   - Personal/Church/2027/2027-01-02 Mighty Men.md
@@ -61,11 +64,14 @@ Entrepreneur building [[faleth-capital]] — a family-office and holding-company
 - Family formation and biological children are central long-term aspirations
 - Business purpose: enable others' dreams, preserve agency, remove obstacles, and build durable ownership systems
 - Relationship status is explicitly dated because it can change; current canonical framing is married in commitment/before God, not yet legally or civilly married, as of 2026-07-30
-- **Late 2026 – Early 2027 personal reflections (Lyle's own notes):**
+- **Mid-2026 – Early 2027 personal reflections (Lyle's own notes):**
+  - On preparation (`2026-07-21 MYA.md`): *"Preparation is essentially faith made real. Noah showed his faith by building the ark for all of those years."*
+  - On leadership growth (`2026-08-23.md`): *"I have done great at protecting my people and taking the fall for them, but I haven't been as good at equipping them with the weight they need to grow in their season."*
+  - On core driver (`2026-09-10 Shaylon Robbins.md`): answered time vs. money vs. impact with *"Me personally, time. I want to work on what i want to work on."*
   - On agency (`2026-12-03 Tyler Sheridan.md`): noted *agentia* means *"that which acts."*
   - On people over templates (`2026-12-19 Mighty Men.md`): *"my heart was never on following templates, but on building individuals up as much as possible."*
   - On 2026 (`2027-01-02 Mighty Men.md`): called 2026 *"the most transformational year of my life"* — the hardest yet the best, the year he *"fully surrendered and got in alignment."*
-  - Attends [[mighty-men]] and Keith Craft's Marketplace Leadership alongside his business frameworks; cross-domain synthesis in [[queries/universal-principles-connecting-threads-2026]].
+  - Attends [[mighty-men]] and Keith Craft's Marketplace Leadership alongside his business frameworks; cross-domain synthesis in [[queries/universal-principles-connecting-threads-2026]]. Personal wardrobe capsule spec at [[Personal/Ideas/Faleth Wardrobe Aesthetic]].
 
 ## Technical Profile
 

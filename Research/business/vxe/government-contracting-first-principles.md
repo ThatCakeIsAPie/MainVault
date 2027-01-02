@@ -1,7 +1,7 @@
 ---
 title: Government Contracting from First Principles
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2027-01-02
 type: concept
 tags: [business, strategy, framework, operations]
 sources: [raw/conversations/deepseek-government-contracting-first-principles-2026-10-29.md]
@@ -126,3 +126,4 @@ That third term is the one commercial businesses forget. You typically deliver f
 - [[business/vxe/federal-electronics-repair-market-usaspending-2026]]: VXE's federal market size and set-aside floor
 - [[business/vxe/piee-solicitation-email-notifications-after-proposal-manager-activation]]: VXE's solicitation intake
 - [[business/vxe/open-todos]]: live VXE working list
+- **Tactical BD playbooks (June 2026):** [[Business/Ideas/2026-06-08 - GovCon Opportunity Radar]] (manual 20-row SAM.gov scoring & 1-page bid/no-bid memos before buying GovCon SaaS) and [[Business/Ideas/GovCon Prime Subcontractor Outbound Sprint]] (2-hour outbound sprint to 20 sub-$50M primes to build upstream relationships before RFPs hit SAM.gov).

@@ -1,11 +1,12 @@
 ---
 title: Open Loops Cognitive Drain (2026)
 created: 2026-07-10
-updated: 2026-07-10
+updated: 2027-01-02
 type: principle
 tags: [mental-model, personal-development, discipline, systems, operations]
 sources:
   - research/raw/x-bookmarks/26-07-10/2075058629301198853.md
+  - Business/Ideas/Thought Loop Externalization as Memory Intake.md
 confidence: medium
 ---
 
@@ -26,6 +27,7 @@ Chronic fatigue is often less about raw workload and more about **unclosed loops
 - **Transition season (layoff → VXE cash timing):** open loops include UE paperwork, partner follow-ups, budget-pending deals, family logistics, LTD invites. Treat them as a **queue to close**, not ambient guilt.
 - **Agent ops:** same pattern as software — unfinished tickets and “I should verify that” items drain main-session attention. Prefer write-downs + stop conditions ([[faleth/process/agentic-loops-design-2026]]).
 - **Daily practice:** end-of-day close 1–3 loops (reply, decide, schedule, or archive with a next step). Pairs with [[faleth/mindset/mindset-as-infrastructure-mental-diet-2026]] and [[concepts/offshoots/calendar-as-proof-of-priorities]].
+- **Thought-loop intake protocol (`2026-06-22`):** Per [[Business/Ideas/Thought Loop Externalization as Memory Intake]], circling thoughts signal unresolved classification/decisions rather than noise — workflow is *notice loop → raw capture → classify (emotion/decision/idea/principle/task/pattern) → route to the right vault plane → drop unless charge persists*. Ties directly into [[faleth/process/self-writing-vault-operating-loop-2026]].
 
 ## Guardrails
 

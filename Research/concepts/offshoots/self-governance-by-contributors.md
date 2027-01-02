@@ -1,7 +1,7 @@
 ---
 title: Self-Governance by Contributors
 created: 2026-05-18
-updated: 2026-07-27
+updated: 2027-01-02
 type: principle
 tags: [business, governance, leadership]
 confidence: high
@@ -22,8 +22,8 @@ Ricardo Semler supplies an important constraint: participation is not superior b
 - Subsidiaries and cells elect their own Leads.
 - Quarterly recalibration processes allow teams to adjust parameters they live under.
 - Disputes are resolved through defined mechanisms rather than top-down fiat.
-- Office-level decisions (Class A voting) are reserved for those who have earned stewardship through contribution.
-- As subsidiaries scale, they divide into self-organizing cells rather than adding management layers. Each cell runs its own contribution pool with clear input/output interfaces to other cells.
+- Office-level decisions (Class A voting) are reserved for those who have earned stewardship through contribution, bound by an explicit Class A fiduciary duty and subject to a portfolio-wide Class B 2/3 recall vote.
+- As subsidiaries scale, they divide into self-organizing cells and Organs of Cells (per [[Business/Faleth Capital/The Cell Framework|The Cell Framework]]) rather than adding management layers. Each cell runs its own contribution pool with clear input/output interfaces to other cells.
 - A cell’s practical scale limit is **human legibility**: once participants cannot understand what is happening, influence important decisions, know one another’s contributions, debate strategy, or experience belonging, the unit should prepare to divide.
 - Semco’s participatory model treats employee voice and development as structural authority rather than executive rhetoric; the complexity is accepted and bounded rather than used as an excuse for unilateral control.
 - Leadership is representative, elected, and removable; authority exists to coordinate and unblock, not to set the economics of the people beneath it.

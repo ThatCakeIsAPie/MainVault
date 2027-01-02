@@ -1,7 +1,7 @@
 ---
 title: Network Marketing as a Leadership Development System
 created: 2026-05-18
-updated: 2026-05-18
+updated: 2027-01-02
 type: principle
 tags: [business, leadership, network-marketing]
 confidence: high
@@ -20,6 +20,7 @@ The real product being developed is the leader, not just the volume of product m
 - Successful leaders consistently describe the business as a training ground for skills that transfer far beyond the company itself.
 - The progression through pin levels correlates strongly with demonstrated ability to develop other leaders, not just personal sales volume.
 - Many long-term participants report that the leadership, communication, and people-development skills gained were more valuable than the income itself.
+- **On-ramp vs. asset metaphor (`2026-08-04`):** In [[Business/Ideas/The Ladder - Simplest Description of NM]], Lyle framed network marketing as *"a ladder — to go up to the next rung costs time and effort"* (capturing the zero-capital on-ramp), while noting the metaphor breaks as a finished asset because ladders are linear, solo, and have no "rest rung." Long-term wealth requires graduating from climbing into owned, duplicating leadership capacity.
 
 ### Related Principles
 

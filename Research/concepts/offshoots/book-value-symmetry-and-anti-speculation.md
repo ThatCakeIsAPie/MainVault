@@ -1,7 +1,7 @@
 ---
 title: Book-Value Symmetry and Anti-Speculation
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2027-01-02
 type: principle
 tags: [faleth, equity, finance, valuation, peaceful-fork]
 confidence: high
@@ -15,7 +15,7 @@ confidence: high
 
 Subjective valuation creates leverage for whoever controls the negotiation. Premiums reward stories, discounts punish exits, and discretionary multiples turn ownership into a political contest.
 
-Faleth uses book value—assets minus liabilities—as a symmetry rule. Class B shares mint and burn at book value. Capital deployment buys assets rather than speculative goodwill. A cell or subsidiary leaving settles for what it takes at book value. Someone returning comes back by the same method. The same number applies whether money or value is moving in or out.
+Faleth uses book value—assets minus liabilities—as a symmetry rule. Class B shares mint and burn at book value. Capital deployment targets assets rather than speculative goodwill; any market-value acquisition premium sits in a **Goodwill Recovery Balance** excluded from internal Class B/C book value. A cell or subsidiary leaving settles for what it takes at book value. Someone returning comes back by the same method. The same number applies whether money or value is moving in or out.
 
 This deliberately rejects speculative upside from multiple expansion. Wealth must come from operating businesses creating and retaining real value. The trade is less narrative-driven upside in exchange for legibility, fairness, and resistance to manipulation.
 
@@ -23,9 +23,10 @@ This deliberately rejects speculative upside from multiple expansion. Wealth mus
 
 - Minting Class B at current book value adds equity and shares proportionally, leaving existing book value per share unchanged.
 - Burning shares removes equity and shares proportionally, so another holder's price is not moved by the exit.
-- Investor capital is tracked as a matching asset and liability and therefore does not inflate the office's own equity.
+- Class C investor capital participates at book value without inflating Class B equity or diluting Class A governance.
 - A Peaceful Fork uses book value rather than punitive discounts or a negotiated market multiple.
-- Acquisitions and deployments are evaluated by the assets and productive value received, not merely by a seller's narrative.
+- Acquisitions and deployments are evaluated by the assets and productive value received, not merely by a seller's narrative. Any market-value premium paid enters the Goodwill Recovery Balance and is excluded from internal Class B/C book value.
+- **Turnaround-to-buyback seed (`2026-06-08`):** Lyle's earlier [[Business/Ideas/Faleth Integration Acquisition Model|Integration Acquisition Model]] explored buying distressed firms at book value (`Assets − Liabilities`), collecting 5% top-line or 1/3 bottom-line during repair, and allowing earned buyback only at *post-repair* book value (later generalized into v2.3 `The Acquisition Transition Framework`'s Goodwill Recovery mechanism).
 
 ## Boundary Conditions
 

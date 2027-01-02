@@ -1,7 +1,7 @@
 ---
 title: Faleth Capital Operating Philosophy
 created: 2026-06-06
-updated: 2026-07-27
+updated: 2027-01-02
 type: query
 status: current-synthesis
 sources:
@@ -21,7 +21,7 @@ confidence: high
 
 ## Short Answer
 
-Faleth Capital is designed to turn workers, founders, customers, and capital holders into aligned participants without collapsing their distinct rights. Its apex is to **equip people until they no longer need a boss, mentor, title, or even Faleth itself in order to build**.
+Faleth Capital is designed to turn workers, founders, customers, and capital holders into aligned participants without collapsing their distinct rights. Its apex is to **equip people until they no longer need a boss, mentor, title, or even Faleth itself in order to build**. Its formal mission (updated 2026-12-28) is to **empower human agency by aligning incentives, and creating and democratizing generational wealth**.
 
 Lyle treats that sentence as a marketplace commandment, not a company slogan. Faleth is an attempt to transplant the discipleship dynamic he sees at the best of network marketing—develop people until they can reproduce capability independently—into every kind of productive institution. It is the practical opposite of “it's just business,” which divorces commercial decisions from responsibility for people.
 
@@ -33,12 +33,12 @@ The service test has two fruits: the customer's life demonstrably improves, and 
 
 1. **Contribution:** Work is organized into visible processes. Gross margin funds per-unit labor pools, and pay follows the points attached to completed value rather than elapsed time.
 2. **Security:** A bounded floor and new-participant grace period keep survival anxiety from turning voluntary participation into fiction.
-3. **Governance:** Decisions remain with the people closest to their effects. Leads coordinate by elected authority; circles widen only with impact.
-4. **Cells:** Growth produces smaller self-governing units around workflow seams, not taller management hierarchies.
+3. **Governance:** Decisions remain with the people closest to their effects. Leads coordinate by elected authority; circles widen only with impact. Class A carries an explicit fiduciary duty and is subject to a portfolio-wide Class B 2/3 recall vote.
+4. **Cells:** Growth produces smaller self-governing cells and Organs of Cells around workflow seams, not taller management hierarchies.
 5. **Finance:** Every allocation comes from a named base in a fixed order. Costs flex with the value that funds them, and the office remains a thin steward over a liquid/deployed pool.
-6. **Equity:** Governance, earned financial ownership, and managed outside capital are separated. Class B ownership can only be minted from earned profit share or reinvested dividends.
-7. **Valuation:** Book value applies symmetrically to minting, burning, entry, exit, deployment, and separation.
-8. **Customers:** Customer advocacy is treated as measurable network contribution and can become credits, cash, or legally available managed capital.
+6. **Equity:** Governance (Class A), earned financial ownership (Class B), and outside capital (non-voting, book-value participating Class C shares; SEC path: internal → Reg D → continuous Form S-1 DPO) are separated. Class B mints only from earned profit share or reinvested dividends, earns 30% of Total Office Earnings (gated by Office BVPS HWM and a 50%→35% liquidity dimmer), and converts 1:1 to Class C for heirs on death.
+7. **Valuation:** Book value applies symmetrically to minting, burning, entry, exit, deployment, and separation. Market-value acquisition premiums sit in a Goodwill Recovery Balance excluded from internal Class B/C book value.
+8. **Customers:** Customer advocacy is treated as measurable network contribution and can become credits, cash, or Class C shares (internal → Reg D → continuous Form S-1 DPO).
 9. **Acquisitions:** People who did not choose the model receive truth before change, compensation protection, proof before adoption, and a dignified funded exit.
 10. **Separation:** Alignment remains meaningful because individuals, cells, subsidiaries, and members can leave without confiscation or needless destruction.
 
@@ -50,7 +50,7 @@ The service test has two fruits: the customer's life demonstrably improves, and 
 | Security vs contribution | Provide a bounded floor that enables agency but does not replace value creation. |
 | Local reward vs whole-system alignment | Layer local, subsidiary, and office returns without paying the same dollar twice. |
 | Adaptation vs integrity | Recalibrate parameters; protect permanent commitments. |
-| Capital access vs contributor sovereignty | Give capital a managed return without selling governance or earned-equity rights. |
+| Capital access vs contributor sovereignty | Give capital Class C book-value participation without selling Class A governance or Class B earned-equity rights. |
 | Majority rule vs minority freedom | Use representative governance for ordinary decisions and the Peaceful Fork as final accountability. |
 | Efficiency vs employment security | Remove obsolete processes, not people bound to obsolete roles; move effort toward the new constraint. |
 | Brand consistency vs local identity | Standardize commitments, not aesthetics or methods. |

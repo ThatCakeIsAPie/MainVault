@@ -1,7 +1,7 @@
 ---
 title: If It Scales, It's Free
 created: 2026-09-08
-updated: 2026-11-21
+updated: 2027-01-02
 type: principle
 tags: [pricing, brand, content, hormozi, faleth, acquisition]
 sources:
@@ -45,7 +45,7 @@ His nutshell brand recipe (from the Short's description):
 
 - Pairs with [[Business/Ideas/Public Learning Flywheel for Faleth|Public Learning Flywheel]]: public frameworks, vault distillates, and "build in public" posts are the free/scalable layer.
 - Scarce layers that should stay priced (or contribution-gated): 1:1 mentorship, Class A time, acquisition integration seats, real operating help inside a cell.
-- Marketing door "Refer → MCA seed" and free teaching that leads to Build / Invest doors is the same pattern: give away the scalable education; charge (or earn ownership) where humans and capital are scarce.
+- Marketing door "Refer → Class C seed" and free teaching that leads to Build / Invest doors is the same pattern: give away the scalable education; charge (or earn ownership) where humans and capital are scarce.
 - Guardrail: free is not "undervalue the work." Free is **distribution**. Value capture moves to realized economics, ownership, and non-scalable service — consistent with Faleth book value / realized-gains discipline elsewhere.
 
 ## One-liner to keep

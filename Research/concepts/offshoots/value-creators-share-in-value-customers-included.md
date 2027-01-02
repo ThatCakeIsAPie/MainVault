@@ -1,7 +1,7 @@
 ---
 title: Value Creators Share in Value — Customers Included
 created: 2026-07-27
-updated: 2026-07-27
+updated: 2027-01-02
 type: principle
 tags: [faleth, customers, referrals, compensation, ownership, marketing]
 confidence: high
@@ -22,14 +22,14 @@ Traditional businesses commonly pay ad platforms and salespeople for acquisition
 This creates three ownership paths:
 
 - **Build:** contribute labor and convert profit share into Class B ownership.
-- **Invest:** contribute capital through a Managed Capital Account.
+- **Invest:** contribute capital through non-voting, book-value participating Class C shares.
 - **Refer:** contribute network value, accumulate credits, and potentially convert them into capital.
 
 ## Examples from Practice
 
 - A consumer referrer earns a continuing percentage of the topline spend of customers they personally introduced.
 - Referral value is recorded as cost of acquisition rather than treated as an extra distribution detached from ticket economics.
-- Credits can first offset the customer's own spending, then become cash or—once legally available—Managed Capital Account contributions.
+- Credits can first offset the customer's own spending, then become cash or—once legally available—Class C share subscriptions (staged along the internal → Reg D → continuous Form S-1 DPO path).
 - The referral system remains one level deep because it is a customer-loyalty mechanism, not a disguised network-marketing plan.
 - Subsidiaries adapt incentives to their actual purchasing cadence while preserving the value-sharing principle.
 

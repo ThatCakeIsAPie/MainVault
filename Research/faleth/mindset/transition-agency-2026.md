@@ -2,7 +2,7 @@
 type: principle
 title: Transition Mindset - Agency Over Waiting (2026)
 status: active
-updated: '2026-07-05T00:00:00.000Z'
+updated: '2027-01-02'
 ingested_via: 'mcp:put_page'
 ingested_at: '2026-07-05T14:07:58.697Z'
 source_kind: 'mcp:put_page'
@@ -45,6 +45,7 @@ Raw: [[research/raw/transcripts/lyle-telegram-vxe-runway-update-2026-07-05]]
 - Temporary runway fillers = **nitrous**; VXE settlement = **rocket** — don’t spawn a second company from bridge gigs.
 - **Process bedrock:** Willingness to absorb **volume + deadline pain** is the moat — but sprint must **end** (hell-month is a phase).
 - **Identity in Christ**, not contract wins as thermostat.
+- **Prove the wedge, not the cathedral (`2026-06-16`):** Per [[Business/Ideas/Faleth Capital - Investable Wedge and Capital Confidence]], reluctance to pitch outside capital is less fear of rejection than fear of presenting an abstract cathedral before proof and language can survive misreading — while guarding against "verify first" hardening into armor. Fix: pitch a single bounded operational wedge with 90-day milestones rather than an abstract holding-company vision.
 
 ## Context
 
